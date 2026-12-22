@@ -1,0 +1,1725 @@
+scheme,split,target,ISO code,Year_t,Year_t1,horizon,y_true,y_naive,src_file,feature_set,variant,y_pred
+temporal,origin_2010,Severe Wasting,AFG,2004,2013,9,4.0,3.8,kalman,M7_Kalman,KF,3.1664501675736547
+temporal,origin_2010,Severe Wasting,AGO,2007,2015,8,1.1,4.4,kalman,M7_Kalman,KF,2.7669992191805974
+temporal,origin_2010,Severe Wasting,ALB,2009,2017,8,0.5,5.9,kalman,M7_Kalman,KF,5.271744186957408
+temporal,origin_2010,Severe Wasting,ARG,2005,2018,13,0.5,0.4,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,ARM,2010,2016,6,1.7,2.0,kalman,M7_Kalman,KF,1.4406414543003008
+temporal,origin_2010,Severe Wasting,AZE,2006,2011,5,2.9,2.2,kalman,M7_Kalman,KF,1.8545523816163327
+temporal,origin_2010,Severe Wasting,BDI,2010,2012,2,3.4,1.4,kalman,M7_Kalman,KF,1.0288187573900338
+temporal,origin_2010,Severe Wasting,BEN,2008,2014,6,0.9,1.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,BFA,2010,2011,1,2.2,4.300000000000001,kalman,M7_Kalman,KF,3.9651489231358954
+temporal,origin_2010,Severe Wasting,BGD,2007,2011,4,3.05,2.9,kalman,M7_Kalman,KF,2.5918883333811498
+temporal,origin_2010,Severe Wasting,BGR,2007,2014,7,2.1,1.1,kalman,M7_Kalman,KF,0.09911585116858745
+temporal,origin_2010,Severe Wasting,BIH,2006,2012,6,1.6,1.5,kalman,M7_Kalman,KF,1.254219638645631
+temporal,origin_2010,Severe Wasting,BLZ,2006,2011,5,1.2,0.8,kalman,M7_Kalman,KF,0.5128044656835008
+temporal,origin_2010,Severe Wasting,BOL,2008,2012,4,0.5,0.5,kalman,M7_Kalman,KF,0.20862522256257293
+temporal,origin_2010,Severe Wasting,BRA,2007,2019,12,0.8,0.4,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,BTN,2010,2023,13,1.6,2.0,kalman,M7_Kalman,KF,1.7541106943588332
+temporal,origin_2010,Severe Wasting,CAF,2010,2012,2,1.6,1.9,kalman,M7_Kalman,KF,1.5959597212885113
+temporal,origin_2010,Severe Wasting,CIV,2007,2011,4,0.8,5.7,kalman,M7_Kalman,KF,1.247063835802226
+temporal,origin_2010,Severe Wasting,CMR,2006,2011,5,2.0,2.6,kalman,M7_Kalman,KF,1.737523725924521
+temporal,origin_2010,Severe Wasting,COD,2010,2013,3,2.9,2.8,kalman,M7_Kalman,KF,2.337765205218382
+temporal,origin_2010,Severe Wasting,COG,2005,2011,6,1.7,3.0,kalman,M7_Kalman,KF,1.9928921006674485
+temporal,origin_2010,Severe Wasting,COL,2010,2016,6,0.4,0.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,COM,2000,2012,12,4.5,7.2,kalman,M7_Kalman,KF,5.68318629713677
+temporal,origin_2010,Severe Wasting,DEU,2004,2016,12,0.1,0.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,DJI,1996,2011,15,2.9,7.6,kalman,M7_Kalman,KF,5.647866907742133
+temporal,origin_2010,Severe Wasting,DOM,2007,2013,6,0.8,0.9,kalman,M7_Kalman,KF,0.6809948827417287
+temporal,origin_2010,Severe Wasting,DZA,2006,2012,6,1.4,1.7,kalman,M7_Kalman,KF,1.136778660759672
+temporal,origin_2010,Severe Wasting,ECU,2006,2012,6,0.7,0.5,kalman,M7_Kalman,KF,0.09843244158682041
+temporal,origin_2010,Severe Wasting,EGY,2008,2014,6,4.8,3.8,kalman,M7_Kalman,KF,3.196021342907382
+temporal,origin_2010,Severe Wasting,ETH,2005,2011,6,2.9,4.7,kalman,M7_Kalman,KF,4.02200407901628
+temporal,origin_2010,Severe Wasting,FJI,2004,2014,10,2.0,1.8,kalman,M7_Kalman,KF,2.0801784844454363
+temporal,origin_2010,Severe Wasting,GAB,2000,2012,12,1.3,1.5,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,GBR,2010,2011,1,0.2,0.05,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,GEO,2009,2018,9,0.1,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,GHA,2008,2011,3,1.4,2.4,kalman,M7_Kalman,KF,1.4242571368452404
+temporal,origin_2010,Severe Wasting,GIN,2007,2012,5,2.5999999999999996,2.4,kalman,M7_Kalman,KF,1.1870419721326593
+temporal,origin_2010,Severe Wasting,GMB,2010,2012,2,1.6,2.6500000000000004,kalman,M7_Kalman,KF,2.0223543994621576
+temporal,origin_2010,Severe Wasting,GNB,2010,2012,2,0.9,1.0,kalman,M7_Kalman,KF,0.44155768078028107
+temporal,origin_2010,Severe Wasting,GNQ,2004,2011,7,1.7,1.3,kalman,M7_Kalman,KF,0.19438636140385657
+temporal,origin_2010,Severe Wasting,GTM,2009,2015,6,0.35,0.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,GUY,2009,2014,5,1.7,1.2,kalman,M7_Kalman,KF,0.9653332419345964
+temporal,origin_2010,Severe Wasting,HND,2006,2012,6,0.3,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,HTI,2006,2012,6,1.15,3.3,kalman,M7_Kalman,KF,2.9932051169746283
+temporal,origin_2010,Severe Wasting,IDN,2010,2013,3,6.7,5.4,kalman,M7_Kalman,KF,5.328227627696891
+temporal,origin_2010,Severe Wasting,IND,2006,2014,8,4.6,6.8,kalman,M7_Kalman,KF,6.6793180983584985
+temporal,origin_2010,Severe Wasting,IRN,2010,2017,7,0.9,1.4,kalman,M7_Kalman,KF,1.318889052948287
+temporal,origin_2010,Severe Wasting,IRQ,2006,2011,5,2.7,2.7,kalman,M7_Kalman,KF,2.318285148890243
+temporal,origin_2010,Severe Wasting,JAM,2010,2012,2,0.8,1.5,kalman,M7_Kalman,KF,0.7591996257090016
+temporal,origin_2010,Severe Wasting,JOR,2009,2012,3,0.7,0.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,KAZ,2010,2015,5,1.1,1.7,kalman,M7_Kalman,KF,0.6528327417486479
+temporal,origin_2010,Severe Wasting,KEN,2008,2011,3,1.9,2.1,kalman,M7_Kalman,KF,1.7748798101798355
+temporal,origin_2010,Severe Wasting,KGZ,2009,2012,3,1.3,0.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,KHM,2010,2014,4,2.5,2.7,kalman,M7_Kalman,KF,2.4909072210482326
+temporal,origin_2010,Severe Wasting,KOR,2008,2011,3,0.1,0.1,kalman,M7_Kalman,KF,0.031900798195019495
+temporal,origin_2010,Severe Wasting,KWT,2010,2011,1,0.4,0.6,kalman,M7_Kalman,KF,0.4222152116953953
+temporal,origin_2010,Severe Wasting,LAO,2006,2011,5,1.4,1.7,kalman,M7_Kalman,KF,1.602730532255182
+temporal,origin_2010,Severe Wasting,LBN,2004,2021,17,0.3,2.9,kalman,M7_Kalman,KF,1.4612277574814838
+temporal,origin_2010,Severe Wasting,LBR,2010,2013,3,2.0,1.0,kalman,M7_Kalman,KF,0.1260405565620074
+temporal,origin_2010,Severe Wasting,LBY,2007,2014,7,5.3,2.9,kalman,M7_Kalman,KF,2.056598095708405
+temporal,origin_2010,Severe Wasting,LKA,2009,2012,3,3.0,1.9,kalman,M7_Kalman,KF,1.9187524868244543
+temporal,origin_2010,Severe Wasting,LSO,2009,2014,5,0.6,1.5,kalman,M7_Kalman,KF,0.95767798198295
+temporal,origin_2010,Severe Wasting,MAR,2003,2011,8,1.0,5.0,kalman,M7_Kalman,KF,4.006766368933992
+temporal,origin_2010,Severe Wasting,MDA,2005,2012,7,0.5,2.4,kalman,M7_Kalman,KF,1.3499784929455703
+temporal,origin_2010,Severe Wasting,MDG,2004,2011,7,1.0,3.65,kalman,M7_Kalman,KF,2.8596202688329253
+temporal,origin_2010,Severe Wasting,MDV,2009,2017,8,2.0,2.7,kalman,M7_Kalman,KF,2.597464993249573
+temporal,origin_2010,Severe Wasting,MEX,2006,2012,6,0.4,0.4,kalman,M7_Kalman,KF,0.0007710626612256188
+temporal,origin_2010,Severe Wasting,MKD,2005,2011,6,0.2,1.3,kalman,M7_Kalman,KF,0.8695757850027787
+temporal,origin_2010,Severe Wasting,MLI,2010,2011,1,2.1,1.9,kalman,M7_Kalman,KF,1.6627007866929273
+temporal,origin_2010,Severe Wasting,MMR,2009,2016,7,1.3,2.1,kalman,M7_Kalman,KF,1.9284698117109889
+temporal,origin_2010,Severe Wasting,MNE,2005,2013,8,1.2,2.2,kalman,M7_Kalman,KF,1.8267456086963687
+temporal,origin_2010,Severe Wasting,MNG,2010,2013,3,0.4,0.6,kalman,M7_Kalman,KF,0.5446567711957786
+temporal,origin_2010,Severe Wasting,MOZ,2008,2011,3,2.4,1.3,kalman,M7_Kalman,KF,0.9828399272530057
+temporal,origin_2010,Severe Wasting,MRT,2008,2011,3,4.0,1.1,kalman,M7_Kalman,KF,0.44002505456160457
+temporal,origin_2010,Severe Wasting,MWI,2010,2014,4,1.1,1.5,kalman,M7_Kalman,KF,0.591911998629528
+temporal,origin_2010,Severe Wasting,MYS,2006,2015,9,2.8,4.7,kalman,M7_Kalman,KF,4.2040238140397115
+temporal,origin_2010,Severe Wasting,NAM,2007,2013,6,2.8,2.0,kalman,M7_Kalman,KF,1.3415035998582256
+temporal,origin_2010,Severe Wasting,NER,2010,2011,1,2.2,3.3,kalman,M7_Kalman,KF,2.99634631245835
+temporal,origin_2010,Severe Wasting,NGA,2003,2011,8,3.1,4.7,kalman,M7_Kalman,KF,2.490841416723918
+temporal,origin_2010,Severe Wasting,NIC,2007,2012,5,0.7,0.5,kalman,M7_Kalman,KF,0.020427930207908285
+temporal,origin_2010,Severe Wasting,NPL,2010,2011,1,2.9,3.2,kalman,M7_Kalman,KF,3.126265484701123
+temporal,origin_2010,Severe Wasting,NRU,2007,2023,16,0.3,0.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,OMN,2009,2014,5,2.4,0.8,kalman,M7_Kalman,KF,0.4116695766402205
+temporal,origin_2010,Severe Wasting,PAK,2001,2011,10,5.8,5.8,kalman,M7_Kalman,KF,5.646912400723465
+temporal,origin_2010,Severe Wasting,PAN,2008,2019,11,0.3,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,PER,2010,2011,1,0.1,0.2,kalman,M7_Kalman,KF,0.12256859832186039
+temporal,origin_2010,Severe Wasting,PHL,2008,2011,3,2.0,1.7,kalman,M7_Kalman,KF,1.58338539107946
+temporal,origin_2010,Severe Wasting,PRK,2009,2012,3,0.6,0.5,kalman,M7_Kalman,KF,0.4729941854494888
+temporal,origin_2010,Severe Wasting,PRY,2005,2012,7,0.4,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,PSE,2010,2014,4,0.3,1.0,kalman,M7_Kalman,KF,0.6392117009953624
+temporal,origin_2010,Severe Wasting,RWA,2010,2012,2,0.9,0.9,kalman,M7_Kalman,KF,0.8128138951071842
+temporal,origin_2010,Severe Wasting,SAU,2004,2015,11,1.2,4.5,kalman,M7_Kalman,KF,3.6041062321587503
+temporal,origin_2010,Severe Wasting,SDN,2010,2014,4,4.5,4.1,kalman,M7_Kalman,KF,3.722008708920683
+temporal,origin_2010,Severe Wasting,SEN,2005,2011,6,2.3,2.3,kalman,M7_Kalman,KF,0.7669983279157384
+temporal,origin_2010,Severe Wasting,SLB,2007,2015,8,3.6,1.4,kalman,M7_Kalman,KF,1.5733543898500673
+temporal,origin_2010,Severe Wasting,SLE,2010,2014,4,1.0,1.6,kalman,M7_Kalman,KF,0.6258455837420266
+temporal,origin_2010,Severe Wasting,SLV,2008,2014,6,0.4,0.5,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,SRB,2010,2014,4,1.1,0.8,kalman,M7_Kalman,KF,0.6525403874705866
+temporal,origin_2010,Severe Wasting,SUR,2010,2018,8,1.0,0.8,kalman,M7_Kalman,KF,0.25268875342114405
+temporal,origin_2010,Severe Wasting,SWZ,2010,2014,4,0.4,0.4,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,TCD,2010,2015,5,3.6,6.3,kalman,M7_Kalman,KF,5.504972572248173
+temporal,origin_2010,Severe Wasting,TGO,2010,2012,2,0.7,0.9,kalman,M7_Kalman,KF,0.3004283610597594
+temporal,origin_2010,Severe Wasting,THA,2006,2012,6,2.2,1.4,kalman,M7_Kalman,KF,1.197358030131097
+temporal,origin_2010,Severe Wasting,TJK,2009,2012,3,4.1,1.2,kalman,M7_Kalman,KF,0.6518642494472491
+temporal,origin_2010,Severe Wasting,TKM,2006,2015,9,1.1,2.1,kalman,M7_Kalman,KF,0.25540865532182533
+temporal,origin_2010,Severe Wasting,TLS,2009,2013,4,2.1,7.6,kalman,M7_Kalman,KF,7.444492701458033
+temporal,origin_2010,Severe Wasting,TTO,2000,2011,11,2.1,0.9,kalman,M7_Kalman,KF,0.657273680894958
+temporal,origin_2010,Severe Wasting,TUN,2006,2012,6,1.7,1.2,kalman,M7_Kalman,KF,0.46551061174225195
+temporal,origin_2010,Severe Wasting,TUR,2008,2013,5,0.5,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,TUV,2007,2019,12,1.3,0.9,kalman,M7_Kalman,KF,0.06372498331697707
+temporal,origin_2010,Severe Wasting,TZA,2010,2011,1,1.7,1.3,kalman,M7_Kalman,KF,1.0326977151738634
+temporal,origin_2010,Severe Wasting,UGA,2009,2011,2,1.6,1.4,kalman,M7_Kalman,KF,1.2353348301173521
+temporal,origin_2010,Severe Wasting,URY,2007,2011,4,0.0,0.4,kalman,M7_Kalman,KF,0.1343062892972351
+temporal,origin_2010,Severe Wasting,USA,2010,2012,2,0.0,0.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,UZB,2006,2017,11,0.3,1.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Severe Wasting,VNM,2010,2013,3,1.3,1.2,kalman,M7_Kalman,KF,1.2592108949946406
+temporal,origin_2010,Severe Wasting,VUT,2008,2013,5,1.5,1.9,kalman,M7_Kalman,KF,2.0376234795671655
+temporal,origin_2010,Severe Wasting,YEM,2005,2011,6,3.4,4.4,kalman,M7_Kalman,KF,3.9868961469609436
+temporal,origin_2010,Severe Wasting,ZAF,2008,2015,7,1.1,3.2,kalman,M7_Kalman,KF,2.348079748243377
+temporal,origin_2010,Severe Wasting,ZMB,2007,2013,6,2.5,2.3,kalman,M7_Kalman,KF,1.636295996600702
+temporal,origin_2010,Severe Wasting,ZWE,2010,2012,2,0.6,0.8,kalman,M7_Kalman,KF,0.43700425862951775
+temporal,origin_2013,Severe Wasting,AFG,2013,2018,5,1.6,4.0,kalman,M7_Kalman,KF,3.5421146423283965
+temporal,origin_2013,Severe Wasting,AGO,2007,2015,8,1.1,4.4,kalman,M7_Kalman,KF,3.207988621573649
+temporal,origin_2013,Severe Wasting,ALB,2009,2017,8,0.5,5.9,kalman,M7_Kalman,KF,4.191322473444066
+temporal,origin_2013,Severe Wasting,ARG,2005,2018,13,0.5,0.4,kalman,M7_Kalman,KF,0.1569768035026704
+temporal,origin_2013,Severe Wasting,ARM,2010,2016,6,1.7,2.0,kalman,M7_Kalman,KF,0.8581279718100638
+temporal,origin_2013,Severe Wasting,AZE,2013,2023,10,0.6,1.1,kalman,M7_Kalman,KF,1.943541824018424
+temporal,origin_2013,Severe Wasting,BDI,2012,2016,4,0.9,3.4,kalman,M7_Kalman,KF,1.881556247886558
+temporal,origin_2013,Severe Wasting,BEN,2008,2014,6,0.9,1.1,kalman,M7_Kalman,KF,1.1039082860879341
+temporal,origin_2013,Severe Wasting,BFA,2013,2014,1,1.7,1.6,kalman,M7_Kalman,KF,1.8032245526964652
+temporal,origin_2013,Severe Wasting,BGD,2013,2014,1,2.6,2.8333333333333335,kalman,M7_Kalman,KF,2.771226840531709
+temporal,origin_2013,Severe Wasting,BGR,2007,2014,7,2.1,1.1,kalman,M7_Kalman,KF,0.6572345612956715
+temporal,origin_2013,Severe Wasting,BLZ,2011,2015,4,0.5,1.2,kalman,M7_Kalman,KF,0.9432089133958692
+temporal,origin_2013,Severe Wasting,BOL,2012,2016,4,0.9,0.5,kalman,M7_Kalman,KF,0.3786769747609197
+temporal,origin_2013,Severe Wasting,BRA,2007,2019,12,0.8,0.4,kalman,M7_Kalman,KF,0.2963896580406148
+temporal,origin_2013,Severe Wasting,BTN,2010,2023,13,1.6,2.0,kalman,M7_Kalman,KF,0.9783553638087799
+temporal,origin_2013,Severe Wasting,CAF,2012,2014,2,1.3,1.6,kalman,M7_Kalman,KF,1.7269441760634474
+temporal,origin_2013,Severe Wasting,CIV,2012,2016,4,1.2,1.8,kalman,M7_Kalman,KF,0.6509606948665863
+temporal,origin_2013,Severe Wasting,CMR,2011,2014,3,1.3,2.0,kalman,M7_Kalman,KF,1.4928639921013898
+temporal,origin_2013,Severe Wasting,COD,2013,2017,4,2.0,2.9,kalman,M7_Kalman,KF,2.690952927220509
+temporal,origin_2013,Severe Wasting,COG,2011,2014,3,2.6,1.7,kalman,M7_Kalman,KF,1.7895631104851417
+temporal,origin_2013,Severe Wasting,COL,2010,2016,6,0.4,0.2,kalman,M7_Kalman,KF,0.10099179089814267
+temporal,origin_2013,Severe Wasting,COM,2012,2022,10,1.2,4.5,kalman,M7_Kalman,KF,4.368922422455755
+temporal,origin_2013,Severe Wasting,DEU,2004,2016,12,0.1,0.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Severe Wasting,DJI,2013,2019,6,2.6,3.4,kalman,M7_Kalman,KF,3.1965554492117083
+temporal,origin_2013,Severe Wasting,DOM,2013,2019,6,0.5,0.8,kalman,M7_Kalman,KF,0.652676449428123
+temporal,origin_2013,Severe Wasting,DZA,2012,2019,7,1.3,1.4,kalman,M7_Kalman,KF,1.1689098349462375
+temporal,origin_2013,Severe Wasting,ECU,2012,2014,2,0.6,0.7,kalman,M7_Kalman,KF,0.48185268362016725
+temporal,origin_2013,Severe Wasting,EGY,2008,2014,6,4.8,3.8,kalman,M7_Kalman,KF,2.5038800460489687
+temporal,origin_2013,Severe Wasting,ETH,2011,2014,3,2.7,2.9,kalman,M7_Kalman,KF,2.988599060448806
+temporal,origin_2013,Severe Wasting,FIN,2013,2014,1,0.1,0.1,kalman,M7_Kalman,KF,0.08341428917050879
+temporal,origin_2013,Severe Wasting,FJI,2004,2014,10,2.0,1.8,kalman,M7_Kalman,KF,1.988551806594219
+temporal,origin_2013,Severe Wasting,GAB,2012,2020,8,0.9,1.3,kalman,M7_Kalman,KF,0.5596274444117937
+temporal,origin_2013,Severe Wasting,GBR,2013,2014,1,0.1,0.05,kalman,M7_Kalman,KF,0.028417917408637874
+temporal,origin_2013,Severe Wasting,GEO,2009,2018,9,0.1,0.3,kalman,M7_Kalman,KF,0.3558532039370609
+temporal,origin_2013,Severe Wasting,GHA,2011,2014,3,0.7,1.4,kalman,M7_Kalman,KF,1.1344484761872486
+temporal,origin_2013,Severe Wasting,GIN,2012,2016,4,2.9,2.5999999999999996,kalman,M7_Kalman,KF,2.0133288681064845
+temporal,origin_2013,Severe Wasting,GMB,2013,2018,5,1.15,4.3,kalman,M7_Kalman,KF,1.681977844189567
+temporal,origin_2013,Severe Wasting,GNB,2012,2014,2,1.4,0.9,kalman,M7_Kalman,KF,0.6855476033102815
+temporal,origin_2013,Severe Wasting,GTM,2009,2015,6,0.35,0.2,kalman,M7_Kalman,KF,0.26184559590751977
+temporal,origin_2013,Severe Wasting,GUY,2009,2014,5,1.7,1.2,kalman,M7_Kalman,KF,0.9791036124147381
+temporal,origin_2013,Severe Wasting,HND,2012,2019,7,0.5,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Severe Wasting,HTI,2013,2017,4,0.8,1.8,kalman,M7_Kalman,KF,1.445481212756749
+temporal,origin_2013,Severe Wasting,IDN,2013,2018,5,3.6,6.7,kalman,M7_Kalman,KF,6.524693835264843
+temporal,origin_2013,Severe Wasting,IND,2006,2014,8,4.6,6.8,kalman,M7_Kalman,KF,6.522884697217293
+temporal,origin_2013,Severe Wasting,IRN,2010,2017,7,0.9,1.4,kalman,M7_Kalman,KF,1.2196145270902579
+temporal,origin_2013,Severe Wasting,IRQ,2011,2018,7,0.9,2.7,kalman,M7_Kalman,KF,2.519212659705913
+temporal,origin_2013,Severe Wasting,JAM,2012,2014,2,0.5,0.8,kalman,M7_Kalman,KF,0.7175496426785783
+temporal,origin_2013,Severe Wasting,JOR,2012,2019,7,0.3,0.7,kalman,M7_Kalman,KF,0.36410751995227264
+temporal,origin_2013,Severe Wasting,KAZ,2010,2015,5,1.1,1.7,kalman,M7_Kalman,KF,1.5143074229246114
+temporal,origin_2013,Severe Wasting,KEN,2011,2014,3,1.0,1.9,kalman,M7_Kalman,KF,1.9164737148151783
+temporal,origin_2013,Severe Wasting,KGZ,2012,2014,2,0.8,1.3,kalman,M7_Kalman,KF,0.6629452947988267
+temporal,origin_2013,Severe Wasting,KHM,2010,2014,4,2.5,2.7,kalman,M7_Kalman,KF,2.4367451306041437
+temporal,origin_2013,Severe Wasting,KOR,2011,2014,3,0.1,0.1,kalman,M7_Kalman,KF,0.08242386269285286
+temporal,origin_2013,Severe Wasting,KWT,2013,2014,1,0.6,0.6,kalman,M7_Kalman,KF,0.47062127054504954
+temporal,origin_2013,Severe Wasting,LAO,2011,2015,4,2.4,1.4,kalman,M7_Kalman,KF,1.532916192833375
+temporal,origin_2013,Severe Wasting,LBN,2004,2021,17,0.3,2.9,kalman,M7_Kalman,KF,2.34217960818464
+temporal,origin_2013,Severe Wasting,LBR,2013,2016,3,0.7,2.0,kalman,M7_Kalman,KF,0.8319687678316917
+temporal,origin_2013,Severe Wasting,LBY,2007,2014,7,5.3,2.9,kalman,M7_Kalman,KF,1.9356183301722647
+temporal,origin_2013,Severe Wasting,LKA,2012,2016,4,3.1,3.0,kalman,M7_Kalman,KF,2.5998821280053512
+temporal,origin_2013,Severe Wasting,LSO,2009,2014,5,0.6,1.5,kalman,M7_Kalman,KF,1.4851234579494064
+temporal,origin_2013,Severe Wasting,MAR,2011,2017,6,1.1,1.0,kalman,M7_Kalman,KF,1.0713245782103633
+temporal,origin_2013,Severe Wasting,MDG,2012,2018,6,1.0,0.9,kalman,M7_Kalman,KF,0.945526753208477
+temporal,origin_2013,Severe Wasting,MDV,2009,2017,8,2.0,2.7,kalman,M7_Kalman,KF,3.0612002794178865
+temporal,origin_2013,Severe Wasting,MEX,2012,2015,3,0.4,0.4,kalman,M7_Kalman,KF,0.4898699721485413
+temporal,origin_2013,Severe Wasting,MKD,2011,2019,8,0.5,0.2,kalman,M7_Kalman,KF,0.26527850814990456
+temporal,origin_2013,Severe Wasting,MLI,2011,2014,3,3.0,2.1,kalman,M7_Kalman,KF,1.9187420764526881
+temporal,origin_2013,Severe Wasting,MMR,2009,2016,7,1.3,2.1,kalman,M7_Kalman,KF,2.1713736201096774
+temporal,origin_2013,Severe Wasting,MNE,2013,2018,5,0.5,1.2,kalman,M7_Kalman,KF,1.3708671995258903
+temporal,origin_2013,Severe Wasting,MNG,2013,2016,3,0.4,0.4,kalman,M7_Kalman,KF,0.6802688558744774
+temporal,origin_2013,Severe Wasting,MOZ,2011,2015,4,1.7,2.4,kalman,M7_Kalman,KF,1.8088677671633422
+temporal,origin_2013,Severe Wasting,MRT,2012,2015,3,3.5,1.9,kalman,M7_Kalman,KF,2.060166122767496
+temporal,origin_2013,Severe Wasting,MWI,2010,2014,4,1.1,1.5,kalman,M7_Kalman,KF,1.2382893039877951
+temporal,origin_2013,Severe Wasting,MYS,2006,2015,9,2.8,4.7,kalman,M7_Kalman,KF,4.259109009345806
+temporal,origin_2013,Severe Wasting,NER,2013,2014,1,2.7,2.5,kalman,M7_Kalman,KF,2.8870077914982737
+temporal,origin_2013,Severe Wasting,NGA,2011,2014,3,1.8,3.1,kalman,M7_Kalman,KF,2.8164649694724564
+temporal,origin_2013,Severe Wasting,NPL,2011,2014,3,3.2,2.9,kalman,M7_Kalman,KF,2.2439546031531976
+temporal,origin_2013,Severe Wasting,NRU,2007,2023,16,0.3,0.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Severe Wasting,OMN,2009,2014,5,2.4,0.8,kalman,M7_Kalman,KF,0.7959805304313239
+temporal,origin_2013,Severe Wasting,PAK,2013,2018,5,2.4,3.3,kalman,M7_Kalman,KF,4.062168377625627
+temporal,origin_2013,Severe Wasting,PAN,2008,2019,11,0.3,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Severe Wasting,PER,2013,2014,1,0.1,0.2,kalman,M7_Kalman,KF,0.10676077159950312
+temporal,origin_2013,Severe Wasting,PHL,2013,2015,2,1.6,2.4,kalman,M7_Kalman,KF,1.7903958270293623
+temporal,origin_2013,Severe Wasting,POL,2011,2018,7,0.1,0.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Severe Wasting,PRK,2012,2017,5,0.5,0.6,kalman,M7_Kalman,KF,1.0568657690687966
+temporal,origin_2013,Severe Wasting,PRY,2012,2016,4,0.4,0.4,kalman,M7_Kalman,KF,0.10253801425333348
+temporal,origin_2013,Severe Wasting,PSE,2010,2014,4,0.3,1.0,kalman,M7_Kalman,KF,0.7410061107161853
+temporal,origin_2013,Severe Wasting,RWA,2012,2015,3,0.6,0.9,kalman,M7_Kalman,KF,1.248246150193397
+temporal,origin_2013,Severe Wasting,SAU,2004,2015,11,1.2,4.5,kalman,M7_Kalman,KF,4.184332917180094
+temporal,origin_2013,Severe Wasting,SDN,2010,2014,4,4.5,4.1,kalman,M7_Kalman,KF,4.048685000181518
+temporal,origin_2013,Severe Wasting,SEN,2013,2014,1,1.0,1.65,kalman,M7_Kalman,KF,1.2511930163304719
+temporal,origin_2013,Severe Wasting,SLB,2007,2015,8,3.6,1.4,kalman,M7_Kalman,KF,1.8084454975106674
+temporal,origin_2013,Severe Wasting,SLE,2010,2014,4,1.0,1.6,kalman,M7_Kalman,KF,1.4968345679385935
+temporal,origin_2013,Severe Wasting,SLV,2008,2014,6,0.4,0.5,kalman,M7_Kalman,KF,0.02438931078852688
+temporal,origin_2013,Severe Wasting,SRB,2010,2014,4,1.1,0.8,kalman,M7_Kalman,KF,1.0933078385736834
+temporal,origin_2013,Severe Wasting,SUR,2010,2018,8,1.0,0.8,kalman,M7_Kalman,KF,0.8539530418387089
+temporal,origin_2013,Severe Wasting,SWZ,2010,2014,4,0.4,0.4,kalman,M7_Kalman,KF,0.29938198609994104
+temporal,origin_2013,Severe Wasting,TCD,2010,2015,5,3.6,6.3,kalman,M7_Kalman,KF,5.819994277526734
+temporal,origin_2013,Severe Wasting,TGO,2012,2014,2,1.5,0.7,kalman,M7_Kalman,KF,0.38857522376600906
+temporal,origin_2013,Severe Wasting,THA,2012,2016,4,1.4,2.2,kalman,M7_Kalman,KF,1.677557997941598
+temporal,origin_2013,Severe Wasting,TJK,2012,2016,4,1.2,4.1,kalman,M7_Kalman,KF,2.6677573824717946
+temporal,origin_2013,Severe Wasting,TKM,2006,2015,9,1.1,2.1,kalman,M7_Kalman,KF,1.9855220928446118
+temporal,origin_2013,Severe Wasting,TLS,2013,2014,1,2.6,2.1,kalman,M7_Kalman,KF,4.134483801663426
+temporal,origin_2013,Severe Wasting,TON,2012,2019,7,0.4,2.1,kalman,M7_Kalman,KF,1.839850782236488
+temporal,origin_2013,Severe Wasting,TUN,2012,2018,6,0.9,1.7,kalman,M7_Kalman,KF,0.5696068947242604
+temporal,origin_2013,Severe Wasting,TUR,2013,2018,5,0.6,0.5,kalman,M7_Kalman,KF,0.26005551590678233
+temporal,origin_2013,Severe Wasting,TUV,2007,2019,12,1.3,0.9,kalman,M7_Kalman,KF,0.6952510039660095
+temporal,origin_2013,Severe Wasting,TZA,2013,2014,1,0.9,1.5,kalman,M7_Kalman,KF,1.1280294992689024
+temporal,origin_2013,Severe Wasting,UGA,2012,2014,2,0.9,0.3,kalman,M7_Kalman,KF,1.0800020904922676
+temporal,origin_2013,Severe Wasting,URY,2013,2016,3,0.3,0.3,kalman,M7_Kalman,KF,0.2078129748419518
+temporal,origin_2013,Severe Wasting,USA,2012,2014,2,0.0,0.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Severe Wasting,UZB,2006,2017,11,0.3,1.6,kalman,M7_Kalman,KF,1.7547229510551685
+temporal,origin_2013,Severe Wasting,VNM,2013,2014,1,4.8,1.3,kalman,M7_Kalman,KF,1.861951854078377
+temporal,origin_2013,Severe Wasting,YEM,2013,2021,8,1.4,5.4,kalman,M7_Kalman,KF,4.880946790430395
+temporal,origin_2013,Severe Wasting,ZAF,2008,2015,7,1.1,3.2,kalman,M7_Kalman,KF,2.8213227972713524
+temporal,origin_2013,Severe Wasting,ZMB,2013,2018,5,1.5,2.5,kalman,M7_Kalman,KF,2.1041432521976073
+temporal,origin_2013,Severe Wasting,ZWE,2012,2014,2,0.7,0.6,kalman,M7_Kalman,KF,0.6967692299827162
+temporal,origin_2016,Severe Wasting,AFG,2013,2018,5,1.6,4.0,kalman,M7_Kalman,KF,3.802695838001505
+temporal,origin_2016,Severe Wasting,ALB,2009,2017,8,0.5,5.9,kalman,M7_Kalman,KF,3.920926799855239
+temporal,origin_2016,Severe Wasting,ARG,2005,2018,13,0.5,0.4,kalman,M7_Kalman,KF,0.3014173031831804
+temporal,origin_2016,Severe Wasting,AZE,2013,2023,10,0.6,1.1,kalman,M7_Kalman,KF,1.924716970227149
+temporal,origin_2016,Severe Wasting,BDI,2016,2018,2,0.8,0.9,kalman,M7_Kalman,KF,1.358879592133439
+temporal,origin_2016,Severe Wasting,BEL,2014,2023,9,0.1,0.0,kalman,M7_Kalman,KF,0.26030543533382533
+temporal,origin_2016,Severe Wasting,BEN,2014,2018,4,1.1,0.9,kalman,M7_Kalman,KF,0.7447849062930534
+temporal,origin_2016,Severe Wasting,BFA,2016,2017,1,1.9,1.4,kalman,M7_Kalman,KF,1.64688516198733
+temporal,origin_2016,Severe Wasting,BGD,2015,2018,3,1.5,3.15,kalman,M7_Kalman,KF,3.02103289259541
+temporal,origin_2016,Severe Wasting,BRA,2007,2019,12,0.8,0.4,kalman,M7_Kalman,KF,0.4777260567002706
+temporal,origin_2016,Severe Wasting,BTN,2010,2023,13,1.6,2.0,kalman,M7_Kalman,KF,1.951150497549679
+temporal,origin_2016,Severe Wasting,CAF,2014,2018,4,1.6,1.3,kalman,M7_Kalman,KF,1.2577301132673873
+temporal,origin_2016,Severe Wasting,CIV,2016,2021,5,2.4,1.2,kalman,M7_Kalman,KF,0.7113162780121757
+temporal,origin_2016,Severe Wasting,CMR,2014,2018,4,1.6,1.3,kalman,M7_Kalman,KF,1.1123582152411284
+temporal,origin_2016,Severe Wasting,COD,2013,2017,4,2.0,2.9,kalman,M7_Kalman,KF,2.6780231348769363
+temporal,origin_2016,Severe Wasting,COM,2012,2022,10,1.2,4.5,kalman,M7_Kalman,KF,4.443989370969816
+temporal,origin_2016,Severe Wasting,DJI,2013,2019,6,2.6,3.4,kalman,M7_Kalman,KF,3.2836420178999504
+temporal,origin_2016,Severe Wasting,DOM,2013,2019,6,0.5,0.8,kalman,M7_Kalman,KF,0.6884799316880114
+temporal,origin_2016,Severe Wasting,DZA,2012,2019,7,1.3,1.4,kalman,M7_Kalman,KF,1.4348710404681828
+temporal,origin_2016,Severe Wasting,ECU,2014,2023,9,0.1,0.6,kalman,M7_Kalman,KF,0.46513194398081276
+temporal,origin_2016,Severe Wasting,EGY,2014,2021,7,1.5,4.8,kalman,M7_Kalman,KF,4.201515114149238
+temporal,origin_2016,Severe Wasting,ETH,2016,2019,3,1.1,3.0,kalman,M7_Kalman,KF,2.863158531726928
+temporal,origin_2016,Severe Wasting,FIN,2016,2017,1,0.1,0.1,kalman,M7_Kalman,KF,0.07671980739037101
+temporal,origin_2016,Severe Wasting,FJI,2014,2021,7,1.1,2.0,kalman,M7_Kalman,KF,2.256400045504328
+temporal,origin_2016,Severe Wasting,GAB,2012,2020,8,0.9,1.3,kalman,M7_Kalman,KF,0.519086192492381
+temporal,origin_2016,Severe Wasting,GBR,2016,2017,1,0.2,0.1,kalman,M7_Kalman,KF,0.06350727646224853
+temporal,origin_2016,Severe Wasting,GEO,2009,2018,9,0.1,0.3,kalman,M7_Kalman,KF,0.3709765258084654
+temporal,origin_2016,Severe Wasting,GHA,2014,2017,3,1.1,0.7,kalman,M7_Kalman,KF,0.997163707796324
+temporal,origin_2016,Severe Wasting,GIN,2016,2018,2,3.6,2.9,kalman,M7_Kalman,KF,2.3872454478966496
+temporal,origin_2016,Severe Wasting,GMB,2013,2018,5,1.15,4.3,kalman,M7_Kalman,KF,1.9241756474785539
+temporal,origin_2016,Severe Wasting,GNB,2014,2019,5,1.25,1.4,kalman,M7_Kalman,KF,0.6429164652730447
+temporal,origin_2016,Severe Wasting,GTM,2015,2021,6,0.2,0.35,kalman,M7_Kalman,KF,0.17382833952984367
+temporal,origin_2016,Severe Wasting,GUY,2014,2019,5,1.9,1.7,kalman,M7_Kalman,KF,1.2573038897444575
+temporal,origin_2016,Severe Wasting,HND,2012,2019,7,0.5,0.3,kalman,M7_Kalman,KF,0.01079682195760312
+temporal,origin_2016,Severe Wasting,HTI,2013,2017,4,0.8,1.8,kalman,M7_Kalman,KF,1.4653917026826133
+temporal,origin_2016,Severe Wasting,IDN,2013,2018,5,3.6,6.7,kalman,M7_Kalman,KF,6.6145355853067285
+temporal,origin_2016,Severe Wasting,IND,2015,2017,2,4.8,7.7,kalman,M7_Kalman,KF,6.51543592076156
+temporal,origin_2016,Severe Wasting,IRN,2010,2017,7,0.9,1.4,kalman,M7_Kalman,KF,1.6109519783578807
+temporal,origin_2016,Severe Wasting,IRQ,2011,2018,7,0.9,2.7,kalman,M7_Kalman,KF,2.5052831358977534
+temporal,origin_2016,Severe Wasting,JAM,2016,2018,2,1.0,0.5,kalman,M7_Kalman,KF,0.7036990300621232
+temporal,origin_2016,Severe Wasting,JOR,2012,2019,7,0.3,0.7,kalman,M7_Kalman,KF,0.3488325674306352
+temporal,origin_2016,Severe Wasting,KEN,2016,2022,6,0.6,2.3,kalman,M7_Kalman,KF,1.2649018139900492
+temporal,origin_2016,Severe Wasting,KGZ,2014,2018,4,0.7,0.8,kalman,M7_Kalman,KF,0.41356356827604546
+temporal,origin_2016,Severe Wasting,KHM,2014,2021,7,2.4,2.5,kalman,M7_Kalman,KF,2.5335966728542956
+temporal,origin_2016,Severe Wasting,KOR,2014,2017,3,0.1,0.1,kalman,M7_Kalman,KF,0.10768110827681905
+temporal,origin_2016,Severe Wasting,KWT,2016,2017,1,0.7,0.5,kalman,M7_Kalman,KF,0.43605042346874834
+temporal,origin_2016,Severe Wasting,LAO,2015,2017,2,3.0,2.4,kalman,M7_Kalman,KF,2.222869930905461
+temporal,origin_2016,Severe Wasting,LBN,2004,2021,17,0.3,2.9,kalman,M7_Kalman,KF,2.1519917295250726
+temporal,origin_2016,Severe Wasting,LBR,2016,2019,3,0.5,0.7,kalman,M7_Kalman,KF,0.7445313950875194
+temporal,origin_2016,Severe Wasting,LBY,2014,2022,8,0.9,5.3,kalman,M7_Kalman,KF,3.97399407389016
+temporal,origin_2016,Severe Wasting,LKA,2016,2019,3,1.5,3.1,kalman,M7_Kalman,KF,3.130673114885578
+temporal,origin_2016,Severe Wasting,LSO,2014,2018,4,0.8,0.6,kalman,M7_Kalman,KF,0.8432594851530278
+temporal,origin_2016,Severe Wasting,MAR,2011,2017,6,1.1,1.0,kalman,M7_Kalman,KF,1.367084123885461
+temporal,origin_2016,Severe Wasting,MDG,2012,2018,6,1.0,0.9,kalman,M7_Kalman,KF,1.0393800337150296
+temporal,origin_2016,Severe Wasting,MDV,2009,2017,8,2.0,2.7,kalman,M7_Kalman,KF,3.6323025503940816
+temporal,origin_2016,Severe Wasting,MEX,2016,2019,3,0.4,0.3,kalman,M7_Kalman,KF,0.35250410608036553
+temporal,origin_2016,Severe Wasting,MKD,2011,2019,8,0.5,0.2,kalman,M7_Kalman,KF,0.45349860681428317
+temporal,origin_2016,Severe Wasting,MLI,2016,2017,1,2.5,2.2,kalman,M7_Kalman,KF,2.5569200324899413
+temporal,origin_2016,Severe Wasting,MMR,2016,2018,2,0.9,1.3,kalman,M7_Kalman,KF,1.8443018316893793
+temporal,origin_2016,Severe Wasting,MNE,2013,2018,5,0.5,1.2,kalman,M7_Kalman,KF,1.479580408917514
+temporal,origin_2016,Severe Wasting,MNG,2016,2018,2,0.3,0.4,kalman,M7_Kalman,KF,0.6617024559116208
+temporal,origin_2016,Severe Wasting,MOZ,2015,2020,5,1.0,1.7,kalman,M7_Kalman,KF,1.710069008622944
+temporal,origin_2016,Severe Wasting,MRT,2015,2018,3,2.3,3.5,kalman,M7_Kalman,KF,2.623179582125701
+temporal,origin_2016,Severe Wasting,MWI,2016,2017,1,0.2,0.7999999999999999,kalman,M7_Kalman,KF,0.9352994395882513
+temporal,origin_2016,Severe Wasting,MYS,2016,2019,3,3.6,3.8,kalman,M7_Kalman,KF,3.4539247662870483
+temporal,origin_2016,Severe Wasting,NER,2016,2018,2,3.0,2.1,kalman,M7_Kalman,KF,2.495521087414316
+temporal,origin_2016,Severe Wasting,NGA,2016,2018,2,1.6,2.9,kalman,M7_Kalman,KF,2.2606801593902013
+temporal,origin_2016,Severe Wasting,NPL,2016,2019,3,2.9,2.2,kalman,M7_Kalman,KF,2.778664493740458
+temporal,origin_2016,Severe Wasting,NRU,2007,2023,16,0.3,0.2,kalman,M7_Kalman,KF,0.09023612966476241
+temporal,origin_2016,Severe Wasting,OMN,2014,2017,3,3.1,2.4,kalman,M7_Kalman,KF,1.1351912355250664
+temporal,origin_2016,Severe Wasting,PAK,2013,2018,5,2.4,3.3,kalman,M7_Kalman,KF,4.436162000156463
+temporal,origin_2016,Severe Wasting,PAN,2008,2019,11,0.3,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Severe Wasting,PER,2016,2017,1,0.1,0.15000000000000002,kalman,M7_Kalman,KF,0.1194272018106302
+temporal,origin_2016,Severe Wasting,PHL,2015,2018,3,0.9,1.6,kalman,M7_Kalman,KF,1.8188323709497176
+temporal,origin_2016,Severe Wasting,POL,2011,2018,7,0.1,0.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Severe Wasting,PRK,2012,2017,5,0.5,0.6,kalman,M7_Kalman,KF,1.123020675061671
+temporal,origin_2016,Severe Wasting,PSE,2014,2020,6,0.6,0.3,kalman,M7_Kalman,KF,0.44980852829937207
+temporal,origin_2016,Severe Wasting,RWA,2015,2018,3,0.4,0.6,kalman,M7_Kalman,KF,0.9080760375440586
+temporal,origin_2016,Severe Wasting,SAU,2016,2017,1,1.7,0.8,kalman,M7_Kalman,KF,1.2059532981699181
+temporal,origin_2016,Severe Wasting,SEN,2016,2017,1,1.5,1.2,kalman,M7_Kalman,KF,1.0821202310562796
+temporal,origin_2016,Severe Wasting,SLE,2014,2017,3,1.5499999999999998,1.0,kalman,M7_Kalman,KF,1.0735324781135995
+temporal,origin_2016,Severe Wasting,SLV,2014,2021,7,0.7,0.4,kalman,M7_Kalman,KF,0.03910794718611013
+temporal,origin_2016,Severe Wasting,SRB,2014,2019,5,0.5,1.1,kalman,M7_Kalman,KF,1.0901885660533708
+temporal,origin_2016,Severe Wasting,STP,2014,2019,5,1.4,0.8,kalman,M7_Kalman,KF,0.5754983289952453
+temporal,origin_2016,Severe Wasting,SUR,2010,2018,8,1.0,0.8,kalman,M7_Kalman,KF,0.9728023157875717
+temporal,origin_2016,Severe Wasting,SWZ,2014,2021,7,0.5,0.4,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Severe Wasting,TCD,2015,2017,2,3.6,3.6,kalman,M7_Kalman,KF,3.678781037049369
+temporal,origin_2016,Severe Wasting,TGO,2014,2017,3,1.1,1.5,kalman,M7_Kalman,KF,0.47504239273574433
+temporal,origin_2016,Severe Wasting,THA,2016,2019,3,2.7,1.4,kalman,M7_Kalman,KF,1.5697486297949006
+temporal,origin_2016,Severe Wasting,TJK,2016,2017,1,1.8,1.2,kalman,M7_Kalman,KF,1.8762052295596423
+temporal,origin_2016,Severe Wasting,TKM,2015,2019,4,1.1,1.1,kalman,M7_Kalman,KF,1.1217113017382638
+temporal,origin_2016,Severe Wasting,TLS,2014,2020,6,1.5,2.6,kalman,M7_Kalman,KF,3.3410029402471544
+temporal,origin_2016,Severe Wasting,TON,2012,2019,7,0.4,2.1,kalman,M7_Kalman,KF,1.9129396987094904
+temporal,origin_2016,Severe Wasting,TUN,2012,2018,6,0.9,1.7,kalman,M7_Kalman,KF,1.0510852993678286
+temporal,origin_2016,Severe Wasting,TUR,2013,2018,5,0.6,0.5,kalman,M7_Kalman,KF,0.24800749511819933
+temporal,origin_2016,Severe Wasting,TUV,2007,2019,12,1.3,0.9,kalman,M7_Kalman,KF,0.9812047342057066
+temporal,origin_2016,Severe Wasting,TZA,2015,2018,3,0.4,1.2,kalman,M7_Kalman,KF,1.0155548077297718
+temporal,origin_2016,Severe Wasting,UGA,2016,2018,2,0.7,1.3,kalman,M7_Kalman,KF,1.196711641360373
+temporal,origin_2016,Severe Wasting,URY,2016,2018,2,0.2,0.3,kalman,M7_Kalman,KF,0.2761561574512906
+temporal,origin_2016,Severe Wasting,USA,2016,2018,2,0.0,0.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Severe Wasting,UZB,2006,2017,11,0.3,1.6,kalman,M7_Kalman,KF,1.5588032088863346
+temporal,origin_2016,Severe Wasting,VNM,2015,2017,2,1.2,1.4,kalman,M7_Kalman,KF,2.3252063670099856
+temporal,origin_2016,Severe Wasting,WSM,2014,2019,5,1.2,1.3,kalman,M7_Kalman,KF,1.2426542985170863
+temporal,origin_2016,Severe Wasting,YEM,2013,2021,8,1.4,5.4,kalman,M7_Kalman,KF,4.867258474126141
+temporal,origin_2016,Severe Wasting,ZAF,2016,2017,1,1.7,0.6,kalman,M7_Kalman,KF,1.2576322480173636
+temporal,origin_2016,Severe Wasting,ZMB,2013,2018,5,1.5,2.5,kalman,M7_Kalman,KF,2.210765786691255
+temporal,origin_2016,Severe Wasting,ZWE,2015,2019,4,0.3,1.1,kalman,M7_Kalman,KF,0.7207738550932891
+temporal,origin_2019,Severe Wasting,AFG,2018,2022,4,1.2,1.6,kalman,M7_Kalman,KF,1.6254075920564204
+temporal,origin_2019,Severe Wasting,AZE,2013,2023,10,0.6,1.1,kalman,M7_Kalman,KF,1.7077209297182732
+temporal,origin_2019,Severe Wasting,BDI,2019,2020,1,0.9,1.0,kalman,M7_Kalman,KF,0.8156807160570506
+temporal,origin_2019,Severe Wasting,BEL,2014,2023,9,0.1,0.0,kalman,M7_Kalman,KF,0.04485617737827963
+temporal,origin_2019,Severe Wasting,BEN,2018,2021,3,2.4,1.1,kalman,M7_Kalman,KF,0.48916527776406027
+temporal,origin_2019,Severe Wasting,BFA,2019,2020,1,1.25,1.0,kalman,M7_Kalman,KF,1.1930317635686534
+temporal,origin_2019,Severe Wasting,BGD,2019,2022,3,1.7,2.05,kalman,M7_Kalman,KF,1.9327660351360476
+temporal,origin_2019,Severe Wasting,BTN,2010,2023,13,1.6,2.0,kalman,M7_Kalman,KF,1.098662367010008
+temporal,origin_2019,Severe Wasting,CAF,2019,2022,3,1.6,1.2,kalman,M7_Kalman,KF,0.8356909151316128
+temporal,origin_2019,Severe Wasting,CIV,2016,2021,5,2.4,1.2,kalman,M7_Kalman,KF,0.36940003638122376
+temporal,origin_2019,Severe Wasting,COD,2017,2023,6,1.9,2.0,kalman,M7_Kalman,KF,1.386460680219964
+temporal,origin_2019,Severe Wasting,COM,2012,2022,10,1.2,4.5,kalman,M7_Kalman,KF,3.882815818208105
+temporal,origin_2019,Severe Wasting,DJI,2019,2023,4,2.3,2.6,kalman,M7_Kalman,KF,2.42724958885601
+temporal,origin_2019,Severe Wasting,ECU,2014,2023,9,0.1,0.6,kalman,M7_Kalman,KF,0.398297027214581
+temporal,origin_2019,Severe Wasting,EGY,2014,2021,7,1.5,4.8,kalman,M7_Kalman,KF,4.1115537315586375
+temporal,origin_2019,Severe Wasting,FIN,2019,2020,1,0.1,0.1,kalman,M7_Kalman,KF,0.047930221554574
+temporal,origin_2019,Severe Wasting,FJI,2014,2021,7,1.1,2.0,kalman,M7_Kalman,KF,2.5082392120037396
+temporal,origin_2019,Severe Wasting,GAB,2012,2020,8,0.9,1.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Severe Wasting,GHA,2017,2022,5,1.2,1.1,kalman,M7_Kalman,KF,0.3801969815022024
+temporal,origin_2019,Severe Wasting,GIN,2018,2022,4,1.3,3.6,kalman,M7_Kalman,KF,2.3101058888037294
+temporal,origin_2019,Severe Wasting,GMB,2018,2020,2,0.6,1.15,kalman,M7_Kalman,KF,1.259742170810565
+temporal,origin_2019,Severe Wasting,GTM,2015,2021,6,0.2,0.35,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Severe Wasting,HTI,2017,2023,6,0.9,0.8,kalman,M7_Kalman,KF,1.040982665128797
+temporal,origin_2019,Severe Wasting,IDN,2019,2021,2,1.2,1.9,kalman,M7_Kalman,KF,3.132282823117587
+temporal,origin_2019,Severe Wasting,IND,2017,2020,3,7.5,4.8,kalman,M7_Kalman,KF,4.835623604668884
+temporal,origin_2019,Severe Wasting,JOR,2019,2023,4,0.4,0.3,kalman,M7_Kalman,KF,0.08891945782938893
+temporal,origin_2019,Severe Wasting,KEN,2016,2022,6,0.6,2.3,kalman,M7_Kalman,KF,0.9023749643206576
+temporal,origin_2019,Severe Wasting,KGZ,2018,2021,3,0.2,0.7,kalman,M7_Kalman,KF,0.11106294569711828
+temporal,origin_2019,Severe Wasting,KHM,2014,2021,7,2.4,2.5,kalman,M7_Kalman,KF,2.0490280473673623
+temporal,origin_2019,Severe Wasting,KOR,2017,2020,3,0.1,0.1,kalman,M7_Kalman,KF,0.07351854097904226
+temporal,origin_2019,Severe Wasting,KWT,2019,2020,1,0.7,0.7,kalman,M7_Kalman,KF,0.4429666598451654
+temporal,origin_2019,Severe Wasting,LAO,2017,2023,6,2.7,3.0,kalman,M7_Kalman,KF,2.255764468567183
+temporal,origin_2019,Severe Wasting,LBN,2004,2021,17,0.3,2.9,kalman,M7_Kalman,KF,1.9174094708420233
+temporal,origin_2019,Severe Wasting,LBY,2014,2022,8,0.9,5.3,kalman,M7_Kalman,KF,3.747319838458982
+temporal,origin_2019,Severe Wasting,LKA,2019,2020,1,1.2,1.5,kalman,M7_Kalman,KF,2.299018821071965
+temporal,origin_2019,Severe Wasting,LSO,2018,2024,6,0.2,0.8,kalman,M7_Kalman,KF,0.625222373940838
+temporal,origin_2019,Severe Wasting,MDG,2018,2021,3,1.5,1.0,kalman,M7_Kalman,KF,0.662069482774731
+temporal,origin_2019,Severe Wasting,MEX,2019,2020,1,0.4,0.4,kalman,M7_Kalman,KF,0.1925963859890409
+temporal,origin_2019,Severe Wasting,MLI,2019,2020,1,1.4,4.5,kalman,M7_Kalman,KF,3.0676175439364712
+temporal,origin_2019,Severe Wasting,MNG,2018,2023,5,0.9,0.3,kalman,M7_Kalman,KF,0.43788237251492307
+temporal,origin_2019,Severe Wasting,MOZ,2015,2020,5,1.0,1.7,kalman,M7_Kalman,KF,1.3433647541937124
+temporal,origin_2019,Severe Wasting,MRT,2019,2020,1,1.0,1.8,kalman,M7_Kalman,KF,1.8948366758433242
+temporal,origin_2019,Severe Wasting,MWI,2019,2020,1,0.44999999999999996,0.7,kalman,M7_Kalman,KF,0.46652636445874074
+temporal,origin_2019,Severe Wasting,NER,2019,2020,1,2.5,2.4,kalman,M7_Kalman,KF,2.388222583855706
+temporal,origin_2019,Severe Wasting,NGA,2018,2020,2,1.4,1.6,kalman,M7_Kalman,KF,1.5704679010342586
+temporal,origin_2019,Severe Wasting,NPL,2019,2022,3,0.8,2.9,kalman,M7_Kalman,KF,2.6515859424522046
+temporal,origin_2019,Severe Wasting,NRU,2007,2023,16,0.3,0.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Severe Wasting,PER,2019,2020,1,0.1,0.2,kalman,M7_Kalman,KF,0.08743561204099405
+temporal,origin_2019,Severe Wasting,PHL,2019,2021,2,0.8,0.9,kalman,M7_Kalman,KF,1.0696023414244982
+temporal,origin_2019,Severe Wasting,PSE,2014,2020,6,0.6,0.3,kalman,M7_Kalman,KF,0.3245156709241726
+temporal,origin_2019,Severe Wasting,RWA,2018,2020,2,0.2,0.4,kalman,M7_Kalman,KF,0.4387065445902394
+temporal,origin_2019,Severe Wasting,SAU,2019,2020,1,1.2,0.9,kalman,M7_Kalman,KF,1.0608524589903177
+temporal,origin_2019,Severe Wasting,SEN,2019,2023,4,1.1,1.7000000000000002,kalman,M7_Kalman,KF,0.8137048812726504
+temporal,origin_2019,Severe Wasting,SLE,2019,2021,2,2.4,1.1,kalman,M7_Kalman,KF,0.8794260045371194
+temporal,origin_2019,Severe Wasting,SLV,2014,2021,7,0.7,0.4,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Severe Wasting,SWZ,2014,2021,7,0.5,0.4,kalman,M7_Kalman,KF,0.08759144734295954
+temporal,origin_2019,Severe Wasting,TCD,2019,2020,1,2.1,3.55,kalman,M7_Kalman,KF,3.449344226230769
+temporal,origin_2019,Severe Wasting,THA,2019,2022,3,2.5,2.7,kalman,M7_Kalman,KF,1.9332348897329348
+temporal,origin_2019,Severe Wasting,TJK,2017,2023,6,1.6,1.8,kalman,M7_Kalman,KF,1.2485541562980869
+temporal,origin_2019,Severe Wasting,TLS,2014,2020,6,1.5,2.6,kalman,M7_Kalman,KF,2.740753903642641
+temporal,origin_2019,Severe Wasting,TZA,2018,2021,3,0.9,0.4,kalman,M7_Kalman,KF,0.4368887791937527
+temporal,origin_2019,Severe Wasting,UGA,2018,2020,2,1.0,0.7,kalman,M7_Kalman,KF,0.6976026009560978
+temporal,origin_2019,Severe Wasting,UZB,2017,2021,4,1.1,0.3,kalman,M7_Kalman,KF,0.521661261959254
+temporal,origin_2019,Severe Wasting,VNM,2019,2020,1,1.0,1.0,kalman,M7_Kalman,KF,1.3587792943963117
+temporal,origin_2019,Severe Wasting,YEM,2013,2021,8,1.4,5.4,kalman,M7_Kalman,KF,4.791966953261532
+temporal,origin_2019,Severe Wasting,ZWE,2019,2024,5,1.6,0.3,kalman,M7_Kalman,KF,0.03065374508973895
+temporal,origin_2010,Wasting,AFG,2004,2013,9,9.5,9.1,kalman,M7_Kalman,KF,11.295509341305397
+temporal,origin_2010,Wasting,AGO,2007,2015,8,4.9,8.2,kalman,M7_Kalman,KF,6.978196907461114
+temporal,origin_2010,Wasting,ALB,2009,2017,8,1.6,9.6,kalman,M7_Kalman,KF,8.619975984991669
+temporal,origin_2010,Wasting,ARG,2005,2018,13,1.7,1.7,kalman,M7_Kalman,KF,0.7649188553560717
+temporal,origin_2010,Wasting,ARM,2010,2016,6,4.4,4.1,kalman,M7_Kalman,KF,3.8015493046736952
+temporal,origin_2010,Wasting,AZE,2006,2011,5,6.6,6.8,kalman,M7_Kalman,KF,5.8465788984480245
+temporal,origin_2010,Wasting,BDI,2010,2012,2,8.0,6.0,kalman,M7_Kalman,KF,5.991645680245597
+temporal,origin_2010,Wasting,BEN,2008,2014,6,4.5,5.1,kalman,M7_Kalman,KF,3.499359443086388
+temporal,origin_2010,Wasting,BFA,2010,2011,1,10.4,13.2,kalman,M7_Kalman,KF,12.75074830573812
+temporal,origin_2010,Wasting,BGD,2007,2011,4,13.85,17.5,kalman,M7_Kalman,KF,17.17297233370109
+temporal,origin_2010,Wasting,BGR,2007,2014,7,5.9,4.7,kalman,M7_Kalman,KF,3.7394736682212857
+temporal,origin_2010,Wasting,BIH,2006,2012,6,2.3,4.0,kalman,M7_Kalman,KF,3.9304496106695237
+temporal,origin_2010,Wasting,BLR,2005,2019,14,1.3,2.2,kalman,M7_Kalman,KF,0.5553496733587502
+temporal,origin_2010,Wasting,BLZ,2006,2011,5,3.3,1.9,kalman,M7_Kalman,KF,1.3272328651563778
+temporal,origin_2010,Wasting,BOL,2008,2012,4,1.5,1.4,kalman,M7_Kalman,KF,1.0256619710855523
+temporal,origin_2010,Wasting,BRA,2007,2019,12,3.4,1.8,kalman,M7_Kalman,KF,0.7966090282079155
+temporal,origin_2010,Wasting,BTN,2010,2023,13,5.1,5.9,kalman,M7_Kalman,KF,7.978796574594305
+temporal,origin_2010,Wasting,CAF,2010,2012,2,7.4,7.4,kalman,M7_Kalman,KF,7.199500890338314
+temporal,origin_2010,Wasting,CHL,2008,2013,5,0.3,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,CHN,2010,2013,3,1.9,2.3,kalman,M7_Kalman,KF,2.28816951379534
+temporal,origin_2010,Wasting,CIV,2007,2011,4,5.3,14.3,kalman,M7_Kalman,KF,9.191526372299371
+temporal,origin_2010,Wasting,CMR,2006,2011,5,5.7,7.6,kalman,M7_Kalman,KF,6.60426550011311
+temporal,origin_2010,Wasting,COD,2010,2013,3,8.1,8.5,kalman,M7_Kalman,KF,8.124016445031243
+temporal,origin_2010,Wasting,COG,2005,2011,6,6.0,8.0,kalman,M7_Kalman,KF,6.862327729253289
+temporal,origin_2010,Wasting,COL,2010,2016,6,1.6,0.9,kalman,M7_Kalman,KF,0.4247648267835017
+temporal,origin_2010,Wasting,COM,2000,2012,12,11.2,13.3,kalman,M7_Kalman,KF,11.430491015449691
+temporal,origin_2010,Wasting,CPV,1994,2018,24,2.4,6.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,CRI,2008,2018,10,1.8,0.7,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,CUB,2000,2019,19,2.0,2.4,kalman,M7_Kalman,KF,2.625648597517824
+temporal,origin_2010,Wasting,DEU,2004,2016,12,0.5,1.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,DJI,1996,2011,15,10.8,15.3,kalman,M7_Kalman,KF,13.822895836258938
+temporal,origin_2010,Wasting,DOM,2007,2013,6,2.4,2.3,kalman,M7_Kalman,KF,2.2174996808593455
+temporal,origin_2010,Wasting,DZA,2006,2012,6,4.1,4.1,kalman,M7_Kalman,KF,3.674398359213293
+temporal,origin_2010,Wasting,ECU,2006,2012,6,2.4,2.1,kalman,M7_Kalman,KF,1.449253385453848
+temporal,origin_2010,Wasting,EGY,2008,2014,6,9.5,7.9,kalman,M7_Kalman,KF,7.1255346190880795
+temporal,origin_2010,Wasting,ETH,2005,2011,6,9.8,12.4,kalman,M7_Kalman,KF,11.807024248855388
+temporal,origin_2010,Wasting,FJI,2004,2014,10,7.0,6.4,kalman,M7_Kalman,KF,7.705626132278
+temporal,origin_2010,Wasting,GAB,2000,2012,12,3.4,4.2,kalman,M7_Kalman,KF,2.4913443639160615
+temporal,origin_2010,Wasting,GBR,2010,2011,1,0.8500000000000001,0.30000000000000004,kalman,M7_Kalman,KF,0.2776936443134501
+temporal,origin_2010,Wasting,GEO,2009,2018,9,0.6,1.3,kalman,M7_Kalman,KF,1.2687284121157312
+temporal,origin_2010,Wasting,GHA,2008,2011,3,6.2,8.7,kalman,M7_Kalman,KF,6.801709848176192
+temporal,origin_2010,Wasting,GIN,2007,2012,5,7.55,7.2,kalman,M7_Kalman,KF,5.874883580110668
+temporal,origin_2010,Wasting,GMB,2010,2012,2,9.5,10.2,kalman,M7_Kalman,KF,9.413766952492537
+temporal,origin_2010,Wasting,GNB,2010,2012,2,6.2,5.9,kalman,M7_Kalman,KF,5.068505485103812
+temporal,origin_2010,Wasting,GNQ,2004,2011,7,3.1,2.7,kalman,M7_Kalman,KF,1.7189933662382346
+temporal,origin_2010,Wasting,GTM,2009,2015,6,1.35,1.0,kalman,M7_Kalman,KF,0.07990216895624791
+temporal,origin_2010,Wasting,GUY,2009,2014,5,6.4,5.5,kalman,M7_Kalman,KF,5.73465805230283
+temporal,origin_2010,Wasting,HND,2006,2012,6,1.4,1.4,kalman,M7_Kalman,KF,0.21352660747319463
+temporal,origin_2010,Wasting,HTI,2006,2012,6,4.6,10.2,kalman,M7_Kalman,KF,9.537812331854708
+temporal,origin_2010,Wasting,IDN,2010,2013,3,13.5,12.3,kalman,M7_Kalman,KF,11.786035720214926
+temporal,origin_2010,Wasting,IND,2006,2014,8,15.1,20.0,kalman,M7_Kalman,KF,21.36919890004369
+temporal,origin_2010,Wasting,IRN,2010,2017,7,4.3,4.0,kalman,M7_Kalman,KF,5.340912912691682
+temporal,origin_2010,Wasting,IRQ,2006,2011,5,6.5,5.8,kalman,M7_Kalman,KF,5.636797066196759
+temporal,origin_2010,Wasting,JAM,2010,2012,2,3.0,4.8,kalman,M7_Kalman,KF,3.370874915163312
+temporal,origin_2010,Wasting,JOR,2009,2012,3,2.4,1.6,kalman,M7_Kalman,KF,1.5805933467685223
+temporal,origin_2010,Wasting,KAZ,2010,2015,5,3.1,4.1,kalman,M7_Kalman,KF,2.8112070104225557
+temporal,origin_2010,Wasting,KEN,2008,2011,3,6.0,6.9,kalman,M7_Kalman,KF,6.568100430137437
+temporal,origin_2010,Wasting,KGZ,2009,2012,3,2.8,1.4,kalman,M7_Kalman,KF,0.917005468164604
+temporal,origin_2010,Wasting,KHM,2010,2014,4,9.7,11.0,kalman,M7_Kalman,KF,9.836980661781613
+temporal,origin_2010,Wasting,KIR,1985,2018,33,3.5,12.6,kalman,M7_Kalman,KF,9.133731914168933
+temporal,origin_2010,Wasting,KOR,2008,2011,3,0.5,0.7,kalman,M7_Kalman,KF,0.6462162583843241
+temporal,origin_2010,Wasting,KWT,2010,2011,1,1.7,2.4,kalman,M7_Kalman,KF,2.209619779840133
+temporal,origin_2010,Wasting,LAO,2006,2011,5,5.9,7.4,kalman,M7_Kalman,KF,6.684990678013736
+temporal,origin_2010,Wasting,LBN,2004,2021,17,1.4,6.6,kalman,M7_Kalman,KF,5.908479806171256
+temporal,origin_2010,Wasting,LBR,2010,2013,3,5.6,4.0,kalman,M7_Kalman,KF,3.2048187923492972
+temporal,origin_2010,Wasting,LBY,2007,2014,7,10.2,6.5,kalman,M7_Kalman,KF,5.641704102526286
+temporal,origin_2010,Wasting,LKA,2009,2012,3,21.3,11.8,kalman,M7_Kalman,KF,12.778506771172259
+temporal,origin_2010,Wasting,LSO,2009,2014,5,2.8,3.8,kalman,M7_Kalman,KF,2.3554427834897034
+temporal,origin_2010,Wasting,MAR,2003,2011,8,2.3,10.8,kalman,M7_Kalman,KF,9.028409318929022
+temporal,origin_2010,Wasting,MDA,2005,2012,7,1.9,5.8,kalman,M7_Kalman,KF,5.010439527939552
+temporal,origin_2010,Wasting,MDG,2004,2011,7,5.7,10.8,kalman,M7_Kalman,KF,10.091535352289506
+temporal,origin_2010,Wasting,MDV,2009,2017,8,9.1,10.6,kalman,M7_Kalman,KF,12.150844826704363
+temporal,origin_2010,Wasting,MEX,2006,2012,6,1.6,2.0,kalman,M7_Kalman,KF,1.7279114917695866
+temporal,origin_2010,Wasting,MKD,2005,2011,6,1.8,3.4,kalman,M7_Kalman,KF,2.5239401624344686
+temporal,origin_2010,Wasting,MLI,2010,2011,1,10.4,8.9,kalman,M7_Kalman,KF,8.66149423568189
+temporal,origin_2010,Wasting,MMR,2009,2016,7,6.6,7.9,kalman,M7_Kalman,KF,6.641904663038818
+temporal,origin_2010,Wasting,MNE,2005,2013,8,2.8,4.2,kalman,M7_Kalman,KF,3.991780044077767
+temporal,origin_2010,Wasting,MNG,2010,2013,3,1.0,1.7000000000000002,kalman,M7_Kalman,KF,1.7311928808878347
+temporal,origin_2010,Wasting,MOZ,2008,2011,3,6.1,4.2,kalman,M7_Kalman,KF,3.9740897939240694
+temporal,origin_2010,Wasting,MRT,2008,2011,3,13.9,8.1,kalman,M7_Kalman,KF,7.593482714792342
+temporal,origin_2010,Wasting,MWI,2010,2014,4,3.8,4.0,kalman,M7_Kalman,KF,2.8946151107184934
+temporal,origin_2010,Wasting,MYS,2006,2015,9,8.1,13.2,kalman,M7_Kalman,KF,11.554386653991552
+temporal,origin_2010,Wasting,NAM,2007,2013,6,7.1,7.6,kalman,M7_Kalman,KF,6.549399288006509
+temporal,origin_2010,Wasting,NER,2010,2011,1,12.4,16.0,kalman,M7_Kalman,KF,15.509739919104634
+temporal,origin_2010,Wasting,NGA,2003,2011,8,10.2,11.2,kalman,M7_Kalman,KF,8.932216089264102
+temporal,origin_2010,Wasting,NIC,2007,2012,5,2.2,1.5,kalman,M7_Kalman,KF,0.5161651533663794
+temporal,origin_2010,Wasting,NPL,2010,2011,1,11.2,13.7,kalman,M7_Kalman,KF,13.81480170763712
+temporal,origin_2010,Wasting,NRU,2007,2023,16,1.3,1.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,OMN,2009,2014,5,7.5,7.1,kalman,M7_Kalman,KF,6.896267551730294
+temporal,origin_2010,Wasting,PAK,2001,2011,10,14.9,14.1,kalman,M7_Kalman,KF,15.841234411482104
+temporal,origin_2010,Wasting,PAN,2008,2019,11,1.1,1.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,PER,2010,2011,1,0.4,0.95,kalman,M7_Kalman,KF,0.6385330205467895
+temporal,origin_2010,Wasting,PHL,2008,2011,3,7.0,6.6,kalman,M7_Kalman,KF,5.734463296246834
+temporal,origin_2010,Wasting,PRK,2009,2012,3,4.0,5.2,kalman,M7_Kalman,KF,5.61102427923226
+temporal,origin_2010,Wasting,PRY,2005,2012,7,2.6,1.1,kalman,M7_Kalman,KF,0.11724413873296424
+temporal,origin_2010,Wasting,PSE,2010,2014,4,1.2,3.3,kalman,M7_Kalman,KF,2.8118466358807614
+temporal,origin_2010,Wasting,QAT,1995,2021,26,1.2,2.1,kalman,M7_Kalman,KF,1.1239063018826374
+temporal,origin_2010,Wasting,RWA,2010,2012,2,3.1,2.9,kalman,M7_Kalman,KF,3.418705271738763
+temporal,origin_2010,Wasting,SAU,2004,2015,11,4.3,11.8,kalman,M7_Kalman,KF,10.459975802355991
+temporal,origin_2010,Wasting,SDN,2010,2014,4,16.3,15.4,kalman,M7_Kalman,KF,15.028480086345866
+temporal,origin_2010,Wasting,SEN,2005,2011,6,9.8,8.7,kalman,M7_Kalman,KF,6.89943667859093
+temporal,origin_2010,Wasting,SLB,2007,2015,8,8.5,4.3,kalman,M7_Kalman,KF,5.153091165093179
+temporal,origin_2010,Wasting,SLE,2010,2014,4,4.6,7.5,kalman,M7_Kalman,KF,6.361914790115659
+temporal,origin_2010,Wasting,SLV,2008,2014,6,2.1,1.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,SRB,2010,2014,4,3.9,3.5,kalman,M7_Kalman,KF,3.4342847332853563
+temporal,origin_2010,Wasting,STP,1986,2014,28,4.0,6.0,kalman,M7_Kalman,KF,1.9305075558705163
+temporal,origin_2010,Wasting,SUR,2010,2018,8,5.5,5.0,kalman,M7_Kalman,KF,4.303114330099912
+temporal,origin_2010,Wasting,SWZ,2010,2014,4,2.0,0.8,kalman,M7_Kalman,KF,0.10815419166469087
+temporal,origin_2010,Wasting,SYC,1988,2012,24,4.3,2.7,kalman,M7_Kalman,KF,0.6132619254304754
+temporal,origin_2010,Wasting,TCD,2010,2015,5,12.9,16.3,kalman,M7_Kalman,KF,15.556444247035783
+temporal,origin_2010,Wasting,TGO,2010,2012,2,5.5,4.75,kalman,M7_Kalman,KF,4.280455687214099
+temporal,origin_2010,Wasting,THA,2006,2012,6,6.7,4.7,kalman,M7_Kalman,KF,3.592089129713006
+temporal,origin_2010,Wasting,TJK,2009,2012,3,9.9,4.2,kalman,M7_Kalman,KF,3.8785673014244497
+temporal,origin_2010,Wasting,TKM,2006,2015,9,4.2,7.2,kalman,M7_Kalman,KF,4.967724680300002
+temporal,origin_2010,Wasting,TLS,2009,2013,4,9.9,18.9,kalman,M7_Kalman,KF,18.17015571468352
+temporal,origin_2010,Wasting,TON,1986,2012,26,5.2,1.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,TTO,2000,2011,11,6.4,5.2,kalman,M7_Kalman,KF,4.94968639948266
+temporal,origin_2010,Wasting,TUN,2006,2012,6,2.8,3.4,kalman,M7_Kalman,KF,2.581418767154624
+temporal,origin_2010,Wasting,TUR,2008,2013,5,1.9,1.0,kalman,M7_Kalman,KF,0.8750776942600202
+temporal,origin_2010,Wasting,TUV,2007,2019,12,2.8,3.3,kalman,M7_Kalman,KF,2.5074167405442145
+temporal,origin_2010,Wasting,TZA,2010,2011,1,6.2,4.9,kalman,M7_Kalman,KF,4.4233857398891425
+temporal,origin_2010,Wasting,UGA,2009,2011,2,4.199999999999999,4.4,kalman,M7_Kalman,KF,4.6704143153265765
+temporal,origin_2010,Wasting,URY,2007,2011,4,0.6,1.4,kalman,M7_Kalman,KF,1.391613058057584
+temporal,origin_2010,Wasting,USA,2010,2012,2,0.3,0.1,kalman,M7_Kalman,KF,0.046830868235186424
+temporal,origin_2010,Wasting,UZB,2006,2017,11,1.8,4.4,kalman,M7_Kalman,KF,2.0683247909886058
+temporal,origin_2010,Wasting,VNM,2010,2011,1,6.6,4.1,kalman,M7_Kalman,KF,4.860197602883413
+temporal,origin_2010,Wasting,VUT,2008,2013,5,4.7,5.9,kalman,M7_Kalman,KF,6.508993638306748
+temporal,origin_2010,Wasting,WSM,1999,2014,15,3.9,1.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Wasting,YEM,2005,2011,6,13.3,13.8,kalman,M7_Kalman,KF,13.671887160848277
+temporal,origin_2010,Wasting,ZAF,2008,2015,7,3.4,5.4,kalman,M7_Kalman,KF,3.232147448739218
+temporal,origin_2010,Wasting,ZMB,2007,2013,6,6.2,5.6,kalman,M7_Kalman,KF,5.034361483353352
+temporal,origin_2010,Wasting,ZWE,2010,2012,2,2.9,3.2,kalman,M7_Kalman,KF,2.735977773526313
+temporal,origin_2013,Wasting,AFG,2013,2018,5,5.1,9.5,kalman,M7_Kalman,KF,10.245921575968909
+temporal,origin_2013,Wasting,AGO,2007,2015,8,4.9,8.2,kalman,M7_Kalman,KF,6.851102137479687
+temporal,origin_2013,Wasting,ALB,2009,2017,8,1.6,9.6,kalman,M7_Kalman,KF,7.754048890636708
+temporal,origin_2013,Wasting,ARG,2005,2018,13,1.7,1.7,kalman,M7_Kalman,KF,1.6602923478764342
+temporal,origin_2013,Wasting,ARM,2010,2016,6,4.4,4.1,kalman,M7_Kalman,KF,3.540664021336738
+temporal,origin_2013,Wasting,AZE,2013,2023,10,3.5,3.2,kalman,M7_Kalman,KF,5.061277310267555
+temporal,origin_2013,Wasting,BDI,2012,2016,4,5.1,8.0,kalman,M7_Kalman,KF,7.738594712340684
+temporal,origin_2013,Wasting,BEN,2008,2014,6,4.5,5.1,kalman,M7_Kalman,KF,4.200052544702891
+temporal,origin_2013,Wasting,BFA,2013,2014,1,8.5,8.1,kalman,M7_Kalman,KF,8.732231360499625
+temporal,origin_2013,Wasting,BGD,2013,2014,1,12.7,12.9,kalman,M7_Kalman,KF,12.877957739426565
+temporal,origin_2013,Wasting,BGR,2007,2014,7,5.9,4.7,kalman,M7_Kalman,KF,3.5663459375072852
+temporal,origin_2013,Wasting,BLR,2005,2019,14,1.3,2.2,kalman,M7_Kalman,KF,0.27808687945123545
+temporal,origin_2013,Wasting,BLZ,2011,2015,4,1.8,3.3,kalman,M7_Kalman,KF,2.2868008281834653
+temporal,origin_2013,Wasting,BOL,2012,2016,4,2.0,1.5,kalman,M7_Kalman,KF,0.9591953870840295
+temporal,origin_2013,Wasting,BRA,2007,2019,12,3.4,1.8,kalman,M7_Kalman,KF,0.9420063491291033
+temporal,origin_2013,Wasting,BTN,2010,2023,13,5.1,5.9,kalman,M7_Kalman,KF,5.044073694185742
+temporal,origin_2013,Wasting,CAF,2012,2014,2,6.2,7.4,kalman,M7_Kalman,KF,7.227771061699388
+temporal,origin_2013,Wasting,CHL,2013,2014,1,0.3,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Wasting,CHN,2013,2017,4,1.9,1.9,kalman,M7_Kalman,KF,1.835862111695785
+temporal,origin_2013,Wasting,CIV,2012,2016,4,6.1,7.6,kalman,M7_Kalman,KF,4.60196423463043
+temporal,origin_2013,Wasting,CMR,2011,2014,3,5.2,5.7,kalman,M7_Kalman,KF,5.252256316633232
+temporal,origin_2013,Wasting,COD,2013,2017,4,6.4,8.1,kalman,M7_Kalman,KF,7.6832689114641735
+temporal,origin_2013,Wasting,COG,2011,2014,3,8.2,6.0,kalman,M7_Kalman,KF,5.612650007893638
+temporal,origin_2013,Wasting,COL,2010,2016,6,1.6,0.9,kalman,M7_Kalman,KF,0.5549659027495886
+temporal,origin_2013,Wasting,COM,2012,2022,10,5.1,11.2,kalman,M7_Kalman,KF,11.41355856287588
+temporal,origin_2013,Wasting,CPV,1994,2018,24,2.4,6.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Wasting,CRI,2008,2018,10,1.8,0.7,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Wasting,CUB,2000,2019,19,2.0,2.4,kalman,M7_Kalman,KF,2.622260665113079
+temporal,origin_2013,Wasting,DEU,2004,2016,12,0.5,1.0,kalman,M7_Kalman,KF,0.034138614870278916
+temporal,origin_2013,Wasting,DJI,2013,2019,6,10.6,13.9,kalman,M7_Kalman,KF,13.631698981120572
+temporal,origin_2013,Wasting,DOM,2013,2019,6,2.2,2.4,kalman,M7_Kalman,KF,2.2890216186260366
+temporal,origin_2013,Wasting,DZA,2012,2019,7,2.7,4.1,kalman,M7_Kalman,KF,3.059844558874754
+temporal,origin_2013,Wasting,ECU,2012,2014,2,1.6,2.4,kalman,M7_Kalman,KF,1.4980261212047534
+temporal,origin_2013,Wasting,EGY,2008,2014,6,9.5,7.9,kalman,M7_Kalman,KF,5.603809070826219
+temporal,origin_2013,Wasting,ETH,2011,2014,3,8.8,9.8,kalman,M7_Kalman,KF,10.201670958068377
+temporal,origin_2013,Wasting,FIN,2013,2014,1,1.2,1.2,kalman,M7_Kalman,KF,1.1470550498696925
+temporal,origin_2013,Wasting,FJI,2004,2014,10,7.0,6.4,kalman,M7_Kalman,KF,8.475879106015633
+temporal,origin_2013,Wasting,GAB,2012,2020,8,3.4,3.4,kalman,M7_Kalman,KF,1.955837794160659
+temporal,origin_2013,Wasting,GBR,2013,2014,1,0.4,0.30000000000000004,kalman,M7_Kalman,KF,0.28511932726828476
+temporal,origin_2013,Wasting,GEO,2009,2018,9,0.6,1.3,kalman,M7_Kalman,KF,2.116109035793247
+temporal,origin_2013,Wasting,GHA,2011,2014,3,4.7,6.2,kalman,M7_Kalman,KF,5.210267783397912
+temporal,origin_2013,Wasting,GIN,2012,2016,4,8.1,7.55,kalman,M7_Kalman,KF,5.895033543966127
+temporal,origin_2013,Wasting,GMB,2013,2018,5,6.1,11.0,kalman,M7_Kalman,KF,7.956410486591999
+temporal,origin_2013,Wasting,GNB,2012,2014,2,6.0,6.2,kalman,M7_Kalman,KF,4.681058103962297
+temporal,origin_2013,Wasting,GTM,2009,2015,6,1.35,1.0,kalman,M7_Kalman,KF,0.6377997418902099
+temporal,origin_2013,Wasting,GUY,2009,2014,5,6.4,5.5,kalman,M7_Kalman,KF,6.733811380080386
+temporal,origin_2013,Wasting,HND,2012,2019,7,1.9,1.4,kalman,M7_Kalman,KF,0.0999378503422288
+temporal,origin_2013,Wasting,HTI,2013,2017,4,3.7,6.3,kalman,M7_Kalman,KF,5.434521251894526
+temporal,origin_2013,Wasting,IDN,2013,2018,5,10.5,13.5,kalman,M7_Kalman,KF,12.928990441146166
+temporal,origin_2013,Wasting,IND,2006,2014,8,15.1,20.0,kalman,M7_Kalman,KF,19.963976079639437
+temporal,origin_2013,Wasting,IRN,2010,2017,7,4.3,4.0,kalman,M7_Kalman,KF,4.524787195280968
+temporal,origin_2013,Wasting,IRQ,2011,2018,7,3.0,6.5,kalman,M7_Kalman,KF,6.37796468400748
+temporal,origin_2013,Wasting,JAM,2012,2014,2,3.6,3.0,kalman,M7_Kalman,KF,3.1037690853103275
+temporal,origin_2013,Wasting,JOR,2012,2019,7,0.6,2.4,kalman,M7_Kalman,KF,2.173513037299307
+temporal,origin_2013,Wasting,KAZ,2010,2015,5,3.1,4.1,kalman,M7_Kalman,KF,3.7843882651546252
+temporal,origin_2013,Wasting,KEN,2011,2014,3,4.2,6.0,kalman,M7_Kalman,KF,6.588522492724748
+temporal,origin_2013,Wasting,KGZ,2012,2014,2,2.8,2.8,kalman,M7_Kalman,KF,2.1768565750699893
+temporal,origin_2013,Wasting,KHM,2010,2014,4,9.7,11.0,kalman,M7_Kalman,KF,9.666475631887478
+temporal,origin_2013,Wasting,KIR,1985,2018,33,3.5,12.6,kalman,M7_Kalman,KF,9.570222664926813
+temporal,origin_2013,Wasting,KOR,2011,2014,3,0.6,0.5,kalman,M7_Kalman,KF,0.3663126369572107
+temporal,origin_2013,Wasting,KWT,2013,2014,1,2.5,2.8,kalman,M7_Kalman,KF,2.349409297891897
+temporal,origin_2013,Wasting,LAO,2011,2015,4,9.7,5.9,kalman,M7_Kalman,KF,5.9165044698788485
+temporal,origin_2013,Wasting,LBN,2004,2021,17,1.4,6.6,kalman,M7_Kalman,KF,6.454907779292394
+temporal,origin_2013,Wasting,LBR,2013,2016,3,4.3,5.6,kalman,M7_Kalman,KF,3.3000365161519327
+temporal,origin_2013,Wasting,LBY,2007,2014,7,10.2,6.5,kalman,M7_Kalman,KF,4.269536760730789
+temporal,origin_2013,Wasting,LKA,2012,2016,4,15.1,21.3,kalman,M7_Kalman,KF,19.38459275323849
+temporal,origin_2013,Wasting,LSO,2009,2014,5,2.8,3.8,kalman,M7_Kalman,KF,1.0710155386817557
+temporal,origin_2013,Wasting,MAR,2011,2017,6,2.6,2.3,kalman,M7_Kalman,KF,2.257410604728727
+temporal,origin_2013,Wasting,MDG,2012,2018,6,6.4,7.5,kalman,M7_Kalman,KF,7.443668089154544
+temporal,origin_2013,Wasting,MDV,2009,2017,8,9.1,10.6,kalman,M7_Kalman,KF,11.8893300069468
+temporal,origin_2013,Wasting,MEX,2012,2015,3,1.0,1.6,kalman,M7_Kalman,KF,1.9757816017045684
+temporal,origin_2013,Wasting,MKD,2011,2019,8,3.4,1.8,kalman,M7_Kalman,KF,1.1446827014086272
+temporal,origin_2013,Wasting,MLI,2011,2014,3,13.1,10.4,kalman,M7_Kalman,KF,8.276733542602086
+temporal,origin_2013,Wasting,MMR,2009,2016,7,6.6,7.9,kalman,M7_Kalman,KF,7.463188815972556
+temporal,origin_2013,Wasting,MNE,2013,2018,5,2.2,2.8,kalman,M7_Kalman,KF,2.7316427348513668
+temporal,origin_2013,Wasting,MNG,2013,2016,3,1.2,1.0,kalman,M7_Kalman,KF,1.4943574686452923
+temporal,origin_2013,Wasting,MOZ,2011,2015,4,4.4,6.1,kalman,M7_Kalman,KF,5.714239368610275
+temporal,origin_2013,Wasting,MRT,2012,2015,3,14.8,11.7,kalman,M7_Kalman,KF,10.7076594795669
+temporal,origin_2013,Wasting,MWI,2010,2014,4,3.8,4.0,kalman,M7_Kalman,KF,4.092931699177929
+temporal,origin_2013,Wasting,MYS,2006,2015,9,8.1,13.2,kalman,M7_Kalman,KF,12.497389846322967
+temporal,origin_2013,Wasting,NER,2013,2014,1,14.2,12.4,kalman,M7_Kalman,KF,12.936327487179357
+temporal,origin_2013,Wasting,NGA,2011,2014,3,7.9,10.2,kalman,M7_Kalman,KF,9.215557247480948
+temporal,origin_2013,Wasting,NPL,2011,2014,3,11.3,11.2,kalman,M7_Kalman,KF,11.746880254068085
+temporal,origin_2013,Wasting,NRU,2007,2023,16,1.3,1.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Wasting,OMN,2009,2014,5,7.5,7.1,kalman,M7_Kalman,KF,7.181983052149598
+temporal,origin_2013,Wasting,PAK,2013,2018,5,7.1,10.5,kalman,M7_Kalman,KF,12.045377690764985
+temporal,origin_2013,Wasting,PAN,2008,2019,11,1.1,1.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Wasting,PER,2013,2014,1,0.6,0.4,kalman,M7_Kalman,KF,0.5189421692063797
+temporal,origin_2013,Wasting,PHL,2013,2015,2,6.8,7.6,kalman,M7_Kalman,KF,6.5308425024427
+temporal,origin_2013,Wasting,POL,2011,2018,7,0.8,1.0,kalman,M7_Kalman,KF,0.0415110447753575
+temporal,origin_2013,Wasting,PRK,2012,2017,5,2.5,4.0,kalman,M7_Kalman,KF,5.536871473546064
+temporal,origin_2013,Wasting,PRY,2012,2016,4,1.0,2.6,kalman,M7_Kalman,KF,0.3273727705989526
+temporal,origin_2013,Wasting,PSE,2010,2014,4,1.2,3.3,kalman,M7_Kalman,KF,2.6567073542106696
+temporal,origin_2013,Wasting,QAT,1995,2021,26,1.2,2.1,kalman,M7_Kalman,KF,1.9750549972363798
+temporal,origin_2013,Wasting,RWA,2012,2015,3,2.2,3.1,kalman,M7_Kalman,KF,4.108796339236078
+temporal,origin_2013,Wasting,SAU,2004,2015,11,4.3,11.8,kalman,M7_Kalman,KF,7.743794491901689
+temporal,origin_2013,Wasting,SDN,2010,2014,4,16.3,15.4,kalman,M7_Kalman,KF,14.643734610866911
+temporal,origin_2013,Wasting,SEN,2013,2014,1,6.95,9.0,kalman,M7_Kalman,KF,8.36156281435952
+temporal,origin_2013,Wasting,SLB,2007,2015,8,8.5,4.3,kalman,M7_Kalman,KF,5.899437359133709
+temporal,origin_2013,Wasting,SLE,2010,2014,4,4.6,7.5,kalman,M7_Kalman,KF,6.337187025106439
+temporal,origin_2013,Wasting,SLV,2008,2014,6,2.1,1.6,kalman,M7_Kalman,KF,0.01767716585928758
+temporal,origin_2013,Wasting,SRB,2010,2014,4,3.9,3.5,kalman,M7_Kalman,KF,3.4825504064773396
+temporal,origin_2013,Wasting,STP,1986,2014,28,4.0,6.0,kalman,M7_Kalman,KF,2.0474740793270123
+temporal,origin_2013,Wasting,SUR,2010,2018,8,5.5,5.0,kalman,M7_Kalman,KF,4.588549792681863
+temporal,origin_2013,Wasting,SWZ,2010,2014,4,2.0,0.8,kalman,M7_Kalman,KF,0.2079901666476588
+temporal,origin_2013,Wasting,TCD,2010,2015,5,12.9,16.3,kalman,M7_Kalman,KF,15.435935664526818
+temporal,origin_2013,Wasting,TGO,2012,2014,2,6.6,5.5,kalman,M7_Kalman,KF,4.048820580909309
+temporal,origin_2013,Wasting,THA,2012,2016,4,5.4,6.7,kalman,M7_Kalman,KF,5.581446447366083
+temporal,origin_2013,Wasting,TJK,2012,2016,4,3.5,9.9,kalman,M7_Kalman,KF,7.413022021815447
+temporal,origin_2013,Wasting,TKM,2006,2015,9,4.2,7.2,kalman,M7_Kalman,KF,6.603148797512771
+temporal,origin_2013,Wasting,TLS,2013,2014,1,12.2,9.9,kalman,M7_Kalman,KF,12.890922978165372
+temporal,origin_2013,Wasting,TON,2012,2019,7,1.1,5.2,kalman,M7_Kalman,KF,2.499503434437148
+temporal,origin_2013,Wasting,TUN,2012,2018,6,2.1,2.8,kalman,M7_Kalman,KF,1.276507277526122
+temporal,origin_2013,Wasting,TUR,2013,2018,5,1.7,1.9,kalman,M7_Kalman,KF,1.6182251595135464
+temporal,origin_2013,Wasting,TUV,2007,2019,12,2.8,3.3,kalman,M7_Kalman,KF,2.674774386199429
+temporal,origin_2013,Wasting,TZA,2013,2014,1,3.8,4.4,kalman,M7_Kalman,KF,4.830461563086663
+temporal,origin_2013,Wasting,UGA,2012,2014,2,3.8,4.2,kalman,M7_Kalman,KF,4.872930276698134
+temporal,origin_2013,Wasting,URY,2013,2016,3,0.8,1.1,kalman,M7_Kalman,KF,1.0224450326581216
+temporal,origin_2013,Wasting,USA,2012,2014,2,0.3,0.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Wasting,UZB,2006,2017,11,1.8,4.4,kalman,M7_Kalman,KF,4.744736387667921
+temporal,origin_2013,Wasting,VNM,2013,2014,1,6.8,6.6,kalman,M7_Kalman,KF,6.385370219904287
+temporal,origin_2013,Wasting,WSM,1999,2014,15,3.9,1.3,kalman,M7_Kalman,KF,0.1631384309842372
+temporal,origin_2013,Wasting,YEM,2013,2021,8,10.0,16.4,kalman,M7_Kalman,KF,15.825492101916579
+temporal,origin_2013,Wasting,ZAF,2008,2015,7,3.4,5.4,kalman,M7_Kalman,KF,1.5510449857411246
+temporal,origin_2013,Wasting,ZMB,2013,2018,5,4.2,6.2,kalman,M7_Kalman,KF,6.3089639173349035
+temporal,origin_2013,Wasting,ZWE,2012,2014,2,3.2,2.9,kalman,M7_Kalman,KF,3.4273650321907363
+temporal,origin_2016,Wasting,AFG,2013,2018,5,5.1,9.5,kalman,M7_Kalman,KF,11.170237575600819
+temporal,origin_2016,Wasting,ALB,2009,2017,8,1.6,9.6,kalman,M7_Kalman,KF,8.130246794110768
+temporal,origin_2016,Wasting,ARG,2005,2018,13,1.7,1.7,kalman,M7_Kalman,KF,2.623337432641234
+temporal,origin_2016,Wasting,AZE,2013,2023,10,3.5,3.2,kalman,M7_Kalman,KF,4.944064252667694
+temporal,origin_2016,Wasting,BDI,2016,2018,2,4.8,5.1,kalman,M7_Kalman,KF,6.240667312553995
+temporal,origin_2016,Wasting,BEL,2014,2023,9,0.8,0.5,kalman,M7_Kalman,KF,0.7599091719273092
+temporal,origin_2016,Wasting,BEN,2014,2018,4,5.0,4.5,kalman,M7_Kalman,KF,4.347098075007263
+temporal,origin_2016,Wasting,BFA,2016,2017,1,8.6,7.5,kalman,M7_Kalman,KF,8.64034095760767
+temporal,origin_2016,Wasting,BGD,2015,2018,3,8.4,12.8,kalman,M7_Kalman,KF,13.053776300760417
+temporal,origin_2016,Wasting,BLR,2005,2019,14,1.3,2.2,kalman,M7_Kalman,KF,1.5445062278629687
+temporal,origin_2016,Wasting,BRA,2007,2019,12,3.4,1.8,kalman,M7_Kalman,KF,1.769077302328546
+temporal,origin_2016,Wasting,BTN,2010,2023,13,5.1,5.9,kalman,M7_Kalman,KF,5.877172023647984
+temporal,origin_2016,Wasting,CAF,2014,2018,4,6.5,6.2,kalman,M7_Kalman,KF,6.548405123466203
+temporal,origin_2016,Wasting,CHN,2013,2017,4,1.9,1.9,kalman,M7_Kalman,KF,2.1032314930431655
+temporal,origin_2016,Wasting,CIV,2016,2021,5,8.1,6.1,kalman,M7_Kalman,KF,5.3431615431469295
+temporal,origin_2016,Wasting,CMR,2014,2018,4,4.3,5.2,kalman,M7_Kalman,KF,5.137318639617125
+temporal,origin_2016,Wasting,COD,2013,2017,4,6.4,8.1,kalman,M7_Kalman,KF,8.214278016934372
+temporal,origin_2016,Wasting,COM,2012,2022,10,5.1,11.2,kalman,M7_Kalman,KF,10.797543658397785
+temporal,origin_2016,Wasting,CPV,1994,2018,24,2.4,6.9,kalman,M7_Kalman,KF,0.6446069645889936
+temporal,origin_2016,Wasting,CRI,2008,2018,10,1.8,0.7,kalman,M7_Kalman,KF,0.7741524589595059
+temporal,origin_2016,Wasting,CUB,2000,2019,19,2.0,2.4,kalman,M7_Kalman,KF,2.8010170807455426
+temporal,origin_2016,Wasting,DJI,2013,2019,6,10.6,13.9,kalman,M7_Kalman,KF,13.46350052437007
+temporal,origin_2016,Wasting,DOM,2013,2019,6,2.2,2.4,kalman,M7_Kalman,KF,2.3319453708906064
+temporal,origin_2016,Wasting,DZA,2012,2019,7,2.7,4.1,kalman,M7_Kalman,KF,4.148441852553723
+temporal,origin_2016,Wasting,ECU,2014,2023,9,0.9,1.6,kalman,M7_Kalman,KF,1.7266133521322475
+temporal,origin_2016,Wasting,EGY,2014,2021,7,3.3,9.5,kalman,M7_Kalman,KF,8.343344798509557
+temporal,origin_2016,Wasting,ETH,2016,2019,3,6.8,10.0,kalman,M7_Kalman,KF,9.863519170318362
+temporal,origin_2016,Wasting,FIN,2016,2017,1,1.0,1.2,kalman,M7_Kalman,KF,1.1632818476979703
+temporal,origin_2016,Wasting,FJI,2014,2021,7,4.6,7.0,kalman,M7_Kalman,KF,7.80978424448298
+temporal,origin_2016,Wasting,GAB,2012,2020,8,3.4,3.4,kalman,M7_Kalman,KF,2.795135260493599
+temporal,origin_2016,Wasting,GBR,2016,2017,1,0.4,0.4,kalman,M7_Kalman,KF,0.4223655934204027
+temporal,origin_2016,Wasting,GEO,2009,2018,9,0.6,1.3,kalman,M7_Kalman,KF,1.9778817900842331
+temporal,origin_2016,Wasting,GHA,2014,2017,3,6.8,4.7,kalman,M7_Kalman,KF,5.423071861664424
+temporal,origin_2016,Wasting,GIN,2016,2018,2,9.2,8.1,kalman,M7_Kalman,KF,7.230055537384709
+temporal,origin_2016,Wasting,GMB,2013,2018,5,6.1,11.0,kalman,M7_Kalman,KF,8.891153630292845
+temporal,origin_2016,Wasting,GNB,2014,2019,5,6.449999999999999,6.0,kalman,M7_Kalman,KF,4.959341748172245
+temporal,origin_2016,Wasting,GTM,2015,2021,6,0.8,1.35,kalman,M7_Kalman,KF,1.2646963642798597
+temporal,origin_2016,Wasting,GUY,2014,2019,5,6.5,6.4,kalman,M7_Kalman,KF,6.711060296486643
+temporal,origin_2016,Wasting,HND,2012,2019,7,1.9,1.4,kalman,M7_Kalman,KF,1.1740269889881358
+temporal,origin_2016,Wasting,HTI,2013,2017,4,3.7,6.3,kalman,M7_Kalman,KF,5.569400953550755
+temporal,origin_2016,Wasting,IDN,2013,2018,5,10.5,13.5,kalman,M7_Kalman,KF,13.516241474946773
+temporal,origin_2016,Wasting,IND,2015,2017,2,16.9,20.8,kalman,M7_Kalman,KF,18.83870345780358
+temporal,origin_2016,Wasting,IRN,2010,2017,7,4.3,4.0,kalman,M7_Kalman,KF,5.2437430561901115
+temporal,origin_2016,Wasting,IRQ,2011,2018,7,3.0,6.5,kalman,M7_Kalman,KF,6.202015358317427
+temporal,origin_2016,Wasting,JAM,2016,2018,2,3.2,3.3,kalman,M7_Kalman,KF,3.2415371215918185
+temporal,origin_2016,Wasting,JOR,2012,2019,7,0.6,2.4,kalman,M7_Kalman,KF,2.0053435607929937
+temporal,origin_2016,Wasting,KEN,2016,2022,6,4.5,6.7,kalman,M7_Kalman,KF,5.239645125031045
+temporal,origin_2016,Wasting,KGZ,2014,2018,4,2.0,2.8,kalman,M7_Kalman,KF,2.105429715682063
+temporal,origin_2016,Wasting,KHM,2014,2021,7,9.6,9.7,kalman,M7_Kalman,KF,10.157956633417003
+temporal,origin_2016,Wasting,KIR,1985,2018,33,3.5,12.6,kalman,M7_Kalman,KF,10.967672147373587
+temporal,origin_2016,Wasting,KOR,2014,2017,3,0.9,0.6,kalman,M7_Kalman,KF,0.5204397566825607
+temporal,origin_2016,Wasting,KWT,2016,2017,1,2.4,2.3,kalman,M7_Kalman,KF,2.2421541706230452
+temporal,origin_2016,Wasting,LAO,2015,2017,2,9.0,9.7,kalman,M7_Kalman,KF,9.11050093145706
+temporal,origin_2016,Wasting,LBN,2004,2021,17,1.4,6.6,kalman,M7_Kalman,KF,6.133601769909979
+temporal,origin_2016,Wasting,LBR,2016,2019,3,3.4,4.3,kalman,M7_Kalman,KF,4.049099410344413
+temporal,origin_2016,Wasting,LBY,2014,2022,8,3.5,10.2,kalman,M7_Kalman,KF,8.028977514661696
+temporal,origin_2016,Wasting,LKA,2016,2019,3,9.9,15.1,kalman,M7_Kalman,KF,16.22340846623183
+temporal,origin_2016,Wasting,LSO,2014,2018,4,2.1,2.8,kalman,M7_Kalman,KF,2.1488942868769008
+temporal,origin_2016,Wasting,MAR,2011,2017,6,2.6,2.3,kalman,M7_Kalman,KF,3.518004966605222
+temporal,origin_2016,Wasting,MDG,2012,2018,6,6.4,7.5,kalman,M7_Kalman,KF,7.499479868847207
+temporal,origin_2016,Wasting,MDV,2009,2017,8,9.1,10.6,kalman,M7_Kalman,KF,13.044531722839707
+temporal,origin_2016,Wasting,MEX,2016,2019,3,1.4,2.0,kalman,M7_Kalman,KF,1.8800555331961466
+temporal,origin_2016,Wasting,MKD,2011,2019,8,3.4,1.8,kalman,M7_Kalman,KF,1.9643125458431125
+temporal,origin_2016,Wasting,MLI,2016,2017,1,10.5,10.6,kalman,M7_Kalman,KF,11.61676388262254
+temporal,origin_2016,Wasting,MMR,2016,2018,2,7.4,6.6,kalman,M7_Kalman,KF,7.661016460040869
+temporal,origin_2016,Wasting,MNE,2013,2018,5,2.2,2.8,kalman,M7_Kalman,KF,3.2140110796420234
+temporal,origin_2016,Wasting,MNG,2016,2018,2,0.9,1.2,kalman,M7_Kalman,KF,1.761262142409584
+temporal,origin_2016,Wasting,MOZ,2015,2020,5,3.9,4.4,kalman,M7_Kalman,KF,5.279238713077936
+temporal,origin_2016,Wasting,MRT,2015,2018,3,11.5,14.8,kalman,M7_Kalman,KF,13.02419351275356
+temporal,origin_2016,Wasting,MWI,2016,2017,1,2.6,3.8333333333333335,kalman,M7_Kalman,KF,3.7786906949506536
+temporal,origin_2016,Wasting,MYS,2016,2019,3,9.7,11.6,kalman,M7_Kalman,KF,10.586161517889881
+temporal,origin_2016,Wasting,NER,2016,2018,2,14.1,10.4,kalman,M7_Kalman,KF,11.752371078502
+temporal,origin_2016,Wasting,NGA,2016,2018,2,6.8,10.8,kalman,M7_Kalman,KF,9.160366821868914
+temporal,origin_2016,Wasting,NPL,2016,2019,3,12.0,10.7,kalman,M7_Kalman,KF,11.376221120090209
+temporal,origin_2016,Wasting,NRU,2007,2023,16,1.3,1.0,kalman,M7_Kalman,KF,1.1139895958769463
+temporal,origin_2016,Wasting,OMN,2014,2017,3,9.3,7.5,kalman,M7_Kalman,KF,7.198093404748631
+temporal,origin_2016,Wasting,PAK,2013,2018,5,7.1,10.5,kalman,M7_Kalman,KF,12.79142858405411
+temporal,origin_2016,Wasting,PAN,2008,2019,11,1.1,1.2,kalman,M7_Kalman,KF,0.9822948292271697
+temporal,origin_2016,Wasting,PER,2016,2017,1,0.5,0.95,kalman,M7_Kalman,KF,0.6653470796380386
+temporal,origin_2016,Wasting,PHL,2015,2018,3,5.5,6.8,kalman,M7_Kalman,KF,7.208863487780238
+temporal,origin_2016,Wasting,POL,2011,2018,7,0.8,1.0,kalman,M7_Kalman,KF,0.6778760035342701
+temporal,origin_2016,Wasting,PRK,2012,2017,5,2.5,4.0,kalman,M7_Kalman,KF,6.45061972987737
+temporal,origin_2016,Wasting,PSE,2014,2020,6,1.3,1.2,kalman,M7_Kalman,KF,1.8541266233623637
+temporal,origin_2016,Wasting,QAT,1995,2021,26,1.2,2.1,kalman,M7_Kalman,KF,1.6118986165923677
+temporal,origin_2016,Wasting,RWA,2015,2018,3,2.1,2.2,kalman,M7_Kalman,KF,3.348618221465891
+temporal,origin_2016,Wasting,SAU,2016,2017,1,4.6,3.4,kalman,M7_Kalman,KF,4.334993020256215
+temporal,origin_2016,Wasting,SEN,2016,2017,1,9.0,7.1,kalman,M7_Kalman,KF,7.557606603169127
+temporal,origin_2016,Wasting,SLE,2014,2017,3,5.949999999999999,4.6,kalman,M7_Kalman,KF,5.300092067081802
+temporal,origin_2016,Wasting,SLV,2014,2021,7,2.9,2.1,kalman,M7_Kalman,KF,1.2132876358178057
+temporal,origin_2016,Wasting,SRB,2014,2019,5,2.6,3.9,kalman,M7_Kalman,KF,3.737517085080407
+temporal,origin_2016,Wasting,STP,2014,2019,5,4.1,4.0,kalman,M7_Kalman,KF,3.6009224962500075
+temporal,origin_2016,Wasting,SUR,2010,2018,8,5.5,5.0,kalman,M7_Kalman,KF,5.1035737656904825
+temporal,origin_2016,Wasting,SWZ,2014,2021,7,1.8,2.0,kalman,M7_Kalman,KF,0.49144549871228693
+temporal,origin_2016,Wasting,TCD,2015,2017,2,13.5,12.9,kalman,M7_Kalman,KF,13.067616701912918
+temporal,origin_2016,Wasting,TGO,2014,2017,3,5.7,6.6,kalman,M7_Kalman,KF,4.851803257393994
+temporal,origin_2016,Wasting,THA,2016,2019,3,7.7,5.4,kalman,M7_Kalman,KF,5.820809167491048
+temporal,origin_2016,Wasting,TJK,2016,2017,1,5.6,3.5,kalman,M7_Kalman,KF,5.755718838802866
+temporal,origin_2016,Wasting,TKM,2015,2019,4,4.1,4.2,kalman,M7_Kalman,KF,4.811157512744735
+temporal,origin_2016,Wasting,TLS,2014,2020,6,8.3,12.2,kalman,M7_Kalman,KF,13.257375202745838
+temporal,origin_2016,Wasting,TON,2012,2019,7,1.1,5.2,kalman,M7_Kalman,KF,3.3615158583508067
+temporal,origin_2016,Wasting,TUN,2012,2018,6,2.1,2.8,kalman,M7_Kalman,KF,2.8501603251227756
+temporal,origin_2016,Wasting,TUR,2013,2018,5,1.7,1.9,kalman,M7_Kalman,KF,1.486187431284598
+temporal,origin_2016,Wasting,TUV,2007,2019,12,2.8,3.3,kalman,M7_Kalman,KF,3.5802028853826835
+temporal,origin_2016,Wasting,TZA,2015,2018,3,3.5,4.5,kalman,M7_Kalman,KF,4.368634094499703
+temporal,origin_2016,Wasting,UGA,2016,2018,2,2.8,3.5,kalman,M7_Kalman,KF,4.270578750361523
+temporal,origin_2016,Wasting,URY,2016,2018,2,1.4,0.8,kalman,M7_Kalman,KF,1.228951314780552
+temporal,origin_2016,Wasting,USA,2016,2018,2,0.1,0.4,kalman,M7_Kalman,KF,0.26431684638010766
+temporal,origin_2016,Wasting,UZB,2006,2017,11,1.8,4.4,kalman,M7_Kalman,KF,5.063058670469976
+temporal,origin_2016,Wasting,VNM,2015,2017,2,5.8,6.4,kalman,M7_Kalman,KF,6.9449175016340154
+temporal,origin_2016,Wasting,WSM,2014,2019,5,3.1,3.9,kalman,M7_Kalman,KF,2.5550596106449808
+temporal,origin_2016,Wasting,YEM,2013,2021,8,10.0,16.4,kalman,M7_Kalman,KF,15.531586604984286
+temporal,origin_2016,Wasting,ZAF,2016,2017,1,3.6,2.5,kalman,M7_Kalman,KF,2.7572254969086654
+temporal,origin_2016,Wasting,ZMB,2013,2018,5,4.2,6.2,kalman,M7_Kalman,KF,6.129168927592603
+temporal,origin_2016,Wasting,ZWE,2015,2019,4,2.9,3.3,kalman,M7_Kalman,KF,3.392939302742665
+temporal,origin_2019,Wasting,AFG,2018,2022,4,3.6,5.1,kalman,M7_Kalman,KF,5.275962145830055
+temporal,origin_2019,Wasting,AZE,2013,2023,10,3.5,3.2,kalman,M7_Kalman,KF,4.612767455780276
+temporal,origin_2019,Wasting,BDI,2019,2020,1,5.7,4.8,kalman,M7_Kalman,KF,4.839547411068055
+temporal,origin_2019,Wasting,BEL,2014,2023,9,0.8,0.5,kalman,M7_Kalman,KF,0.32491129334024293
+temporal,origin_2019,Wasting,BEN,2018,2021,3,8.3,5.0,kalman,M7_Kalman,KF,3.822162219506784
+temporal,origin_2019,Wasting,BFA,2019,2020,1,9.25,8.1,kalman,M7_Kalman,KF,7.8977318879868985
+temporal,origin_2019,Wasting,BGD,2019,2022,3,10.7,9.65,kalman,M7_Kalman,KF,9.513762290778333
+temporal,origin_2019,Wasting,BLR,2019,2020,1,1.3,1.3,kalman,M7_Kalman,KF,1.0232044996117429
+temporal,origin_2019,Wasting,BTN,2010,2023,13,5.1,5.9,kalman,M7_Kalman,KF,4.14219100938473
+temporal,origin_2019,Wasting,CAF,2019,2022,3,5.2,5.300000000000001,kalman,M7_Kalman,KF,5.080865258516736
+temporal,origin_2019,Wasting,CIV,2016,2021,5,8.1,6.1,kalman,M7_Kalman,KF,4.660513830392043
+temporal,origin_2019,Wasting,COD,2017,2023,6,7.2,6.4,kalman,M7_Kalman,KF,5.5133449657854445
+temporal,origin_2019,Wasting,COM,2012,2022,10,5.1,11.2,kalman,M7_Kalman,KF,10.063862504806213
+temporal,origin_2019,Wasting,DJI,2019,2023,4,12.1,10.6,kalman,M7_Kalman,KF,10.714021151024493
+temporal,origin_2019,Wasting,ECU,2014,2023,9,0.9,1.6,kalman,M7_Kalman,KF,1.4410398176301298
+temporal,origin_2019,Wasting,EGY,2014,2021,7,3.3,9.5,kalman,M7_Kalman,KF,8.356950698895467
+temporal,origin_2019,Wasting,FIN,2019,2020,1,1.1,1.2,kalman,M7_Kalman,KF,1.0251078968576925
+temporal,origin_2019,Wasting,FJI,2014,2021,7,4.6,7.0,kalman,M7_Kalman,KF,8.157709617019236
+temporal,origin_2019,Wasting,GAB,2012,2020,8,3.4,3.4,kalman,M7_Kalman,KF,1.4455160335617065
+temporal,origin_2019,Wasting,GHA,2017,2022,5,5.8,6.8,kalman,M7_Kalman,KF,4.826239589334724
+temporal,origin_2019,Wasting,GIN,2018,2022,4,6.4,9.2,kalman,M7_Kalman,KF,6.8062397146762015
+temporal,origin_2019,Wasting,GMB,2018,2020,2,5.1,6.1,kalman,M7_Kalman,KF,6.612373108750595
+temporal,origin_2019,Wasting,GTM,2015,2021,6,0.8,1.35,kalman,M7_Kalman,KF,0.8167034852194338
+temporal,origin_2019,Wasting,HTI,2017,2023,6,5.0,3.7,kalman,M7_Kalman,KF,4.374813705323616
+temporal,origin_2019,Wasting,IDN,2019,2021,2,7.1,8.6,kalman,M7_Kalman,KF,10.304995304247836
+temporal,origin_2019,Wasting,IND,2017,2020,3,18.7,16.9,kalman,M7_Kalman,KF,16.882673463349334
+temporal,origin_2019,Wasting,JOR,2019,2023,4,2.3,0.6,kalman,M7_Kalman,KF,1.4848425571710206
+temporal,origin_2019,Wasting,KEN,2016,2022,6,4.5,6.7,kalman,M7_Kalman,KF,4.672495408947639
+temporal,origin_2019,Wasting,KGZ,2018,2021,3,0.9,2.0,kalman,M7_Kalman,KF,1.865612028201004
+temporal,origin_2019,Wasting,KHM,2014,2021,7,9.6,9.7,kalman,M7_Kalman,KF,9.526160906110636
+temporal,origin_2019,Wasting,KOR,2017,2020,3,0.2,0.9,kalman,M7_Kalman,KF,0.30747526809113507
+temporal,origin_2019,Wasting,KWT,2019,2020,1,1.9,1.7,kalman,M7_Kalman,KF,2.0187086434444015
+temporal,origin_2019,Wasting,LAO,2017,2023,6,10.7,9.0,kalman,M7_Kalman,KF,8.751667761104923
+temporal,origin_2019,Wasting,LBN,2004,2021,17,1.4,6.6,kalman,M7_Kalman,KF,5.80973741776168
+temporal,origin_2019,Wasting,LBY,2014,2022,8,3.5,10.2,kalman,M7_Kalman,KF,7.978814647934419
+temporal,origin_2019,Wasting,LKA,2019,2020,1,8.6,9.9,kalman,M7_Kalman,KF,12.694264501434729
+temporal,origin_2019,Wasting,LSO,2018,2024,6,1.6,2.1,kalman,M7_Kalman,KF,0.9757288885683091
+temporal,origin_2019,Wasting,MDG,2018,2021,3,7.2,6.4,kalman,M7_Kalman,KF,6.3512216604429454
+temporal,origin_2019,Wasting,MEX,2019,2020,1,1.6,1.4,kalman,M7_Kalman,KF,1.4471459412365333
+temporal,origin_2019,Wasting,MLI,2019,2020,1,7.2,13.0,kalman,M7_Kalman,KF,11.084979544358234
+temporal,origin_2019,Wasting,MNG,2018,2023,5,2.7,0.9,kalman,M7_Kalman,KF,0.9572180438204163
+temporal,origin_2019,Wasting,MOZ,2015,2020,5,3.9,4.4,kalman,M7_Kalman,KF,4.6077370099375115
+temporal,origin_2019,Wasting,MRT,2019,2020,1,6.4,11.1,kalman,M7_Kalman,KF,11.045745176988229
+temporal,origin_2019,Wasting,MWI,2019,2020,1,2.35,2.3,kalman,M7_Kalman,KF,2.8228059894901927
+temporal,origin_2019,Wasting,MYS,2019,2022,3,11.0,9.7,kalman,M7_Kalman,KF,9.793350741436262
+temporal,origin_2019,Wasting,NER,2019,2020,1,12.0,9.8,kalman,M7_Kalman,KF,10.84380782632839
+temporal,origin_2019,Wasting,NGA,2018,2020,2,6.5,6.8,kalman,M7_Kalman,KF,6.914588642364837
+temporal,origin_2019,Wasting,NPL,2019,2022,3,7.0,12.0,kalman,M7_Kalman,KF,11.47221654330658
+temporal,origin_2019,Wasting,NRU,2007,2023,16,1.3,1.0,kalman,M7_Kalman,KF,0.29089012690213534
+temporal,origin_2019,Wasting,PER,2019,2020,1,0.4,0.7,kalman,M7_Kalman,KF,0.45684218936921084
+temporal,origin_2019,Wasting,PHL,2019,2021,2,5.4,5.7,kalman,M7_Kalman,KF,5.974701408154439
+temporal,origin_2019,Wasting,PSE,2014,2020,6,1.3,1.2,kalman,M7_Kalman,KF,1.6112971102665654
+temporal,origin_2019,Wasting,QAT,1995,2021,26,1.2,2.1,kalman,M7_Kalman,KF,1.1646024846237517
+temporal,origin_2019,Wasting,RWA,2018,2020,2,1.1,2.1,kalman,M7_Kalman,KF,2.4715489326588616
+temporal,origin_2019,Wasting,SAU,2019,2020,1,3.9,4.5,kalman,M7_Kalman,KF,4.165799243667499
+temporal,origin_2019,Wasting,SEN,2019,2023,4,10.2,8.1,kalman,M7_Kalman,KF,7.042279910699472
+temporal,origin_2019,Wasting,SLE,2019,2021,2,6.3,5.4,kalman,M7_Kalman,KF,4.775644715337303
+temporal,origin_2019,Wasting,SLV,2014,2021,7,2.9,2.1,kalman,M7_Kalman,KF,0.747368772425664
+temporal,origin_2019,Wasting,SWZ,2014,2021,7,1.8,2.0,kalman,M7_Kalman,KF,0.01969590745134353
+temporal,origin_2019,Wasting,TCD,2019,2020,1,9.5,12.95,kalman,M7_Kalman,KF,12.831523029274765
+temporal,origin_2019,Wasting,THA,2019,2022,3,7.2,7.7,kalman,M7_Kalman,KF,6.740906405708944
+temporal,origin_2019,Wasting,TJK,2017,2023,6,6.4,5.6,kalman,M7_Kalman,KF,5.029507944066355
+temporal,origin_2019,Wasting,TLS,2014,2020,6,8.3,12.2,kalman,M7_Kalman,KF,12.335611687583867
+temporal,origin_2019,Wasting,TZA,2018,2021,3,3.6,3.5,kalman,M7_Kalman,KF,3.5780778514501135
+temporal,origin_2019,Wasting,UGA,2018,2020,2,3.6,2.8,kalman,M7_Kalman,KF,3.5864435431136763
+temporal,origin_2019,Wasting,USA,2018,2022,4,0.1,0.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Wasting,UZB,2017,2021,4,2.4,1.8,kalman,M7_Kalman,KF,3.1825143000976976
+temporal,origin_2019,Wasting,VNM,2019,2020,1,4.7,5.2,kalman,M7_Kalman,KF,5.760104577662598
+temporal,origin_2019,Wasting,YEM,2013,2021,8,10.0,16.4,kalman,M7_Kalman,KF,15.496169320437286
+temporal,origin_2019,Wasting,ZWE,2019,2024,5,5.1,2.9,kalman,M7_Kalman,KF,2.6205236343566574
+temporal,origin_2010,Underweight,AFG,2004,2013,9,24.6,31.7,kalman,M7_Kalman,KF,34.263369032130825
+temporal,origin_2010,Underweight,AGO,2007,2015,8,19.0,15.1,kalman,M7_Kalman,KF,14.08608546953286
+temporal,origin_2010,Underweight,ALB,2009,2017,8,1.5,6.3,kalman,M7_Kalman,KF,4.599306061228244
+temporal,origin_2010,Underweight,ARG,2005,2018,13,2.0,2.5,kalman,M7_Kalman,KF,1.6684209786059074
+temporal,origin_2010,Underweight,ARM,2010,2016,6,2.6,5.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,AZE,2006,2011,5,6.5,8.4,kalman,M7_Kalman,KF,6.913746450511368
+temporal,origin_2010,Underweight,BDI,2010,2012,2,27.9,29.1,kalman,M7_Kalman,KF,29.305871249354794
+temporal,origin_2010,Underweight,BEN,2008,2014,6,18.0,17.1,kalman,M7_Kalman,KF,14.014531528743984
+temporal,origin_2010,Underweight,BFA,2010,2011,1,25.1,25.7,kalman,M7_Kalman,KF,25.139749773521263
+temporal,origin_2010,Underweight,BGD,2007,2011,4,35.35,41.3,kalman,M7_Kalman,KF,39.31152871227964
+temporal,origin_2010,Underweight,BGR,2007,2014,7,1.7,3.7,kalman,M7_Kalman,KF,2.126077034352168
+temporal,origin_2010,Underweight,BIH,2006,2012,6,1.6,1.6,kalman,M7_Kalman,KF,0.9497059579125953
+temporal,origin_2010,Underweight,BLZ,2006,2011,5,6.2,5.0,kalman,M7_Kalman,KF,2.475376904486395
+temporal,origin_2010,Underweight,BOL,2008,2012,4,3.6,4.5,kalman,M7_Kalman,KF,4.583605715467918
+temporal,origin_2010,Underweight,BRA,2007,2019,12,3.5,2.2,kalman,M7_Kalman,KF,1.441378685952953
+temporal,origin_2010,Underweight,BTN,2010,2023,13,8.7,12.7,kalman,M7_Kalman,KF,10.599366012013318
+temporal,origin_2010,Underweight,CAF,2010,2012,2,24.5,23.5,kalman,M7_Kalman,KF,23.215910020532142
+temporal,origin_2010,Underweight,CHL,2008,2013,5,0.5,0.5,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,CHN,2010,2013,3,2.4,3.4,kalman,M7_Kalman,KF,3.2771596199376876
+temporal,origin_2010,Underweight,CIV,2007,2011,4,15.5,28.4,kalman,M7_Kalman,KF,15.429650623448168
+temporal,origin_2010,Underweight,CMR,2006,2011,5,15.2,16.5,kalman,M7_Kalman,KF,14.76959039482156
+temporal,origin_2010,Underweight,COD,2010,2013,3,23.4,24.2,kalman,M7_Kalman,KF,23.82115056039186
+temporal,origin_2010,Underweight,COG,2005,2011,6,11.8,11.9,kalman,M7_Kalman,KF,10.858810761810687
+temporal,origin_2010,Underweight,COL,2010,2016,6,3.7,3.4,kalman,M7_Kalman,KF,3.126592029502868
+temporal,origin_2010,Underweight,COM,2000,2012,12,16.9,25.1,kalman,M7_Kalman,KF,18.278099183257076
+temporal,origin_2010,Underweight,CPV,1994,2018,24,2.2,11.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,CRI,2008,2018,10,2.9,0.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,CUB,2000,2019,19,2.4,3.4,kalman,M7_Kalman,KF,0.12143437567875726
+temporal,origin_2010,Underweight,DEU,2004,2016,12,0.6,1.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,DJI,1996,2011,15,24.2,19.7,kalman,M7_Kalman,KF,14.406243746123462
+temporal,origin_2010,Underweight,DOM,2007,2013,6,4.0,3.4,kalman,M7_Kalman,KF,2.3913555194407787
+temporal,origin_2010,Underweight,DZA,2006,2012,6,3.0,3.4,kalman,M7_Kalman,KF,2.90648114689982
+temporal,origin_2010,Underweight,ECU,2006,2012,6,6.4,6.8,kalman,M7_Kalman,KF,6.435954108681301
+temporal,origin_2010,Underweight,EGY,2008,2014,6,7.0,6.8,kalman,M7_Kalman,KF,4.671203621343398
+temporal,origin_2010,Underweight,ETH,2005,2011,6,29.2,34.3,kalman,M7_Kalman,KF,32.976392252901306
+temporal,origin_2010,Underweight,FJI,2004,2014,10,5.9,5.4,kalman,M7_Kalman,KF,4.467349545262037
+temporal,origin_2010,Underweight,GAB,2000,2012,12,6.4,9.0,kalman,M7_Kalman,KF,6.660051161921455
+temporal,origin_2010,Underweight,GBR,2010,2011,1,0.35,0.6,kalman,M7_Kalman,KF,0.19656449939762383
+temporal,origin_2010,Underweight,GEO,2009,2018,9,2.1,1.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,GHA,2008,2011,3,13.4,14.4,kalman,M7_Kalman,KF,12.892644813852987
+temporal,origin_2010,Underweight,GIN,2007,2012,5,17.4,16.4,kalman,M7_Kalman,KF,14.667387643043208
+temporal,origin_2010,Underweight,GMB,2010,2012,2,17.9,18.85,kalman,M7_Kalman,KF,16.79026441025731
+temporal,origin_2010,Underweight,GNB,2010,2012,2,17.0,18.0,kalman,M7_Kalman,KF,16.223590585095316
+temporal,origin_2010,Underweight,GNQ,2004,2011,7,5.6,10.5,kalman,M7_Kalman,KF,9.325855025839754
+temporal,origin_2010,Underweight,GTM,2009,2015,6,12.4,14.1,kalman,M7_Kalman,KF,13.593072252226566
+temporal,origin_2010,Underweight,GUY,2009,2014,5,8.2,11.0,kalman,M7_Kalman,KF,10.340335581056125
+temporal,origin_2010,Underweight,HND,2006,2012,6,7.1,8.7,kalman,M7_Kalman,KF,8.547370676994973
+temporal,origin_2010,Underweight,HTI,2006,2012,6,11.1,18.9,kalman,M7_Kalman,KF,15.673724568447101
+temporal,origin_2010,Underweight,IDN,2010,2013,3,19.9,18.6,kalman,M7_Kalman,KF,17.895356579095072
+temporal,origin_2010,Underweight,IND,2006,2014,8,29.4,43.5,kalman,M7_Kalman,KF,42.406561717160706
+temporal,origin_2010,Underweight,IRN,2010,2017,7,4.3,4.1,kalman,M7_Kalman,KF,3.1477015602523903
+temporal,origin_2010,Underweight,IRQ,2006,2011,5,7.2,7.1,kalman,M7_Kalman,KF,6.521064293416663
+temporal,origin_2010,Underweight,JAM,2010,2012,2,2.7,3.4,kalman,M7_Kalman,KF,1.6745792843603065
+temporal,origin_2010,Underweight,JOR,2009,2012,3,3.0,1.9,kalman,M7_Kalman,KF,1.1197394261866662
+temporal,origin_2010,Underweight,KAZ,2010,2015,5,2.0,3.7,kalman,M7_Kalman,KF,2.1862721239729757
+temporal,origin_2010,Underweight,KEN,2008,2011,3,12.4,16.5,kalman,M7_Kalman,KF,15.238854940673077
+temporal,origin_2010,Underweight,KGZ,2009,2012,3,3.8,4.7,kalman,M7_Kalman,KF,2.58075409467044
+temporal,origin_2010,Underweight,KHM,2010,2014,4,24.1,28.9,kalman,M7_Kalman,KF,27.396777686150177
+temporal,origin_2010,Underweight,KIR,2009,2018,9,6.9,15.1,kalman,M7_Kalman,KF,7.378183745963238
+temporal,origin_2010,Underweight,KOR,2003,2011,8,0.8,0.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,KWT,2010,2011,1,2.1,1.7,kalman,M7_Kalman,KF,0.470519205697228
+temporal,origin_2010,Underweight,LAO,2006,2011,5,26.6,31.6,kalman,M7_Kalman,KF,30.474947132599553
+temporal,origin_2010,Underweight,LBN,2004,2021,17,3.4,4.2,kalman,M7_Kalman,KF,0.6969896669960183
+temporal,origin_2010,Underweight,LBR,2010,2013,3,15.3,16.6,kalman,M7_Kalman,KF,15.196418569525008
+temporal,origin_2010,Underweight,LBY,2007,2014,7,11.7,5.6,kalman,M7_Kalman,KF,2.502632151333782
+temporal,origin_2010,Underweight,LKA,2009,2012,3,26.1,21.6,kalman,M7_Kalman,KF,21.409071887838913
+temporal,origin_2010,Underweight,LSO,2009,2014,5,10.5,13.4,kalman,M7_Kalman,KF,12.412966593846571
+temporal,origin_2010,Underweight,MAR,2003,2011,8,2.9,9.8,kalman,M7_Kalman,KF,6.180063452259717
+temporal,origin_2010,Underweight,MDA,2005,2012,7,2.2,3.2,kalman,M7_Kalman,KF,1.9698485859968744
+temporal,origin_2010,Underweight,MDG,2004,2011,7,28.4,32.650000000000006,kalman,M7_Kalman,KF,30.19454462642088
+temporal,origin_2010,Underweight,MDV,2009,2017,8,14.8,17.7,kalman,M7_Kalman,KF,18.480664956762105
+temporal,origin_2010,Underweight,MEX,2006,2012,6,2.8,3.4,kalman,M7_Kalman,KF,3.7500718195155534
+temporal,origin_2010,Underweight,MKD,2005,2011,6,1.3,1.8,kalman,M7_Kalman,KF,0.25105598721824496
+temporal,origin_2010,Underweight,MLI,2010,2011,1,20.0,18.9,kalman,M7_Kalman,KF,18.905285189925262
+temporal,origin_2010,Underweight,MMR,2009,2016,7,18.5,22.6,kalman,M7_Kalman,KF,20.939499199227697
+temporal,origin_2010,Underweight,MNE,2005,2013,8,1.0,2.2,kalman,M7_Kalman,KF,0.6860500022826628
+temporal,origin_2010,Underweight,MNG,2010,2013,3,1.6,4.0,kalman,M7_Kalman,KF,4.585523291489247
+temporal,origin_2010,Underweight,MOZ,2008,2011,3,15.6,18.2,kalman,M7_Kalman,KF,17.44404478636096
+temporal,origin_2010,Underweight,MRT,2008,2011,3,24.4,16.5,kalman,M7_Kalman,KF,17.186734990238154
+temporal,origin_2010,Underweight,MWI,2010,2014,4,16.7,13.9,kalman,M7_Kalman,KF,12.007067586294536
+temporal,origin_2010,Underweight,MYS,2006,2015,9,12.5,12.7,kalman,M7_Kalman,KF,10.787940964349268
+temporal,origin_2010,Underweight,NAM,2007,2013,6,13.2,17.4,kalman,M7_Kalman,KF,16.480794235479443
+temporal,origin_2010,Underweight,NER,2010,2011,1,36.2,40.15,kalman,M7_Kalman,KF,38.60678831659722
+temporal,origin_2010,Underweight,NGA,2003,2011,8,24.2,26.7,kalman,M7_Kalman,KF,22.929377266512738
+temporal,origin_2010,Underweight,NIC,2007,2012,5,4.6,5.7,kalman,M7_Kalman,KF,4.870749472471683
+temporal,origin_2010,Underweight,NPL,2010,2011,1,28.9,31.1,kalman,M7_Kalman,KF,34.472068959393866
+temporal,origin_2010,Underweight,NRU,2007,2023,16,3.8,4.8,kalman,M7_Kalman,KF,1.2903633406412833
+temporal,origin_2010,Underweight,OMN,2009,2014,5,9.7,8.6,kalman,M7_Kalman,KF,8.082921232955846
+temporal,origin_2010,Underweight,PAK,2001,2011,10,31.4,31.2,kalman,M7_Kalman,KF,30.0179196214451
+temporal,origin_2010,Underweight,PAN,2008,2019,11,2.9,3.9,kalman,M7_Kalman,KF,2.0054315183051594
+temporal,origin_2010,Underweight,PER,2010,2011,1,4.2,4.85,kalman,M7_Kalman,KF,4.48759307085642
+temporal,origin_2010,Underweight,PHL,2008,2011,3,20.2,20.6,kalman,M7_Kalman,KF,20.08268633831588
+temporal,origin_2010,Underweight,PRK,2009,2012,3,15.2,18.8,kalman,M7_Kalman,KF,18.88619767530031
+temporal,origin_2010,Underweight,PRY,2005,2012,7,2.6,3.4,kalman,M7_Kalman,KF,1.8024617425448
+temporal,origin_2010,Underweight,PSE,2010,2014,4,1.4,3.7,kalman,M7_Kalman,KF,1.091465473038881
+temporal,origin_2010,Underweight,QAT,1995,2021,26,2.0,4.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,RWA,2010,2012,2,10.9,11.7,kalman,M7_Kalman,KF,12.654394127078438
+temporal,origin_2010,Underweight,SAU,2004,2015,11,5.7,5.3,kalman,M7_Kalman,KF,3.59343866285805
+temporal,origin_2010,Underweight,SDN,2010,2014,4,33.0,29.8,kalman,M7_Kalman,KF,28.410610078857623
+temporal,origin_2010,Underweight,SEN,2005,2011,6,18.4,14.5,kalman,M7_Kalman,KF,11.594677080459562
+temporal,origin_2010,Underweight,SLB,2007,2015,8,16.2,11.8,kalman,M7_Kalman,KF,11.60351775737775
+temporal,origin_2010,Underweight,SLE,2010,2014,4,13.0,18.5,kalman,M7_Kalman,KF,16.917915218466295
+temporal,origin_2010,Underweight,SLV,2008,2014,6,5.0,6.7,kalman,M7_Kalman,KF,5.431670465240503
+temporal,origin_2010,Underweight,SRB,2010,2014,4,1.8,1.6,kalman,M7_Kalman,KF,0.44869454126362274
+temporal,origin_2010,Underweight,STP,1986,2014,28,8.8,14.5,kalman,M7_Kalman,KF,9.030680027169222
+temporal,origin_2010,Underweight,SUR,2010,2018,8,6.7,5.8,kalman,M7_Kalman,KF,5.903986693004524
+temporal,origin_2010,Underweight,SWZ,2010,2014,4,5.8,5.9,kalman,M7_Kalman,KF,5.374729117040962
+temporal,origin_2010,Underweight,SYC,1988,2012,24,3.8,5.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,TCD,2010,2015,5,27.2,30.3,kalman,M7_Kalman,KF,29.4111529408462
+temporal,origin_2010,Underweight,TGO,2010,2012,2,16.5,15.850000000000001,kalman,M7_Kalman,KF,15.418813358606334
+temporal,origin_2010,Underweight,THA,2006,2012,6,9.2,7.0,kalman,M7_Kalman,KF,6.692705423766043
+temporal,origin_2010,Underweight,TJK,2009,2012,3,13.3,8.2,kalman,M7_Kalman,KF,9.149046709264411
+temporal,origin_2010,Underweight,TKM,2006,2015,9,3.2,9.2,kalman,M7_Kalman,KF,6.820719530667127
+temporal,origin_2010,Underweight,TLS,2009,2013,4,37.5,44.9,kalman,M7_Kalman,KF,43.719651386507806
+temporal,origin_2010,Underweight,TTO,2000,2011,11,4.9,4.3,kalman,M7_Kalman,KF,1.5856601350713506
+temporal,origin_2010,Underweight,TUN,2006,2012,6,2.3,3.3,kalman,M7_Kalman,KF,0.9363183519243519
+temporal,origin_2010,Underweight,TUR,2008,2013,5,2.3,1.9,kalman,M7_Kalman,KF,2.185213671892437
+temporal,origin_2010,Underweight,TUV,2007,2019,12,2.9,1.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,TZA,2010,2011,1,14.1,16.1,kalman,M7_Kalman,KF,15.640395376254158
+temporal,origin_2010,Underweight,UGA,2009,2011,2,13.35,15.7,kalman,M7_Kalman,KF,14.91528355186461
+temporal,origin_2010,Underweight,URY,2007,2011,4,3.9,3.9,kalman,M7_Kalman,KF,4.325435963536386
+temporal,origin_2010,Underweight,USA,2010,2012,2,0.5,1.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,UZB,2006,2017,11,2.9,4.4,kalman,M7_Kalman,KF,2.343427583822648
+temporal,origin_2010,Underweight,VNM,2010,2011,1,16.8,11.7,kalman,M7_Kalman,KF,15.485010209606779
+temporal,origin_2010,Underweight,VUT,2008,2013,5,11.7,11.5,kalman,M7_Kalman,KF,10.104109545145391
+temporal,origin_2010,Underweight,WSM,1999,2014,15,3.2,1.7,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Underweight,YEM,2005,2011,6,35.5,36.7,kalman,M7_Kalman,KF,37.03505653495385
+temporal,origin_2010,Underweight,ZAF,2008,2015,7,5.7,9.1,kalman,M7_Kalman,KF,6.468713173331197
+temporal,origin_2010,Underweight,ZMB,2007,2013,6,14.9,14.9,kalman,M7_Kalman,KF,13.932303172397987
+temporal,origin_2010,Underweight,ZWE,2010,2012,2,11.1,10.2,kalman,M7_Kalman,KF,9.712209270581878
+temporal,origin_2013,Underweight,AFG,2013,2018,5,19.1,24.6,kalman,M7_Kalman,KF,24.471661057128795
+temporal,origin_2013,Underweight,AGO,2007,2015,8,19.0,15.1,kalman,M7_Kalman,KF,14.302627332755131
+temporal,origin_2013,Underweight,ALB,2009,2017,8,1.5,6.3,kalman,M7_Kalman,KF,5.094475495772157
+temporal,origin_2013,Underweight,ARG,2005,2018,13,2.0,2.5,kalman,M7_Kalman,KF,1.4543443335780273
+temporal,origin_2013,Underweight,ARM,2010,2016,6,2.6,5.3,kalman,M7_Kalman,KF,1.4950151281697321
+temporal,origin_2013,Underweight,AZE,2013,2023,10,3.0,4.9,kalman,M7_Kalman,KF,4.97249485266148
+temporal,origin_2013,Underweight,BDI,2012,2016,4,29.3,27.9,kalman,M7_Kalman,KF,27.099367910426757
+temporal,origin_2013,Underweight,BEN,2008,2014,6,18.0,17.1,kalman,M7_Kalman,KF,14.187947443052199
+temporal,origin_2013,Underweight,BFA,2013,2014,1,20.0,20.9,kalman,M7_Kalman,KF,21.140955513096383
+temporal,origin_2013,Underweight,BGD,2013,2014,1,31.4,32.333333333333336,kalman,M7_Kalman,KF,32.30893226299261
+temporal,origin_2013,Underweight,BGR,2007,2014,7,1.7,3.7,kalman,M7_Kalman,KF,2.3725998649068063
+temporal,origin_2013,Underweight,BLZ,2011,2015,4,4.6,6.2,kalman,M7_Kalman,KF,3.675211849631992
+temporal,origin_2013,Underweight,BOL,2012,2016,4,3.4,3.6,kalman,M7_Kalman,KF,3.6326174575438963
+temporal,origin_2013,Underweight,BRA,2007,2019,12,3.5,2.2,kalman,M7_Kalman,KF,1.2514824508907227
+temporal,origin_2013,Underweight,BTN,2010,2023,13,8.7,12.7,kalman,M7_Kalman,KF,9.599285209769453
+temporal,origin_2013,Underweight,CAF,2012,2014,2,20.0,24.5,kalman,M7_Kalman,KF,24.0428634640452
+temporal,origin_2013,Underweight,CHL,2013,2014,1,0.5,0.5,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,CIV,2012,2016,4,12.8,15.7,kalman,M7_Kalman,KF,13.546062711126593
+temporal,origin_2013,Underweight,CMR,2011,2014,3,14.8,15.2,kalman,M7_Kalman,KF,14.751370731885615
+temporal,origin_2013,Underweight,COD,2013,2017,4,23.1,23.4,kalman,M7_Kalman,KF,22.878924772187908
+temporal,origin_2013,Underweight,COG,2011,2014,3,12.3,11.8,kalman,M7_Kalman,KF,11.174349275526547
+temporal,origin_2013,Underweight,COL,2010,2016,6,3.7,3.4,kalman,M7_Kalman,KF,3.0080136579438923
+temporal,origin_2013,Underweight,COM,2012,2022,10,9.1,16.9,kalman,M7_Kalman,KF,14.568787778273588
+temporal,origin_2013,Underweight,CPV,1994,2018,24,2.2,11.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,CRI,2008,2018,10,2.9,0.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,CUB,2000,2019,19,2.4,3.4,kalman,M7_Kalman,KF,1.1869112776827757
+temporal,origin_2013,Underweight,DEU,2004,2016,12,0.6,1.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,DJI,2013,2019,6,16.2,26.0,kalman,M7_Kalman,KF,23.772597275715853
+temporal,origin_2013,Underweight,DOM,2013,2019,6,3.0,4.0,kalman,M7_Kalman,KF,2.4287690440549277
+temporal,origin_2013,Underweight,DZA,2012,2019,7,2.7,3.0,kalman,M7_Kalman,KF,1.4302207432212681
+temporal,origin_2013,Underweight,ECU,2012,2014,2,5.1,6.4,kalman,M7_Kalman,KF,6.1242686997131655
+temporal,origin_2013,Underweight,EGY,2008,2014,6,7.0,6.8,kalman,M7_Kalman,KF,4.895261795802497
+temporal,origin_2013,Underweight,ETH,2011,2014,3,26.5,29.2,kalman,M7_Kalman,KF,28.566452150714593
+temporal,origin_2013,Underweight,FJI,2004,2014,10,5.9,5.4,kalman,M7_Kalman,KF,4.979276265777358
+temporal,origin_2013,Underweight,GAB,2012,2020,8,5.4,6.4,kalman,M7_Kalman,KF,5.387712970667403
+temporal,origin_2013,Underweight,GBR,2013,2014,1,0.6,0.6,kalman,M7_Kalman,KF,0.10249303111991617
+temporal,origin_2013,Underweight,GEO,2009,2018,9,2.1,1.1,kalman,M7_Kalman,KF,0.5348866919931298
+temporal,origin_2013,Underweight,GHA,2011,2014,3,11.2,13.4,kalman,M7_Kalman,KF,11.841498900612965
+temporal,origin_2013,Underweight,GIN,2012,2016,4,18.3,17.4,kalman,M7_Kalman,KF,15.05883009858223
+temporal,origin_2013,Underweight,GMB,2013,2018,5,12.100000000000001,16.5,kalman,M7_Kalman,KF,14.501349176146213
+temporal,origin_2013,Underweight,GNB,2012,2014,2,17.0,17.0,kalman,M7_Kalman,KF,15.815928330117247
+temporal,origin_2013,Underweight,GTM,2009,2015,6,12.4,14.1,kalman,M7_Kalman,KF,13.679314180253119
+temporal,origin_2013,Underweight,GUY,2009,2014,5,8.2,11.0,kalman,M7_Kalman,KF,10.245784792422176
+temporal,origin_2013,Underweight,HND,2012,2019,7,7.1,7.1,kalman,M7_Kalman,KF,6.531765836944419
+temporal,origin_2013,Underweight,HTI,2013,2017,4,9.5,13.0,kalman,M7_Kalman,KF,11.567644441752046
+temporal,origin_2013,Underweight,IDN,2013,2018,5,17.7,19.9,kalman,M7_Kalman,KF,18.857627627740506
+temporal,origin_2013,Underweight,IND,2006,2014,8,29.4,43.5,kalman,M7_Kalman,KF,41.884837541474425
+temporal,origin_2013,Underweight,IRN,2010,2017,7,4.3,4.1,kalman,M7_Kalman,KF,2.3557515319026603
+temporal,origin_2013,Underweight,IRQ,2011,2018,7,3.9,7.2,kalman,M7_Kalman,KF,6.428266933520141
+temporal,origin_2013,Underweight,JAM,2012,2014,2,2.2,2.7,kalman,M7_Kalman,KF,2.0611706856745924
+temporal,origin_2013,Underweight,JOR,2012,2019,7,2.7,3.0,kalman,M7_Kalman,KF,1.749856651609977
+temporal,origin_2013,Underweight,KAZ,2010,2015,5,2.0,3.7,kalman,M7_Kalman,KF,2.8662187434133117
+temporal,origin_2013,Underweight,KEN,2011,2014,3,11.2,12.4,kalman,M7_Kalman,KF,12.586164664350019
+temporal,origin_2013,Underweight,KGZ,2012,2014,2,2.8,3.8,kalman,M7_Kalman,KF,3.0672983937236475
+temporal,origin_2013,Underweight,KHM,2010,2014,4,24.1,28.9,kalman,M7_Kalman,KF,27.850125644479927
+temporal,origin_2013,Underweight,KIR,2009,2018,9,6.9,15.1,kalman,M7_Kalman,KF,8.688197433921921
+temporal,origin_2013,Underweight,KOR,2011,2014,3,1.0,0.8,kalman,M7_Kalman,KF,0.05614436203114881
+temporal,origin_2013,Underweight,KWT,2013,2014,1,3.0,3.6,kalman,M7_Kalman,KF,1.5760135493749274
+temporal,origin_2013,Underweight,LAO,2011,2015,4,25.5,26.6,kalman,M7_Kalman,KF,26.083491379633735
+temporal,origin_2013,Underweight,LBN,2004,2021,17,3.4,4.2,kalman,M7_Kalman,KF,2.487519383521792
+temporal,origin_2013,Underweight,LBR,2013,2016,3,13.6,15.3,kalman,M7_Kalman,KF,13.846308123590013
+temporal,origin_2013,Underweight,LBY,2007,2014,7,11.7,5.6,kalman,M7_Kalman,KF,2.8728042320518705
+temporal,origin_2013,Underweight,LKA,2012,2016,4,20.5,26.1,kalman,M7_Kalman,KF,24.33576294347213
+temporal,origin_2013,Underweight,LSO,2009,2014,5,10.5,13.4,kalman,M7_Kalman,KF,12.623159797740005
+temporal,origin_2013,Underweight,MAR,2011,2017,6,2.6,2.9,kalman,M7_Kalman,KF,2.5896732420863233
+temporal,origin_2013,Underweight,MDG,2012,2018,6,26.4,32.6,kalman,M7_Kalman,KF,30.060546740556912
+temporal,origin_2013,Underweight,MDV,2009,2017,8,14.8,17.7,kalman,M7_Kalman,KF,17.42355545939081
+temporal,origin_2013,Underweight,MEX,2012,2015,3,3.9,2.8,kalman,M7_Kalman,KF,2.9629125442170583
+temporal,origin_2013,Underweight,MKD,2011,2019,8,0.9,1.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,MLI,2011,2014,3,24.1,20.0,kalman,M7_Kalman,KF,17.505902116735314
+temporal,origin_2013,Underweight,MMR,2009,2016,7,18.5,22.6,kalman,M7_Kalman,KF,21.48127470118412
+temporal,origin_2013,Underweight,MNE,2013,2018,5,3.7,1.0,kalman,M7_Kalman,KF,0.32441024220768067
+temporal,origin_2013,Underweight,MNG,2013,2016,3,0.8,1.6,kalman,M7_Kalman,KF,2.5103045444034895
+temporal,origin_2013,Underweight,MOZ,2011,2015,4,15.6,15.6,kalman,M7_Kalman,KF,14.88347436809925
+temporal,origin_2013,Underweight,MRT,2012,2015,3,24.9,20.4,kalman,M7_Kalman,KF,19.59199267030553
+temporal,origin_2013,Underweight,MWI,2010,2014,4,16.7,13.9,kalman,M7_Kalman,KF,12.234933885740237
+temporal,origin_2013,Underweight,MYS,2006,2015,9,12.5,12.7,kalman,M7_Kalman,KF,11.534844650672781
+temporal,origin_2013,Underweight,NER,2013,2014,1,34.6,33.1,kalman,M7_Kalman,KF,32.96791641954344
+temporal,origin_2013,Underweight,NGA,2011,2014,3,20.6,24.2,kalman,M7_Kalman,KF,22.74270969934822
+temporal,origin_2013,Underweight,NPL,2011,2014,3,29.7,28.9,kalman,M7_Kalman,KF,29.766198010881375
+temporal,origin_2013,Underweight,NRU,2007,2023,16,3.8,4.8,kalman,M7_Kalman,KF,2.0663368166347533
+temporal,origin_2013,Underweight,OMN,2009,2014,5,9.7,8.6,kalman,M7_Kalman,KF,8.550000353246698
+temporal,origin_2013,Underweight,PAK,2013,2018,5,23.1,31.8,kalman,M7_Kalman,KF,30.510939648416084
+temporal,origin_2013,Underweight,PAN,2008,2019,11,2.9,3.9,kalman,M7_Kalman,KF,2.582242877864281
+temporal,origin_2013,Underweight,PER,2013,2014,1,3.2,3.6,kalman,M7_Kalman,KF,4.086483493486272
+temporal,origin_2013,Underweight,PHL,2013,2015,2,21.4,19.9,kalman,M7_Kalman,KF,19.485126124215665
+temporal,origin_2013,Underweight,POL,2011,2018,7,0.7,0.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,PRK,2012,2017,5,9.3,15.2,kalman,M7_Kalman,KF,15.81932151272143
+temporal,origin_2013,Underweight,PRY,2012,2016,4,1.3,2.6,kalman,M7_Kalman,KF,1.6748852961450456
+temporal,origin_2013,Underweight,PSE,2010,2014,4,1.4,3.7,kalman,M7_Kalman,KF,2.2399298067921913
+temporal,origin_2013,Underweight,QAT,1995,2021,26,2.0,4.8,kalman,M7_Kalman,KF,2.132351892719049
+temporal,origin_2013,Underweight,RWA,2012,2015,3,9.149999999999999,10.9,kalman,M7_Kalman,KF,10.92218174836608
+temporal,origin_2013,Underweight,SAU,2004,2015,11,5.7,5.3,kalman,M7_Kalman,KF,4.534296806298341
+temporal,origin_2013,Underweight,SDN,2010,2014,4,33.0,29.8,kalman,M7_Kalman,KF,28.61427775108448
+temporal,origin_2013,Underweight,SEN,2013,2014,1,12.8,15.75,kalman,M7_Kalman,KF,14.656460447244044
+temporal,origin_2013,Underweight,SLB,2007,2015,8,16.2,11.8,kalman,M7_Kalman,KF,11.786320364678344
+temporal,origin_2013,Underweight,SLE,2010,2014,4,13.0,18.5,kalman,M7_Kalman,KF,16.938249516259862
+temporal,origin_2013,Underweight,SLV,2008,2014,6,5.0,6.7,kalman,M7_Kalman,KF,5.70597190259889
+temporal,origin_2013,Underweight,SRB,2010,2014,4,1.8,1.6,kalman,M7_Kalman,KF,0.7715651626732716
+temporal,origin_2013,Underweight,STP,1986,2014,28,8.8,14.5,kalman,M7_Kalman,KF,10.30889722901123
+temporal,origin_2013,Underweight,SUR,2010,2018,8,6.7,5.8,kalman,M7_Kalman,KF,5.719912813505775
+temporal,origin_2013,Underweight,SWZ,2010,2014,4,5.8,5.9,kalman,M7_Kalman,KF,5.402510994532866
+temporal,origin_2013,Underweight,TCD,2010,2015,5,27.2,30.3,kalman,M7_Kalman,KF,29.630987105786645
+temporal,origin_2013,Underweight,TGO,2012,2014,2,16.1,16.5,kalman,M7_Kalman,KF,14.84926356565684
+temporal,origin_2013,Underweight,THA,2012,2016,4,6.7,9.2,kalman,M7_Kalman,KF,7.875731309844203
+temporal,origin_2013,Underweight,TJK,2012,2016,4,6.4,13.3,kalman,M7_Kalman,KF,10.881440452435047
+temporal,origin_2013,Underweight,TKM,2006,2015,9,3.2,9.2,kalman,M7_Kalman,KF,7.832875294512464
+temporal,origin_2013,Underweight,TLS,2013,2014,1,32.4,37.5,kalman,M7_Kalman,KF,38.4679914267099
+temporal,origin_2013,Underweight,TON,2012,2019,7,0.8,1.8,kalman,M7_Kalman,KF,0.4294249569120394
+temporal,origin_2013,Underweight,TUN,2012,2018,6,1.6,2.3,kalman,M7_Kalman,KF,0.17979697895452107
+temporal,origin_2013,Underweight,TUR,2013,2018,5,1.5,2.3,kalman,M7_Kalman,KF,2.090850007447746
+temporal,origin_2013,Underweight,TUV,2007,2019,12,2.9,1.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,TZA,2013,2014,1,13.4,13.1,kalman,M7_Kalman,KF,14.235721461381207
+temporal,origin_2013,Underweight,UGA,2012,2014,2,11.7,11.9,kalman,M7_Kalman,KF,12.84634320970498
+temporal,origin_2013,Underweight,URY,2013,2016,3,3.3,1.1,kalman,M7_Kalman,KF,2.2220773256386237
+temporal,origin_2013,Underweight,USA,2012,2014,2,0.7,0.5,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,UZB,2006,2017,11,2.9,4.4,kalman,M7_Kalman,KF,3.303370020188373
+temporal,origin_2013,Underweight,VNM,2013,2014,1,14.5,15.3,kalman,M7_Kalman,KF,15.269693485971848
+temporal,origin_2013,Underweight,WSM,1999,2014,15,3.2,1.7,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Underweight,YEM,2013,2021,8,31.6,39.9,kalman,M7_Kalman,KF,38.68269744571708
+temporal,origin_2013,Underweight,ZAF,2008,2015,7,5.7,9.1,kalman,M7_Kalman,KF,6.83466825838916
+temporal,origin_2013,Underweight,ZMB,2013,2018,5,11.8,14.9,kalman,M7_Kalman,KF,13.436113856642205
+temporal,origin_2013,Underweight,ZWE,2012,2014,2,11.2,11.1,kalman,M7_Kalman,KF,10.105555542486885
+temporal,origin_2016,Underweight,AFG,2013,2018,5,19.1,24.6,kalman,M7_Kalman,KF,24.034349072160037
+temporal,origin_2016,Underweight,ALB,2009,2017,8,1.5,6.3,kalman,M7_Kalman,KF,4.334928422870629
+temporal,origin_2016,Underweight,ARG,2005,2018,13,2.0,2.5,kalman,M7_Kalman,KF,0.2812068722445611
+temporal,origin_2016,Underweight,AZE,2013,2023,10,3.0,4.9,kalman,M7_Kalman,KF,3.684347272148818
+temporal,origin_2016,Underweight,BDI,2016,2018,2,29.6,29.3,kalman,M7_Kalman,KF,27.849568306291108
+temporal,origin_2016,Underweight,BEL,2014,2023,9,0.3,1.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,BEN,2014,2018,4,16.8,18.0,kalman,M7_Kalman,KF,14.823084136197814
+temporal,origin_2016,Underweight,BFA,2016,2017,1,16.2,18.9,kalman,M7_Kalman,KF,19.21410905696371
+temporal,origin_2016,Underweight,BGD,2015,2018,3,21.9,29.95,kalman,M7_Kalman,KF,29.57283795087732
+temporal,origin_2016,Underweight,BRA,2007,2019,12,3.5,2.2,kalman,M7_Kalman,KF,0.1154609268217146
+temporal,origin_2016,Underweight,BTN,2010,2023,13,8.7,12.7,kalman,M7_Kalman,KF,8.502464633988733
+temporal,origin_2016,Underweight,CAF,2014,2018,4,19.7,20.0,kalman,M7_Kalman,KF,19.354009131392974
+temporal,origin_2016,Underweight,CIV,2016,2021,5,13.6,12.8,kalman,M7_Kalman,KF,9.652934508842534
+temporal,origin_2016,Underweight,CMR,2014,2018,4,11.0,14.8,kalman,M7_Kalman,KF,13.35627298637741
+temporal,origin_2016,Underweight,COD,2013,2017,4,23.1,23.4,kalman,M7_Kalman,KF,22.16709937285911
+temporal,origin_2016,Underweight,COM,2012,2022,10,9.1,16.9,kalman,M7_Kalman,KF,12.045738735609248
+temporal,origin_2016,Underweight,CPV,1994,2018,24,2.2,11.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,CRI,2008,2018,10,2.9,0.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,CUB,2000,2019,19,2.4,3.4,kalman,M7_Kalman,KF,0.5783786101164594
+temporal,origin_2016,Underweight,DJI,2013,2019,6,16.2,26.0,kalman,M7_Kalman,KF,22.13218721427107
+temporal,origin_2016,Underweight,DOM,2013,2019,6,3.0,4.0,kalman,M7_Kalman,KF,2.0185177769649605
+temporal,origin_2016,Underweight,DZA,2012,2019,7,2.7,3.0,kalman,M7_Kalman,KF,1.0955842986156603
+temporal,origin_2016,Underweight,ECU,2014,2023,9,4.3,5.1,kalman,M7_Kalman,KF,4.035540932099985
+temporal,origin_2016,Underweight,EGY,2014,2021,7,3.7,7.0,kalman,M7_Kalman,KF,4.470514297370318
+temporal,origin_2016,Underweight,ETH,2016,2019,3,21.2,23.5,kalman,M7_Kalman,KF,22.43397603774554
+temporal,origin_2016,Underweight,FJI,2014,2021,7,4.6,5.9,kalman,M7_Kalman,KF,5.5362651420277675
+temporal,origin_2016,Underweight,GAB,2012,2020,8,5.4,6.4,kalman,M7_Kalman,KF,3.643814341837378
+temporal,origin_2016,Underweight,GBR,2016,2017,1,0.5,0.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,GEO,2009,2018,9,2.1,1.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,GHA,2014,2017,3,12.6,11.2,kalman,M7_Kalman,KF,9.325403655298805
+temporal,origin_2016,Underweight,GIN,2016,2018,2,16.3,18.3,kalman,M7_Kalman,KF,15.953537178188506
+temporal,origin_2016,Underweight,GMB,2013,2018,5,12.100000000000001,16.5,kalman,M7_Kalman,KF,13.57986937808421
+temporal,origin_2016,Underweight,GNB,2014,2019,5,17.55,17.0,kalman,M7_Kalman,KF,13.363061833650177
+temporal,origin_2016,Underweight,GTM,2015,2021,6,14.4,12.4,kalman,M7_Kalman,KF,11.434790466183596
+temporal,origin_2016,Underweight,GUY,2014,2019,5,9.4,8.2,kalman,M7_Kalman,KF,7.832092218334215
+temporal,origin_2016,Underweight,HND,2012,2019,7,7.1,7.1,kalman,M7_Kalman,KF,5.941238138853589
+temporal,origin_2016,Underweight,HTI,2013,2017,4,9.5,13.0,kalman,M7_Kalman,KF,11.409549305917572
+temporal,origin_2016,Underweight,IDN,2013,2018,5,17.7,19.9,kalman,M7_Kalman,KF,17.604946340793315
+temporal,origin_2016,Underweight,IND,2015,2017,2,33.8,36.3,kalman,M7_Kalman,KF,33.398171330885724
+temporal,origin_2016,Underweight,IRN,2010,2017,7,4.3,4.1,kalman,M7_Kalman,KF,1.4668831051442888
+temporal,origin_2016,Underweight,IRQ,2011,2018,7,3.9,7.2,kalman,M7_Kalman,KF,5.634932671079744
+temporal,origin_2016,Underweight,JAM,2016,2018,2,2.5,4.4,kalman,M7_Kalman,KF,1.3536494825693215
+temporal,origin_2016,Underweight,JOR,2012,2019,7,2.7,3.0,kalman,M7_Kalman,KF,0.365399101801247
+temporal,origin_2016,Underweight,KEN,2016,2022,6,9.8,13.0,kalman,M7_Kalman,KF,8.523952825927132
+temporal,origin_2016,Underweight,KGZ,2014,2018,4,1.8,2.8,kalman,M7_Kalman,KF,0.5109351659090371
+temporal,origin_2016,Underweight,KHM,2014,2021,7,16.3,24.1,kalman,M7_Kalman,KF,21.502820200818636
+temporal,origin_2016,Underweight,KIR,2009,2018,9,6.9,15.1,kalman,M7_Kalman,KF,4.194042271284028
+temporal,origin_2016,Underweight,KOR,2014,2017,3,0.9,1.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,KWT,2016,2017,1,3.6,3.3,kalman,M7_Kalman,KF,0.1601583873112311
+temporal,origin_2016,Underweight,LAO,2015,2017,2,21.1,25.5,kalman,M7_Kalman,KF,24.603852759456714
+temporal,origin_2016,Underweight,LBN,2004,2021,17,3.4,4.2,kalman,M7_Kalman,KF,0.7591964975448886
+temporal,origin_2016,Underweight,LBR,2016,2019,3,10.9,13.6,kalman,M7_Kalman,KF,11.587394334649293
+temporal,origin_2016,Underweight,LBY,2014,2022,8,4.3,11.7,kalman,M7_Kalman,KF,4.492636533352989
+temporal,origin_2016,Underweight,LKA,2016,2019,3,14.0,20.5,kalman,M7_Kalman,KF,20.138847781393757
+temporal,origin_2016,Underweight,LSO,2014,2018,4,10.5,10.5,kalman,M7_Kalman,KF,9.728856862226577
+temporal,origin_2016,Underweight,MAR,2011,2017,6,2.6,2.9,kalman,M7_Kalman,KF,2.337066258170181
+temporal,origin_2016,Underweight,MDG,2012,2018,6,26.4,32.6,kalman,M7_Kalman,KF,28.735377159211115
+temporal,origin_2016,Underweight,MDV,2009,2017,8,14.8,17.7,kalman,M7_Kalman,KF,16.766170995590276
+temporal,origin_2016,Underweight,MEX,2016,2019,3,4.7,4.2,kalman,M7_Kalman,KF,2.626293279434586
+temporal,origin_2016,Underweight,MKD,2011,2019,8,0.9,1.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,MLI,2016,2017,1,17.1,20.2,kalman,M7_Kalman,KF,20.84896086367588
+temporal,origin_2016,Underweight,MMR,2016,2018,2,19.5,18.5,kalman,M7_Kalman,KF,17.909230403830747
+temporal,origin_2016,Underweight,MNE,2013,2018,5,3.7,1.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,MNG,2016,2018,2,1.8,0.8,kalman,M7_Kalman,KF,1.2475588325693847
+temporal,origin_2016,Underweight,MOZ,2015,2020,5,14.8,15.6,kalman,M7_Kalman,KF,12.588601722268722
+temporal,origin_2016,Underweight,MRT,2015,2018,3,19.2,24.9,kalman,M7_Kalman,KF,21.918722510268864
+temporal,origin_2016,Underweight,MWI,2016,2017,1,12.3,15.633333333333333,kalman,M7_Kalman,KF,14.229217465628235
+temporal,origin_2016,Underweight,MYS,2016,2019,3,14.8,13.7,kalman,M7_Kalman,KF,10.969476674357551
+temporal,origin_2016,Underweight,NER,2016,2018,2,37.5,32.0,kalman,M7_Kalman,KF,31.29959525890808
+temporal,origin_2016,Underweight,NGA,2016,2018,2,20.75,31.5,kalman,M7_Kalman,KF,27.717776257155005
+temporal,origin_2016,Underweight,NPL,2016,2019,3,24.4,27.75,kalman,M7_Kalman,KF,27.330317475424824
+temporal,origin_2016,Underweight,NRU,2007,2023,16,3.8,4.8,kalman,M7_Kalman,KF,0.007244787785214868
+temporal,origin_2016,Underweight,OMN,2014,2017,3,11.2,9.7,kalman,M7_Kalman,KF,8.280673339954875
+temporal,origin_2016,Underweight,PAK,2013,2018,5,23.1,31.8,kalman,M7_Kalman,KF,30.055071090863652
+temporal,origin_2016,Underweight,PAN,2008,2019,11,2.9,3.9,kalman,M7_Kalman,KF,1.4732596160161204
+temporal,origin_2016,Underweight,PER,2016,2017,1,3.2,3.75,kalman,M7_Kalman,KF,3.195413760220957
+temporal,origin_2016,Underweight,PHL,2015,2018,3,19.0,21.4,kalman,M7_Kalman,KF,18.70502649010957
+temporal,origin_2016,Underweight,POL,2011,2018,7,0.7,0.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,PRK,2012,2017,5,9.3,15.2,kalman,M7_Kalman,KF,15.089199086302322
+temporal,origin_2016,Underweight,PSE,2014,2020,6,2.1,1.4,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,QAT,1995,2021,26,2.0,4.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,RWA,2015,2018,3,12.3,9.149999999999999,kalman,M7_Kalman,KF,8.003860067698929
+temporal,origin_2016,Underweight,SAU,2016,2017,1,6.2,4.6,kalman,M7_Kalman,KF,4.25758618425555
+temporal,origin_2016,Underweight,SEN,2016,2017,1,14.4,13.8,kalman,M7_Kalman,KF,13.00134712345044
+temporal,origin_2016,Underweight,SLE,2014,2017,3,13.75,13.0,kalman,M7_Kalman,KF,11.729766458630175
+temporal,origin_2016,Underweight,SLV,2014,2021,7,5.0,5.0,kalman,M7_Kalman,KF,3.5974748131352365
+temporal,origin_2016,Underweight,SRB,2014,2019,5,1.0,1.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,STP,2014,2019,5,5.4,8.8,kalman,M7_Kalman,KF,6.328000134792594
+temporal,origin_2016,Underweight,SUR,2010,2018,8,6.7,5.8,kalman,M7_Kalman,KF,5.0387555427827575
+temporal,origin_2016,Underweight,SWZ,2014,2021,7,5.0,5.8,kalman,M7_Kalman,KF,2.895913908477147
+temporal,origin_2016,Underweight,TCD,2015,2017,2,24.3,27.2,kalman,M7_Kalman,KF,26.641240877287668
+temporal,origin_2016,Underweight,TGO,2014,2017,3,15.2,16.1,kalman,M7_Kalman,KF,13.332485836249223
+temporal,origin_2016,Underweight,THA,2016,2019,3,7.7,6.7,kalman,M7_Kalman,KF,5.23993860353829
+temporal,origin_2016,Underweight,TJK,2016,2017,1,7.6,6.4,kalman,M7_Kalman,KF,7.146951661466135
+temporal,origin_2016,Underweight,TKM,2015,2019,4,3.1,3.2,kalman,M7_Kalman,KF,2.1642968224391903
+temporal,origin_2016,Underweight,TLS,2014,2020,6,31.9,32.4,kalman,M7_Kalman,KF,31.04351480719644
+temporal,origin_2016,Underweight,TON,2012,2019,7,0.8,1.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,TUN,2012,2018,6,1.6,2.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,TUR,2013,2018,5,1.5,2.3,kalman,M7_Kalman,KF,1.0565697429344905
+temporal,origin_2016,Underweight,TUV,2007,2019,12,2.9,1.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,TZA,2015,2018,3,14.6,13.7,kalman,M7_Kalman,KF,11.919877304462974
+temporal,origin_2016,Underweight,UGA,2016,2018,2,7.7,10.4,kalman,M7_Kalman,KF,9.391645465330194
+temporal,origin_2016,Underweight,URY,2016,2018,2,1.8,3.3,kalman,M7_Kalman,KF,1.983012291785566
+temporal,origin_2016,Underweight,USA,2016,2018,2,0.4,1.4,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,UZB,2006,2017,11,2.9,4.4,kalman,M7_Kalman,KF,0.4528970730770201
+temporal,origin_2016,Underweight,VNM,2016,2017,1,13.4,13.8,kalman,M7_Kalman,KF,13.289874211874684
+temporal,origin_2016,Underweight,WSM,2014,2019,5,3.4,3.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Underweight,YEM,2013,2021,8,31.6,39.9,kalman,M7_Kalman,KF,37.84386382435451
+temporal,origin_2016,Underweight,ZAF,2016,2017,1,4.9,5.9,kalman,M7_Kalman,KF,4.9909438388491925
+temporal,origin_2016,Underweight,ZMB,2013,2018,5,11.8,14.9,kalman,M7_Kalman,KF,12.200846742441316
+temporal,origin_2016,Underweight,ZWE,2015,2019,4,9.7,8.5,kalman,M7_Kalman,KF,7.387742621790553
+temporal,origin_2019,Underweight,AFG,2018,2022,4,18.4,19.1,kalman,M7_Kalman,KF,18.333263863167794
+temporal,origin_2019,Underweight,AZE,2013,2023,10,3.0,4.9,kalman,M7_Kalman,KF,5.02405609232744
+temporal,origin_2019,Underweight,BDI,2019,2020,1,27.7,27.0,kalman,M7_Kalman,KF,27.26790581475044
+temporal,origin_2019,Underweight,BEL,2014,2023,9,0.3,1.1,kalman,M7_Kalman,KF,0.05809052124265235
+temporal,origin_2019,Underweight,BEN,2018,2021,3,19.6,16.8,kalman,M7_Kalman,KF,15.703852539785712
+temporal,origin_2019,Underweight,BFA,2019,2020,1,13.8,16.4,kalman,M7_Kalman,KF,16.253925242609643
+temporal,origin_2019,Underweight,BGD,2019,2022,3,21.7,20.85,kalman,M7_Kalman,KF,20.541688199559967
+temporal,origin_2019,Underweight,BTN,2010,2023,13,8.7,12.7,kalman,M7_Kalman,KF,8.922496737905595
+temporal,origin_2019,Underweight,CAF,2019,2022,3,18.4,21.0,kalman,M7_Kalman,KF,20.343299108746464
+temporal,origin_2019,Underweight,CIV,2016,2021,5,13.6,12.8,kalman,M7_Kalman,KF,11.421970004368953
+temporal,origin_2019,Underweight,COD,2017,2023,6,25.0,23.1,kalman,M7_Kalman,KF,22.38900733171162
+temporal,origin_2019,Underweight,COM,2012,2022,10,9.1,16.9,kalman,M7_Kalman,KF,14.490058053621656
+temporal,origin_2019,Underweight,DJI,2019,2023,4,17.7,16.2,kalman,M7_Kalman,KF,15.622016919050811
+temporal,origin_2019,Underweight,ECU,2014,2023,9,4.3,5.1,kalman,M7_Kalman,KF,5.246774979027562
+temporal,origin_2019,Underweight,EGY,2014,2021,7,3.7,7.0,kalman,M7_Kalman,KF,5.874800307058273
+temporal,origin_2019,Underweight,FJI,2014,2021,7,4.6,5.9,kalman,M7_Kalman,KF,5.630913299277733
+temporal,origin_2019,Underweight,GAB,2012,2020,8,5.4,6.4,kalman,M7_Kalman,KF,5.740758596936686
+temporal,origin_2019,Underweight,GHA,2017,2022,5,12.0,12.6,kalman,M7_Kalman,KF,10.39786653896916
+temporal,origin_2019,Underweight,GIN,2018,2022,4,15.0,16.3,kalman,M7_Kalman,KF,15.24450407407165
+temporal,origin_2019,Underweight,GMB,2018,2020,2,11.6,12.100000000000001,kalman,M7_Kalman,KF,12.328198202125026
+temporal,origin_2019,Underweight,GTM,2015,2021,6,14.4,12.4,kalman,M7_Kalman,KF,12.356077637742754
+temporal,origin_2019,Underweight,HTI,2017,2023,6,10.7,9.5,kalman,M7_Kalman,KF,9.563681324269222
+temporal,origin_2019,Underweight,IDN,2019,2021,2,17.0,17.9,kalman,M7_Kalman,KF,17.39688945357363
+temporal,origin_2019,Underweight,IND,2017,2020,3,31.5,33.8,kalman,M7_Kalman,KF,33.036113725637286
+temporal,origin_2019,Underweight,JOR,2019,2023,4,2.5,2.7,kalman,M7_Kalman,KF,1.4288874342365174
+temporal,origin_2019,Underweight,KEN,2016,2022,6,9.8,13.0,kalman,M7_Kalman,KF,10.036235194994314
+temporal,origin_2019,Underweight,KGZ,2018,2021,3,1.0,1.8,kalman,M7_Kalman,KF,1.676718791477486
+temporal,origin_2019,Underweight,KHM,2014,2021,7,16.3,24.1,kalman,M7_Kalman,KF,23.27424765721695
+temporal,origin_2019,Underweight,KOR,2017,2020,3,0.4,0.9,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Underweight,KWT,2019,2020,1,1.8,2.0,kalman,M7_Kalman,KF,1.8662947033773605
+temporal,origin_2019,Underweight,LAO,2017,2023,6,24.3,21.1,kalman,M7_Kalman,KF,20.639443891798084
+temporal,origin_2019,Underweight,LBN,2004,2021,17,3.4,4.2,kalman,M7_Kalman,KF,2.626063137125334
+temporal,origin_2019,Underweight,LBY,2014,2022,8,4.3,11.7,kalman,M7_Kalman,KF,7.68208840705073
+temporal,origin_2019,Underweight,LKA,2019,2020,1,13.1,14.0,kalman,M7_Kalman,KF,16.64661871287064
+temporal,origin_2019,Underweight,LSO,2018,2024,6,12.5,10.5,kalman,M7_Kalman,KF,9.598131364726683
+temporal,origin_2019,Underweight,MDG,2018,2021,3,22.6,26.4,kalman,M7_Kalman,KF,25.753957579706764
+temporal,origin_2019,Underweight,MEX,2019,2020,1,4.6,4.7,kalman,M7_Kalman,KF,3.735342970994825
+temporal,origin_2019,Underweight,MLI,2019,2020,1,14.9,18.5,kalman,M7_Kalman,KF,18.02509760137631
+temporal,origin_2019,Underweight,MNG,2018,2023,5,1.9,1.8,kalman,M7_Kalman,KF,1.250849781011347
+temporal,origin_2019,Underweight,MOZ,2015,2020,5,14.8,15.6,kalman,M7_Kalman,KF,13.930968067668806
+temporal,origin_2019,Underweight,MRT,2019,2020,1,16.8,17.3,kalman,M7_Kalman,KF,17.477828414832675
+temporal,origin_2019,Underweight,MWI,2019,2020,1,12.2,9.8,kalman,M7_Kalman,KF,11.37938385722961
+temporal,origin_2019,Underweight,MYS,2019,2022,3,15.3,14.8,kalman,M7_Kalman,KF,13.0598404509172
+temporal,origin_2019,Underweight,NER,2019,2020,1,33.4,31.3,kalman,M7_Kalman,KF,31.94553964605076
+temporal,origin_2019,Underweight,NGA,2018,2020,2,18.4,20.75,kalman,M7_Kalman,KF,20.612268726490452
+temporal,origin_2019,Underweight,NPL,2019,2022,3,18.3,24.4,kalman,M7_Kalman,KF,24.20141183518989
+temporal,origin_2019,Underweight,NRU,2007,2023,16,3.8,4.8,kalman,M7_Kalman,KF,2.3525698213608046
+temporal,origin_2019,Underweight,PER,2019,2020,1,2.2,2.8499999999999996,kalman,M7_Kalman,KF,2.889790664631515
+temporal,origin_2019,Underweight,PHL,2019,2021,2,16.7,18.9,kalman,M7_Kalman,KF,18.59840282089776
+temporal,origin_2019,Underweight,PSE,2014,2020,6,2.1,1.4,kalman,M7_Kalman,KF,1.2895878928099478
+temporal,origin_2019,Underweight,QAT,1995,2021,26,2.0,4.8,kalman,M7_Kalman,KF,2.293435658037438
+temporal,origin_2019,Underweight,RWA,2018,2020,2,7.7,12.3,kalman,M7_Kalman,KF,9.97039340169956
+temporal,origin_2019,Underweight,SAU,2019,2020,1,3.5,4.0,kalman,M7_Kalman,KF,4.236666104803506
+temporal,origin_2019,Underweight,SEN,2019,2023,4,16.2,13.850000000000001,kalman,M7_Kalman,KF,12.537075136599483
+temporal,origin_2019,Underweight,SLE,2019,2021,2,12.0,13.5,kalman,M7_Kalman,KF,12.479193141414129
+temporal,origin_2019,Underweight,SLV,2014,2021,7,5.0,5.0,kalman,M7_Kalman,KF,4.740392729896769
+temporal,origin_2019,Underweight,SWZ,2014,2021,7,5.0,5.8,kalman,M7_Kalman,KF,4.438029907574151
+temporal,origin_2019,Underweight,TCD,2019,2020,1,18.9,26.4,kalman,M7_Kalman,KF,26.01989719660299
+temporal,origin_2019,Underweight,THA,2019,2022,3,6.7,7.7,kalman,M7_Kalman,KF,6.557154192209119
+temporal,origin_2019,Underweight,TJK,2017,2023,6,5.2,7.6,kalman,M7_Kalman,KF,6.694928332295103
+temporal,origin_2019,Underweight,TLS,2014,2020,6,31.9,32.4,kalman,M7_Kalman,KF,32.51897254421866
+temporal,origin_2019,Underweight,TZA,2018,2021,3,10.8,14.6,kalman,M7_Kalman,KF,13.211898212038419
+temporal,origin_2019,Underweight,UGA,2018,2020,2,7.6,7.7,kalman,M7_Kalman,KF,9.134530263716176
+temporal,origin_2019,Underweight,UZB,2017,2021,4,1.8,2.9,kalman,M7_Kalman,KF,2.637113954627054
+temporal,origin_2019,Underweight,VNM,2019,2020,1,11.55,12.2,kalman,M7_Kalman,KF,12.611815797320764
+temporal,origin_2019,Underweight,YEM,2013,2021,8,31.6,39.9,kalman,M7_Kalman,KF,38.68350440682539
+temporal,origin_2019,Underweight,ZWE,2019,2024,5,9.6,9.7,kalman,M7_Kalman,KF,7.766403070763843
+temporal,origin_2010,Stunting,AFG,2004,2013,9,40.4,59.3,kalman,M7_Kalman,KF,50.86761933249558
+temporal,origin_2010,Stunting,AGO,2007,2015,8,37.6,29.2,kalman,M7_Kalman,KF,27.78247574318562
+temporal,origin_2010,Stunting,ALB,2009,2017,8,11.3,23.2,kalman,M7_Kalman,KF,21.437436742399786
+temporal,origin_2010,Stunting,ARG,2005,2018,13,8.7,7.2,kalman,M7_Kalman,KF,5.841344012534471
+temporal,origin_2010,Stunting,ARM,2010,2016,6,9.4,20.9,kalman,M7_Kalman,KF,12.822547485331514
+temporal,origin_2010,Stunting,AZE,2006,2011,5,16.4,26.5,kalman,M7_Kalman,KF,20.9449740488795
+temporal,origin_2010,Stunting,BDI,2010,2012,2,52.0,57.6,kalman,M7_Kalman,KF,56.217177812629906
+temporal,origin_2010,Stunting,BEN,2008,2014,6,34.0,37.4,kalman,M7_Kalman,KF,32.373900766423056
+temporal,origin_2010,Stunting,BFA,2010,2011,1,34.6,34.8,kalman,M7_Kalman,KF,34.17076221015604
+temporal,origin_2010,Stunting,BGD,2007,2011,4,40.65,43.2,kalman,M7_Kalman,KF,42.30237150202154
+temporal,origin_2010,Stunting,BGR,2007,2014,7,7.0,9.2,kalman,M7_Kalman,KF,7.100346336483689
+temporal,origin_2010,Stunting,BIH,2006,2012,6,8.9,11.8,kalman,M7_Kalman,KF,9.213313454755838
+temporal,origin_2010,Stunting,BLR,2005,2019,14,1.1,4.5,kalman,M7_Kalman,KF,0.3648184032839348
+temporal,origin_2010,Stunting,BLZ,2006,2011,5,19.3,22.0,kalman,M7_Kalman,KF,21.110751142194076
+temporal,origin_2010,Stunting,BOL,2008,2012,4,18.2,27.1,kalman,M7_Kalman,KF,26.67146474897917
+temporal,origin_2010,Stunting,BRA,2007,2019,12,8.0,7.0,kalman,M7_Kalman,KF,4.741242185459631
+temporal,origin_2010,Stunting,BTN,2010,2023,13,17.9,33.5,kalman,M7_Kalman,KF,28.39747301818767
+temporal,origin_2010,Stunting,CAF,2010,2012,2,39.7,40.7,kalman,M7_Kalman,KF,40.333102387552344
+temporal,origin_2010,Stunting,CHL,2008,2013,5,1.8,2.0,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Stunting,CHN,2010,2013,3,8.1,9.4,kalman,M7_Kalman,KF,8.724424340224685
+temporal,origin_2010,Stunting,CIV,2007,2011,4,27.2,39.0,kalman,M7_Kalman,KF,25.77387305381118
+temporal,origin_2010,Stunting,CMR,2006,2011,5,32.6,37.6,kalman,M7_Kalman,KF,34.95216129905808
+temporal,origin_2010,Stunting,COD,2010,2013,3,42.7,43.4,kalman,M7_Kalman,KF,42.63314546621466
+temporal,origin_2010,Stunting,COG,2005,2011,6,24.4,31.2,kalman,M7_Kalman,KF,28.42603736066538
+temporal,origin_2010,Stunting,COL,2010,2016,6,12.7,12.6,kalman,M7_Kalman,KF,11.257898684062873
+temporal,origin_2010,Stunting,COM,2000,2012,12,31.1,46.9,kalman,M7_Kalman,KF,38.32419161786328
+temporal,origin_2010,Stunting,CPV,1994,2018,24,6.0,21.4,kalman,M7_Kalman,KF,8.65684791656862
+temporal,origin_2010,Stunting,CRI,2008,2018,10,9.0,5.6,kalman,M7_Kalman,KF,2.738512145560426
+temporal,origin_2010,Stunting,CUB,2000,2019,19,7.1,7.0,kalman,M7_Kalman,KF,3.194067998503888
+temporal,origin_2010,Stunting,DEU,2004,2016,12,1.3,1.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Stunting,DJI,1996,2011,15,31.0,31.7,kalman,M7_Kalman,KF,23.825970651424342
+temporal,origin_2010,Stunting,DOM,2007,2013,6,7.1,10.1,kalman,M7_Kalman,KF,8.647700463981693
+temporal,origin_2010,Stunting,DZA,2006,2012,6,11.7,15.4,kalman,M7_Kalman,KF,15.455533309254047
+temporal,origin_2010,Stunting,ECU,2006,2012,6,25.4,25.9,kalman,M7_Kalman,KF,25.248942443448133
+temporal,origin_2010,Stunting,EGY,2008,2014,6,22.3,30.7,kalman,M7_Kalman,KF,26.415275368295323
+temporal,origin_2010,Stunting,ETH,2005,2011,6,44.4,50.0,kalman,M7_Kalman,KF,48.09912812683771
+temporal,origin_2010,Stunting,FJI,2004,2014,10,6.2,7.3,kalman,M7_Kalman,KF,1.9103610251558796
+temporal,origin_2010,Stunting,GAB,2000,2012,12,17.0,25.9,kalman,M7_Kalman,KF,22.425675644275096
+temporal,origin_2010,Stunting,GBR,2010,2011,1,1.5,2.1,kalman,M7_Kalman,KF,1.4715004477048415
+temporal,origin_2010,Stunting,GEO,2009,2018,9,5.8,11.8,kalman,M7_Kalman,KF,9.867332281583032
+temporal,origin_2010,Stunting,GHA,2008,2011,3,22.8,28.4,kalman,M7_Kalman,KF,26.728485890008947
+temporal,origin_2010,Stunting,GIN,2007,2012,5,32.75,34.0,kalman,M7_Kalman,KF,31.232149538172543
+temporal,origin_2010,Stunting,GMB,2010,2012,2,21.1,24.25,kalman,M7_Kalman,KF,23.24688628441598
+temporal,origin_2010,Stunting,GNB,2010,2012,2,26.4,32.0,kalman,M7_Kalman,KF,29.241418000262527
+temporal,origin_2010,Stunting,GNQ,2004,2011,7,26.2,33.0,kalman,M7_Kalman,KF,31.22600740445436
+temporal,origin_2010,Stunting,GTM,2009,2015,6,45.1,51.5,kalman,M7_Kalman,KF,49.88036159741573
+temporal,origin_2010,Stunting,GUY,2009,2014,5,11.3,19.3,kalman,M7_Kalman,KF,12.370993653785366
+temporal,origin_2010,Stunting,HND,2006,2012,6,22.6,29.8,kalman,M7_Kalman,KF,28.949910398331
+temporal,origin_2010,Stunting,HTI,2006,2012,6,22.7,29.6,kalman,M7_Kalman,KF,27.97108580967224
+temporal,origin_2010,Stunting,IDN,2010,2013,3,36.4,39.2,kalman,M7_Kalman,KF,37.950620459292125
+temporal,origin_2010,Stunting,IND,2006,2014,8,38.7,47.8,kalman,M7_Kalman,KF,44.18817459494106
+temporal,origin_2010,Stunting,IRN,2010,2017,7,4.8,6.8,kalman,M7_Kalman,KF,2.364816702714867
+temporal,origin_2010,Stunting,IRQ,2006,2011,5,22.1,27.5,kalman,M7_Kalman,KF,24.04344013185169
+temporal,origin_2010,Stunting,JAM,2010,2012,2,6.8,6.0,kalman,M7_Kalman,KF,5.89295665430778
+temporal,origin_2010,Stunting,JOR,2009,2012,3,7.8,8.2,kalman,M7_Kalman,KF,8.018630844338642
+temporal,origin_2010,Stunting,KAZ,2010,2015,5,8.0,13.1,kalman,M7_Kalman,KF,12.776516066135247
+temporal,origin_2010,Stunting,KEN,2008,2011,3,26.3,35.5,kalman,M7_Kalman,KF,34.52471655067838
+temporal,origin_2010,Stunting,KGZ,2009,2012,3,17.9,22.6,kalman,M7_Kalman,KF,20.108701975637246
+temporal,origin_2010,Stunting,KHM,2010,2014,4,32.4,39.8,kalman,M7_Kalman,KF,38.12160639670647
+temporal,origin_2010,Stunting,KIR,1985,2018,33,15.2,34.4,kalman,M7_Kalman,KF,23.09398096840233
+temporal,origin_2010,Stunting,KOR,2003,2011,8,1.3,2.5,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Stunting,KWT,2010,2011,1,4.1,4.0,kalman,M7_Kalman,KF,2.493574351764797
+temporal,origin_2010,Stunting,LAO,2006,2011,5,44.2,47.7,kalman,M7_Kalman,KF,45.40695346286697
+temporal,origin_2010,Stunting,LBN,2004,2021,17,7.0,16.5,kalman,M7_Kalman,KF,11.813840382572177
+temporal,origin_2010,Stunting,LBR,2010,2013,3,32.1,39.0,kalman,M7_Kalman,KF,36.49910664568221
+temporal,origin_2010,Stunting,LBY,2007,2014,7,38.1,21.0,kalman,M7_Kalman,KF,19.21446995343247
+temporal,origin_2010,Stunting,LKA,2009,2012,3,14.6,19.2,kalman,M7_Kalman,KF,16.50100021403339
+temporal,origin_2010,Stunting,LSO,2009,2014,5,33.4,39.3,kalman,M7_Kalman,KF,38.26750300726431
+temporal,origin_2010,Stunting,MAR,2003,2011,8,14.9,23.1,kalman,M7_Kalman,KF,22.61430858015293
+temporal,origin_2010,Stunting,MDA,2005,2012,7,6.4,10.7,kalman,M7_Kalman,KF,8.916919471821924
+temporal,origin_2010,Stunting,MDG,2004,2011,7,49.9,55.05,kalman,M7_Kalman,KF,51.6013311662692
+temporal,origin_2010,Stunting,MDV,2009,2017,8,15.3,19.0,kalman,M7_Kalman,KF,18.978709247990317
+temporal,origin_2010,Stunting,MEX,2006,2012,6,13.6,15.5,kalman,M7_Kalman,KF,16.13099102249902
+temporal,origin_2010,Stunting,MKD,2005,2011,6,4.9,11.3,kalman,M7_Kalman,KF,6.656964491858906
+temporal,origin_2010,Stunting,MLI,2010,2011,1,27.9,27.8,kalman,M7_Kalman,KF,28.00364588705206
+temporal,origin_2010,Stunting,MMR,2009,2016,7,29.4,35.1,kalman,M7_Kalman,KF,32.686279201371775
+temporal,origin_2010,Stunting,MNE,2005,2013,8,9.4,7.9,kalman,M7_Kalman,KF,5.770034058487781
+temporal,origin_2010,Stunting,MNG,2010,2013,3,10.8,15.4,kalman,M7_Kalman,KF,17.229911901985066
+temporal,origin_2010,Stunting,MOZ,2008,2011,3,42.9,43.5,kalman,M7_Kalman,KF,42.267518798650414
+temporal,origin_2010,Stunting,MRT,2008,2011,3,29.7,23.6,kalman,M7_Kalman,KF,24.669652310806622
+temporal,origin_2010,Stunting,MWI,2010,2014,4,42.4,47.3,kalman,M7_Kalman,KF,46.17225580013558
+temporal,origin_2010,Stunting,MYS,2006,2015,9,17.8,17.5,kalman,M7_Kalman,KF,14.018708200898102
+temporal,origin_2010,Stunting,NAM,2007,2013,6,22.7,29.2,kalman,M7_Kalman,KF,27.31861490081972
+temporal,origin_2010,Stunting,NER,2010,2011,1,50.9,47.599999999999994,kalman,M7_Kalman,KF,46.593687196496695
+temporal,origin_2010,Stunting,NGA,2003,2011,8,35.8,42.5,kalman,M7_Kalman,KF,37.7237455020899
+temporal,origin_2010,Stunting,NIC,2007,2012,5,17.3,23.1,kalman,M7_Kalman,KF,21.394629283791925
+temporal,origin_2010,Stunting,NPL,2010,2011,1,40.1,41.5,kalman,M7_Kalman,KF,44.98273154630094
+temporal,origin_2010,Stunting,NRU,2007,2023,16,15.7,24.0,kalman,M7_Kalman,KF,19.540805282461527
+temporal,origin_2010,Stunting,OMN,2009,2014,5,14.1,9.8,kalman,M7_Kalman,KF,9.385425335604785
+temporal,origin_2010,Stunting,PAK,2001,2011,10,43.6,41.4,kalman,M7_Kalman,KF,37.10820227988071
+temporal,origin_2010,Stunting,PAN,2008,2019,11,15.9,19.0,kalman,M7_Kalman,KF,15.44438114603816
+temporal,origin_2010,Stunting,PER,2010,2011,1,19.5,22.05,kalman,M7_Kalman,KF,22.99057655001427
+temporal,origin_2010,Stunting,PHL,2008,2011,3,33.4,32.0,kalman,M7_Kalman,KF,31.07700900731224
+temporal,origin_2010,Stunting,PRK,2009,2012,3,27.9,32.4,kalman,M7_Kalman,KF,35.395950747463296
+temporal,origin_2010,Stunting,PRY,2005,2012,7,10.7,17.1,kalman,M7_Kalman,KF,13.98389995957725
+temporal,origin_2010,Stunting,PSE,2010,2014,4,7.4,10.9,kalman,M7_Kalman,KF,9.08691792264751
+temporal,origin_2010,Stunting,QAT,1995,2021,26,5.4,11.6,kalman,M7_Kalman,KF,4.182551072105331
+temporal,origin_2010,Stunting,RWA,2010,2012,2,43.8,44.3,kalman,M7_Kalman,KF,44.3357065232732
+temporal,origin_2010,Stunting,SAU,2004,2015,11,13.7,9.3,kalman,M7_Kalman,KF,7.1226534497219465
+temporal,origin_2010,Stunting,SDN,2010,2014,4,38.2,34.1,kalman,M7_Kalman,KF,33.67180388395484
+temporal,origin_2010,Stunting,SEN,2005,2011,6,26.7,19.9,kalman,M7_Kalman,KF,18.40580002918349
+temporal,origin_2010,Stunting,SLB,2007,2015,8,31.7,32.8,kalman,M7_Kalman,KF,29.671978599893933
+temporal,origin_2010,Stunting,SLE,2010,2014,4,29.1,32.7,kalman,M7_Kalman,KF,31.18525619126786
+temporal,origin_2010,Stunting,SLV,2008,2014,6,13.6,20.8,kalman,M7_Kalman,KF,20.73702604635073
+temporal,origin_2010,Stunting,SRB,2010,2014,4,6.0,6.6,kalman,M7_Kalman,KF,5.259621304428487
+temporal,origin_2010,Stunting,STP,1986,2014,28,17.2,32.0,kalman,M7_Kalman,KF,23.673192189697495
+temporal,origin_2010,Stunting,SUR,2010,2018,8,8.3,8.8,kalman,M7_Kalman,KF,6.915071520449273
+temporal,origin_2010,Stunting,SWZ,2010,2014,4,25.5,30.9,kalman,M7_Kalman,KF,31.764690254726695
+temporal,origin_2010,Stunting,SYC,1988,2012,24,7.9,7.7,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Stunting,TCD,2010,2015,5,35.849999999999994,38.7,kalman,M7_Kalman,KF,37.443883140577036
+temporal,origin_2010,Stunting,TGO,2010,2012,2,26.2,28.4,kalman,M7_Kalman,KF,26.464629262140516
+temporal,origin_2010,Stunting,THA,2006,2012,6,16.4,15.7,kalman,M7_Kalman,KF,13.034097031440604
+temporal,origin_2010,Stunting,TJK,2009,2012,3,26.9,28.8,kalman,M7_Kalman,KF,30.51844383780247
+temporal,origin_2010,Stunting,TKM,2006,2015,9,11.5,18.9,kalman,M7_Kalman,KF,19.249054819618525
+temporal,origin_2010,Stunting,TLS,2009,2013,4,51.7,57.5,kalman,M7_Kalman,KF,55.459391751756044
+temporal,origin_2010,Stunting,TON,1986,2012,26,8.1,2.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2010,Stunting,TTO,2000,2011,11,9.2,5.3,kalman,M7_Kalman,KF,1.9280070805790066
+temporal,origin_2010,Stunting,TUN,2006,2012,6,10.1,9.0,kalman,M7_Kalman,KF,11.370793500348615
+temporal,origin_2010,Stunting,TUR,2008,2013,5,10.0,12.5,kalman,M7_Kalman,KF,12.587389345939267
+temporal,origin_2010,Stunting,TUV,2007,2019,12,5.7,10.0,kalman,M7_Kalman,KF,7.055451992579792
+temporal,origin_2010,Stunting,TZA,2010,2011,1,35.0,42.1,kalman,M7_Kalman,KF,41.63744953714764
+temporal,origin_2010,Stunting,UGA,2009,2011,2,36.0,38.2,kalman,M7_Kalman,KF,37.17046606833953
+temporal,origin_2010,Stunting,URY,2007,2011,4,11.7,11.8,kalman,M7_Kalman,KF,11.758508952917145
+temporal,origin_2010,Stunting,USA,2010,2012,2,2.2,2.8,kalman,M7_Kalman,KF,0.7877649981531175
+temporal,origin_2010,Stunting,UZB,2006,2017,11,10.8,19.6,kalman,M7_Kalman,KF,18.38349442656007
+temporal,origin_2010,Stunting,VNM,2010,2011,1,27.5,22.7,kalman,M7_Kalman,KF,26.666922996453643
+temporal,origin_2010,Stunting,VUT,2008,2013,5,28.9,25.7,kalman,M7_Kalman,KF,23.282461210510927
+temporal,origin_2010,Stunting,WSM,1999,2014,15,4.9,6.4,kalman,M7_Kalman,KF,1.665178974795844
+temporal,origin_2010,Stunting,YEM,2005,2011,6,46.6,57.0,kalman,M7_Kalman,KF,54.90816451508465
+temporal,origin_2010,Stunting,ZAF,2008,2015,7,21.2,25.0,kalman,M7_Kalman,KF,23.330511070967482
+temporal,origin_2010,Stunting,ZMB,2007,2013,6,40.0,45.8,kalman,M7_Kalman,KF,43.74665914919538
+temporal,origin_2010,Stunting,ZWE,2010,2012,2,30.5,32.2,kalman,M7_Kalman,KF,31.950334206906962
+temporal,origin_2013,Stunting,AFG,2013,2018,5,38.2,40.4,kalman,M7_Kalman,KF,39.66732979943392
+temporal,origin_2013,Stunting,AGO,2007,2015,8,37.6,29.2,kalman,M7_Kalman,KF,27.416057005198663
+temporal,origin_2013,Stunting,ALB,2009,2017,8,11.3,23.2,kalman,M7_Kalman,KF,21.358476826813906
+temporal,origin_2013,Stunting,ARG,2005,2018,13,8.7,7.2,kalman,M7_Kalman,KF,4.7005424763258885
+temporal,origin_2013,Stunting,ARM,2010,2016,6,9.4,20.9,kalman,M7_Kalman,KF,13.213885732017012
+temporal,origin_2013,Stunting,AZE,2013,2023,10,6.6,17.8,kalman,M7_Kalman,KF,14.815015819663245
+temporal,origin_2013,Stunting,BDI,2012,2016,4,55.9,52.0,kalman,M7_Kalman,KF,50.72257127110458
+temporal,origin_2013,Stunting,BEN,2008,2014,6,34.0,37.4,kalman,M7_Kalman,KF,31.897345426858823
+temporal,origin_2013,Stunting,BFA,2013,2014,1,29.0,31.3,kalman,M7_Kalman,KF,31.212637060329477
+temporal,origin_2013,Stunting,BGD,2013,2014,1,35.6,38.56666666666667,kalman,M7_Kalman,KF,38.639894415836494
+temporal,origin_2013,Stunting,BGR,2007,2014,7,7.0,9.2,kalman,M7_Kalman,KF,6.83964141588741
+temporal,origin_2013,Stunting,BLR,2005,2019,14,1.1,4.5,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Stunting,BLZ,2011,2015,4,15.0,19.3,kalman,M7_Kalman,KF,18.43289668098535
+temporal,origin_2013,Stunting,BOL,2012,2016,4,16.1,18.2,kalman,M7_Kalman,KF,20.128510608148996
+temporal,origin_2013,Stunting,BRA,2007,2019,12,8.0,7.0,kalman,M7_Kalman,KF,3.5581902715757003
+temporal,origin_2013,Stunting,BTN,2010,2023,13,17.9,33.5,kalman,M7_Kalman,KF,27.972664815544064
+temporal,origin_2013,Stunting,CAF,2012,2014,2,38.0,39.7,kalman,M7_Kalman,KF,39.115085326273395
+temporal,origin_2013,Stunting,CHL,2013,2014,1,1.8,1.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Stunting,CHN,2013,2017,4,4.8,8.1,kalman,M7_Kalman,KF,6.745866355056796
+temporal,origin_2013,Stunting,CIV,2012,2016,4,21.6,29.9,kalman,M7_Kalman,KF,25.128124478282647
+temporal,origin_2013,Stunting,CMR,2011,2014,3,31.7,32.6,kalman,M7_Kalman,KF,32.089180855920915
+temporal,origin_2013,Stunting,COD,2013,2017,4,41.8,42.7,kalman,M7_Kalman,KF,41.288802664650824
+temporal,origin_2013,Stunting,COG,2011,2014,3,21.2,24.4,kalman,M7_Kalman,KF,24.41406424551572
+temporal,origin_2013,Stunting,COL,2010,2016,6,12.7,12.6,kalman,M7_Kalman,KF,10.685629870109057
+temporal,origin_2013,Stunting,COM,2012,2022,10,18.2,31.1,kalman,M7_Kalman,KF,26.56303888344508
+temporal,origin_2013,Stunting,CPV,1994,2018,24,6.0,21.4,kalman,M7_Kalman,KF,7.084703493766023
+temporal,origin_2013,Stunting,CRI,2008,2018,10,9.0,5.6,kalman,M7_Kalman,KF,2.203904542907009
+temporal,origin_2013,Stunting,CUB,2000,2019,19,7.1,7.0,kalman,M7_Kalman,KF,2.6633731164650287
+temporal,origin_2013,Stunting,DEU,2004,2016,12,1.3,1.2,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Stunting,DJI,2013,2019,6,20.9,28.0,kalman,M7_Kalman,KF,24.259712617868722
+temporal,origin_2013,Stunting,DOM,2013,2019,6,6.7,7.1,kalman,M7_Kalman,KF,6.596394498685262
+temporal,origin_2013,Stunting,DZA,2012,2019,7,9.8,11.7,kalman,M7_Kalman,KF,10.988933455670377
+temporal,origin_2013,Stunting,ECU,2012,2014,2,23.9,25.4,kalman,M7_Kalman,KF,24.364828768629437
+temporal,origin_2013,Stunting,EGY,2008,2014,6,22.3,30.7,kalman,M7_Kalman,KF,26.17252786473291
+temporal,origin_2013,Stunting,ETH,2011,2014,3,40.4,44.4,kalman,M7_Kalman,KF,42.92066614221059
+temporal,origin_2013,Stunting,FIN,2013,2014,1,1.8,1.8,kalman,M7_Kalman,KF,1.5789665265040458
+temporal,origin_2013,Stunting,FJI,2004,2014,10,6.2,7.3,kalman,M7_Kalman,KF,2.122847533746402
+temporal,origin_2013,Stunting,GAB,2012,2020,8,14.4,17.0,kalman,M7_Kalman,KF,15.387746467742671
+temporal,origin_2013,Stunting,GBR,2013,2014,1,2.0,2.1,kalman,M7_Kalman,KF,1.0846784767591697
+temporal,origin_2013,Stunting,GEO,2009,2018,9,5.8,11.8,kalman,M7_Kalman,KF,10.182824862001649
+temporal,origin_2013,Stunting,GHA,2011,2014,3,18.8,22.8,kalman,M7_Kalman,KF,22.108294068778356
+temporal,origin_2013,Stunting,GIN,2012,2016,4,32.4,32.75,kalman,M7_Kalman,KF,29.994527740338626
+temporal,origin_2013,Stunting,GMB,2013,2018,5,16.3,24.6,kalman,M7_Kalman,KF,19.3346502227694
+temporal,origin_2013,Stunting,GNB,2012,2014,2,27.6,26.4,kalman,M7_Kalman,KF,26.586571198316225
+temporal,origin_2013,Stunting,GTM,2009,2015,6,45.1,51.5,kalman,M7_Kalman,KF,49.6083805240977
+temporal,origin_2013,Stunting,GUY,2009,2014,5,11.3,19.3,kalman,M7_Kalman,KF,11.208081650415663
+temporal,origin_2013,Stunting,HND,2012,2019,7,18.7,22.6,kalman,M7_Kalman,KF,21.549309760960657
+temporal,origin_2013,Stunting,HTI,2013,2017,4,21.9,21.9,kalman,M7_Kalman,KF,21.73636766586856
+temporal,origin_2013,Stunting,IDN,2013,2018,5,30.0,36.4,kalman,M7_Kalman,KF,34.83110293507794
+temporal,origin_2013,Stunting,IND,2006,2014,8,38.7,47.8,kalman,M7_Kalman,KF,43.93925724796997
+temporal,origin_2013,Stunting,IRN,2010,2017,7,4.8,6.8,kalman,M7_Kalman,KF,1.9917641331122562
+temporal,origin_2013,Stunting,IRQ,2011,2018,7,12.6,22.1,kalman,M7_Kalman,KF,20.358949544926205
+temporal,origin_2013,Stunting,JAM,2012,2014,2,6.0,6.8,kalman,M7_Kalman,KF,5.357799473004
+temporal,origin_2013,Stunting,JOR,2012,2019,7,7.4,7.8,kalman,M7_Kalman,KF,6.081862009298029
+temporal,origin_2013,Stunting,KAZ,2010,2015,5,8.0,13.1,kalman,M7_Kalman,KF,12.407771224145751
+temporal,origin_2013,Stunting,KEN,2011,2014,3,26.2,26.3,kalman,M7_Kalman,KF,27.55851628552519
+temporal,origin_2013,Stunting,KGZ,2012,2014,2,12.9,17.9,kalman,M7_Kalman,KF,18.09308683251088
+temporal,origin_2013,Stunting,KHM,2010,2014,4,32.4,39.8,kalman,M7_Kalman,KF,38.521066800072
+temporal,origin_2013,Stunting,KIR,1985,2018,33,15.2,34.4,kalman,M7_Kalman,KF,21.701670679262243
+temporal,origin_2013,Stunting,KOR,2011,2014,3,1.6,1.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Stunting,KWT,2013,2014,1,5.9,5.6,kalman,M7_Kalman,KF,2.43649388100561
+temporal,origin_2013,Stunting,LAO,2011,2015,4,35.5,44.2,kalman,M7_Kalman,KF,43.05748117138026
+temporal,origin_2013,Stunting,LBN,2004,2021,17,7.0,16.5,kalman,M7_Kalman,KF,12.218792270128791
+temporal,origin_2013,Stunting,LBR,2013,2016,3,30.1,32.1,kalman,M7_Kalman,KF,32.159061449205694
+temporal,origin_2013,Stunting,LBY,2007,2014,7,38.1,21.0,kalman,M7_Kalman,KF,18.944181372687204
+temporal,origin_2013,Stunting,LKA,2012,2016,4,17.3,14.6,kalman,M7_Kalman,KF,13.401697907769803
+temporal,origin_2013,Stunting,LSO,2009,2014,5,33.4,39.3,kalman,M7_Kalman,KF,37.847980826472565
+temporal,origin_2013,Stunting,MAR,2011,2017,6,15.1,14.9,kalman,M7_Kalman,KF,15.259968879255787
+temporal,origin_2013,Stunting,MDG,2012,2018,6,41.6,48.9,kalman,M7_Kalman,KF,45.56795808095201
+temporal,origin_2013,Stunting,MDV,2009,2017,8,15.3,19.0,kalman,M7_Kalman,KF,18.669703245922168
+temporal,origin_2013,Stunting,MEX,2012,2015,3,12.4,13.6,kalman,M7_Kalman,KF,13.720473384955755
+temporal,origin_2013,Stunting,MKD,2011,2019,8,4.3,4.9,kalman,M7_Kalman,KF,3.5436882473138493
+temporal,origin_2013,Stunting,MLI,2011,2014,3,28.1,27.9,kalman,M7_Kalman,KF,26.13790613802781
+temporal,origin_2013,Stunting,MMR,2009,2016,7,29.4,35.1,kalman,M7_Kalman,KF,33.25153649535524
+temporal,origin_2013,Stunting,MNE,2013,2018,5,7.2,9.4,kalman,M7_Kalman,KF,6.227368226048689
+temporal,origin_2013,Stunting,MNG,2013,2016,3,7.3,10.8,kalman,M7_Kalman,KF,12.613700651732596
+temporal,origin_2013,Stunting,MOZ,2011,2015,4,42.3,42.9,kalman,M7_Kalman,KF,40.3936156065921
+temporal,origin_2013,Stunting,MRT,2012,2015,3,27.9,23.2,kalman,M7_Kalman,KF,23.50992272378079
+temporal,origin_2013,Stunting,MWI,2010,2014,4,42.4,47.3,kalman,M7_Kalman,KF,45.65883940153566
+temporal,origin_2013,Stunting,MYS,2006,2015,9,17.8,17.5,kalman,M7_Kalman,KF,14.869391956887043
+temporal,origin_2013,Stunting,NER,2013,2014,1,42.2,42.5,kalman,M7_Kalman,KF,42.077309816318916
+temporal,origin_2013,Stunting,NGA,2011,2014,3,33.6,35.8,kalman,M7_Kalman,KF,34.07323838761915
+temporal,origin_2013,Stunting,NPL,2011,2014,3,37.1,40.1,kalman,M7_Kalman,KF,40.68930791642091
+temporal,origin_2013,Stunting,NRU,2007,2023,16,15.7,24.0,kalman,M7_Kalman,KF,18.74303803054098
+temporal,origin_2013,Stunting,OMN,2009,2014,5,14.1,9.8,kalman,M7_Kalman,KF,9.574292474674632
+temporal,origin_2013,Stunting,PAK,2013,2018,5,37.6,45.0,kalman,M7_Kalman,KF,40.95806575587117
+temporal,origin_2013,Stunting,PAN,2008,2019,11,15.9,19.0,kalman,M7_Kalman,KF,14.771344568379618
+temporal,origin_2013,Stunting,PER,2013,2014,1,14.8,17.6,kalman,M7_Kalman,KF,18.407880156584884
+temporal,origin_2013,Stunting,PHL,2013,2015,2,33.1,30.0,kalman,M7_Kalman,KF,30.333027946151038
+temporal,origin_2013,Stunting,POL,2011,2018,7,1.0,0.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Stunting,PRK,2012,2017,5,19.1,27.9,kalman,M7_Kalman,KF,29.14017643800627
+temporal,origin_2013,Stunting,PRY,2012,2016,4,5.6,10.7,kalman,M7_Kalman,KF,10.12418745285505
+temporal,origin_2013,Stunting,PSE,2010,2014,4,7.4,10.9,kalman,M7_Kalman,KF,9.287324066592864
+temporal,origin_2013,Stunting,QAT,1995,2021,26,5.4,11.6,kalman,M7_Kalman,KF,4.821768145657069
+temporal,origin_2013,Stunting,RWA,2012,2015,3,37.599999999999994,43.8,kalman,M7_Kalman,KF,42.15571828216536
+temporal,origin_2013,Stunting,SAU,2004,2015,11,13.7,9.3,kalman,M7_Kalman,KF,7.405389163281498
+temporal,origin_2013,Stunting,SDN,2010,2014,4,38.2,34.1,kalman,M7_Kalman,KF,33.53487410527469
+temporal,origin_2013,Stunting,SEN,2013,2014,1,16.5,17.65,kalman,M7_Kalman,KF,16.120458118823198
+temporal,origin_2013,Stunting,SLB,2007,2015,8,31.7,32.8,kalman,M7_Kalman,KF,29.853381720415555
+temporal,origin_2013,Stunting,SLE,2010,2014,4,29.1,32.7,kalman,M7_Kalman,KF,30.933904312043936
+temporal,origin_2013,Stunting,SLV,2008,2014,6,13.6,20.8,kalman,M7_Kalman,KF,20.402713797341768
+temporal,origin_2013,Stunting,SRB,2010,2014,4,6.0,6.6,kalman,M7_Kalman,KF,5.2150292206749995
+temporal,origin_2013,Stunting,STP,1986,2014,28,17.2,32.0,kalman,M7_Kalman,KF,22.3814341106429
+temporal,origin_2013,Stunting,SUR,2010,2018,8,8.3,8.8,kalman,M7_Kalman,KF,6.094491289634358
+temporal,origin_2013,Stunting,SWZ,2010,2014,4,25.5,30.9,kalman,M7_Kalman,KF,31.464068540593512
+temporal,origin_2013,Stunting,TCD,2010,2015,5,35.849999999999994,38.7,kalman,M7_Kalman,KF,37.18815846690209
+temporal,origin_2013,Stunting,TGO,2012,2014,2,27.6,26.2,kalman,M7_Kalman,KF,25.078291902115552
+temporal,origin_2013,Stunting,THA,2012,2016,4,10.5,16.4,kalman,M7_Kalman,KF,14.314359513956695
+temporal,origin_2013,Stunting,TJK,2012,2016,4,19.6,26.9,kalman,M7_Kalman,KF,26.889895217219305
+temporal,origin_2013,Stunting,TKM,2006,2015,9,11.5,18.9,kalman,M7_Kalman,KF,18.673183859567292
+temporal,origin_2013,Stunting,TLS,2013,2014,1,49.2,51.7,kalman,M7_Kalman,KF,52.6442762730864
+temporal,origin_2013,Stunting,TON,2012,2019,7,2.2,8.1,kalman,M7_Kalman,KF,0.0
+temporal,origin_2013,Stunting,TUN,2012,2018,6,8.4,10.1,kalman,M7_Kalman,KF,9.262865436912143
+temporal,origin_2013,Stunting,TUR,2013,2018,5,6.0,10.0,kalman,M7_Kalman,KF,10.281497337962968
+temporal,origin_2013,Stunting,TUV,2007,2019,12,5.7,10.0,kalman,M7_Kalman,KF,6.531412186840301
+temporal,origin_2013,Stunting,TZA,2013,2014,1,34.7,37.4,kalman,M7_Kalman,KF,38.15998621983373
+temporal,origin_2013,Stunting,UGA,2012,2014,2,34.0,33.7,kalman,M7_Kalman,KF,34.079717670633016
+temporal,origin_2013,Stunting,URY,2013,2016,3,10.8,5.0,kalman,M7_Kalman,KF,7.215479703681925
+temporal,origin_2013,Stunting,USA,2012,2014,2,2.4,2.2,kalman,M7_Kalman,KF,0.2816937354528388
+temporal,origin_2013,Stunting,UZB,2006,2017,11,10.8,19.6,kalman,M7_Kalman,KF,17.756817833531098
+temporal,origin_2013,Stunting,VNM,2013,2014,1,24.9,25.9,kalman,M7_Kalman,KF,25.915082852901076
+temporal,origin_2013,Stunting,WSM,1999,2014,15,4.9,6.4,kalman,M7_Kalman,KF,1.0373978321502975
+temporal,origin_2013,Stunting,YEM,2013,2021,8,45.1,46.4,kalman,M7_Kalman,KF,44.3034668918106
+temporal,origin_2013,Stunting,ZAF,2008,2015,7,21.2,25.0,kalman,M7_Kalman,KF,22.843279711811725
+temporal,origin_2013,Stunting,ZMB,2013,2018,5,34.6,40.0,kalman,M7_Kalman,KF,37.385343274347285
+temporal,origin_2013,Stunting,ZWE,2012,2014,2,27.6,30.5,kalman,M7_Kalman,KF,29.858039711169155
+temporal,origin_2016,Stunting,AFG,2013,2018,5,38.2,40.4,kalman,M7_Kalman,KF,39.28537751390384
+temporal,origin_2016,Stunting,ALB,2009,2017,8,11.3,23.2,kalman,M7_Kalman,KF,21.906399887891606
+temporal,origin_2016,Stunting,ARG,2005,2018,13,8.7,7.2,kalman,M7_Kalman,KF,4.378361437981191
+temporal,origin_2016,Stunting,AZE,2013,2023,10,6.6,17.8,kalman,M7_Kalman,KF,15.765705255230333
+temporal,origin_2016,Stunting,BDI,2016,2018,2,56.6,55.9,kalman,M7_Kalman,KF,54.200961970557266
+temporal,origin_2016,Stunting,BEL,2014,2023,9,1.9,1.6,kalman,M7_Kalman,KF,1.6242424147482852
+temporal,origin_2016,Stunting,BEN,2014,2018,4,32.2,34.0,kalman,M7_Kalman,KF,32.38711897409524
+temporal,origin_2016,Stunting,BFA,2016,2017,1,21.1,26.8,kalman,M7_Kalman,KF,27.586484489612214
+temporal,origin_2016,Stunting,BGD,2015,2018,3,30.9,33.85,kalman,M7_Kalman,KF,33.46182804927315
+temporal,origin_2016,Stunting,BLR,2005,2019,14,1.1,4.5,kalman,M7_Kalman,KF,0.9844430521506773
+temporal,origin_2016,Stunting,BRA,2007,2019,12,8.0,7.0,kalman,M7_Kalman,KF,3.5951409885521812
+temporal,origin_2016,Stunting,BTN,2010,2023,13,17.9,33.5,kalman,M7_Kalman,KF,27.84227625032966
+temporal,origin_2016,Stunting,CAF,2014,2018,4,37.5,38.0,kalman,M7_Kalman,KF,37.086658916652105
+temporal,origin_2016,Stunting,CHN,2013,2017,4,4.8,8.1,kalman,M7_Kalman,KF,6.825802885160314
+temporal,origin_2016,Stunting,CIV,2016,2021,5,23.4,21.6,kalman,M7_Kalman,KF,20.604726024576017
+temporal,origin_2016,Stunting,CMR,2014,2018,4,28.9,31.7,kalman,M7_Kalman,KF,30.701827575922543
+temporal,origin_2016,Stunting,COD,2013,2017,4,41.8,42.7,kalman,M7_Kalman,KF,41.567644192687695
+temporal,origin_2016,Stunting,COM,2012,2022,10,18.2,31.1,kalman,M7_Kalman,KF,26.638356947032403
+temporal,origin_2016,Stunting,CPV,1994,2018,24,6.0,21.4,kalman,M7_Kalman,KF,12.561109076152015
+temporal,origin_2016,Stunting,CRI,2008,2018,10,9.0,5.6,kalman,M7_Kalman,KF,2.0678427777796373
+temporal,origin_2016,Stunting,CUB,2000,2019,19,7.1,7.0,kalman,M7_Kalman,KF,4.798257859551032
+temporal,origin_2016,Stunting,DJI,2013,2019,6,20.9,28.0,kalman,M7_Kalman,KF,24.72022072449051
+temporal,origin_2016,Stunting,DOM,2013,2019,6,6.7,7.1,kalman,M7_Kalman,KF,7.2293981974176145
+temporal,origin_2016,Stunting,DZA,2012,2019,7,9.8,11.7,kalman,M7_Kalman,KF,11.637629091713617
+temporal,origin_2016,Stunting,ECU,2014,2023,9,17.5,23.9,kalman,M7_Kalman,KF,20.980053933482548
+temporal,origin_2016,Stunting,EGY,2014,2021,7,12.8,22.3,kalman,M7_Kalman,KF,21.983195196901562
+temporal,origin_2016,Stunting,ETH,2016,2019,3,36.8,38.3,kalman,M7_Kalman,KF,36.95294194609126
+temporal,origin_2016,Stunting,FIN,2016,2017,1,1.3,1.7,kalman,M7_Kalman,KF,1.3881996969394303
+temporal,origin_2016,Stunting,FJI,2014,2021,7,7.2,6.2,kalman,M7_Kalman,KF,4.120786264912299
+temporal,origin_2016,Stunting,GAB,2012,2020,8,14.4,17.0,kalman,M7_Kalman,KF,15.73134508669499
+temporal,origin_2016,Stunting,GBR,2016,2017,1,1.9,2.0,kalman,M7_Kalman,KF,1.251052068118069
+temporal,origin_2016,Stunting,GEO,2009,2018,9,5.8,11.8,kalman,M7_Kalman,KF,11.222949033477256
+temporal,origin_2016,Stunting,GHA,2014,2017,3,17.5,18.8,kalman,M7_Kalman,KF,19.702315255333215
+temporal,origin_2016,Stunting,GIN,2016,2018,2,30.3,32.4,kalman,M7_Kalman,KF,31.30277154971673
+temporal,origin_2016,Stunting,GMB,2013,2018,5,16.3,24.6,kalman,M7_Kalman,KF,20.6608012196868
+temporal,origin_2016,Stunting,GNB,2014,2019,5,27.9,27.6,kalman,M7_Kalman,KF,25.412878006135127
+temporal,origin_2016,Stunting,GTM,2015,2021,6,46.0,45.1,kalman,M7_Kalman,KF,43.527999547390436
+temporal,origin_2016,Stunting,GUY,2014,2019,5,9.5,11.3,kalman,M7_Kalman,KF,10.022752038240531
+temporal,origin_2016,Stunting,HND,2012,2019,7,18.7,22.6,kalman,M7_Kalman,KF,20.934910362230276
+temporal,origin_2016,Stunting,HTI,2013,2017,4,21.9,21.9,kalman,M7_Kalman,KF,21.931951145166092
+temporal,origin_2016,Stunting,IDN,2013,2018,5,30.0,36.4,kalman,M7_Kalman,KF,34.94386536886769
+temporal,origin_2016,Stunting,IND,2015,2017,2,36.1,37.9,kalman,M7_Kalman,KF,37.35036677791571
+temporal,origin_2016,Stunting,IRN,2010,2017,7,4.8,6.8,kalman,M7_Kalman,KF,1.9647356076447249
+temporal,origin_2016,Stunting,IRQ,2011,2018,7,12.6,22.1,kalman,M7_Kalman,KF,20.9413101737819
+temporal,origin_2016,Stunting,JAM,2016,2018,2,4.6,9.3,kalman,M7_Kalman,KF,5.635334793647106
+temporal,origin_2016,Stunting,JOR,2012,2019,7,7.4,7.8,kalman,M7_Kalman,KF,6.85374943499377
+temporal,origin_2016,Stunting,KEN,2016,2022,6,17.6,28.6,kalman,M7_Kalman,KF,23.485355061908393
+temporal,origin_2016,Stunting,KGZ,2014,2018,4,11.8,12.9,kalman,M7_Kalman,KF,13.759006709886842
+temporal,origin_2016,Stunting,KHM,2014,2021,7,21.9,32.4,kalman,M7_Kalman,KF,31.605337102908308
+temporal,origin_2016,Stunting,KIR,1985,2018,33,15.2,34.4,kalman,M7_Kalman,KF,23.18321926777158
+temporal,origin_2016,Stunting,KOR,2014,2017,3,2.3,1.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Stunting,KWT,2016,2017,1,5.8,6.3,kalman,M7_Kalman,KF,3.622049372698766
+temporal,origin_2016,Stunting,LAO,2015,2017,2,33.1,35.5,kalman,M7_Kalman,KF,35.20449815660614
+temporal,origin_2016,Stunting,LBN,2004,2021,17,7.0,16.5,kalman,M7_Kalman,KF,14.75717556057178
+temporal,origin_2016,Stunting,LBR,2016,2019,3,29.8,30.1,kalman,M7_Kalman,KF,29.516989795985108
+temporal,origin_2016,Stunting,LBY,2014,2022,8,7.9,38.1,kalman,M7_Kalman,KF,33.56810632093354
+temporal,origin_2016,Stunting,LKA,2016,2019,3,8.4,17.3,kalman,M7_Kalman,KF,14.304124161084822
+temporal,origin_2016,Stunting,LSO,2014,2018,4,34.6,33.4,kalman,M7_Kalman,KF,34.781197231645415
+temporal,origin_2016,Stunting,MAR,2011,2017,6,15.1,14.9,kalman,M7_Kalman,KF,15.58326863832336
+temporal,origin_2016,Stunting,MDG,2012,2018,6,41.6,48.9,kalman,M7_Kalman,KF,45.74328966877039
+temporal,origin_2016,Stunting,MDV,2009,2017,8,15.3,19.0,kalman,M7_Kalman,KF,17.89049214280112
+temporal,origin_2016,Stunting,MEX,2016,2019,3,14.1,10.0,kalman,M7_Kalman,KF,10.523131923066671
+temporal,origin_2016,Stunting,MKD,2011,2019,8,4.3,4.9,kalman,M7_Kalman,KF,4.46582123023292
+temporal,origin_2016,Stunting,MLI,2016,2017,1,24.6,26.4,kalman,M7_Kalman,KF,27.13700704824959
+temporal,origin_2016,Stunting,MMR,2016,2018,2,26.7,29.4,kalman,M7_Kalman,KF,29.696782153309137
+temporal,origin_2016,Stunting,MNE,2013,2018,5,7.2,9.4,kalman,M7_Kalman,KF,7.2124182799606285
+temporal,origin_2016,Stunting,MNG,2016,2018,2,9.4,7.3,kalman,M7_Kalman,KF,10.110559814736495
+temporal,origin_2016,Stunting,MOZ,2015,2020,5,37.5,42.3,kalman,M7_Kalman,KF,39.18283365605873
+temporal,origin_2016,Stunting,MRT,2015,2018,3,22.8,27.9,kalman,M7_Kalman,KF,25.659852716092324
+temporal,origin_2016,Stunting,MWI,2016,2017,1,39.3,39.06666666666667,kalman,M7_Kalman,KF,38.47733914228361
+temporal,origin_2016,Stunting,MYS,2016,2019,3,25.5,20.8,kalman,M7_Kalman,KF,17.7012163395489
+temporal,origin_2016,Stunting,NER,2016,2018,2,48.5,41.3,kalman,M7_Kalman,KF,41.37626376159429
+temporal,origin_2016,Stunting,NGA,2016,2018,2,34.95,43.6,kalman,M7_Kalman,KF,40.627178148643914
+temporal,origin_2016,Stunting,NPL,2016,2019,3,31.5,36.5,kalman,M7_Kalman,KF,35.20268850430638
+temporal,origin_2016,Stunting,NRU,2007,2023,16,15.7,24.0,kalman,M7_Kalman,KF,20.690187213827745
+temporal,origin_2016,Stunting,OMN,2014,2017,3,11.4,14.1,kalman,M7_Kalman,KF,11.202778382611845
+temporal,origin_2016,Stunting,PAK,2013,2018,5,37.6,45.0,kalman,M7_Kalman,KF,41.47003330743209
+temporal,origin_2016,Stunting,PAN,2008,2019,11,15.9,19.0,kalman,M7_Kalman,KF,14.655066411971152
+temporal,origin_2016,Stunting,PER,2016,2017,1,12.8,12.75,kalman,M7_Kalman,KF,13.136850673881483
+temporal,origin_2016,Stunting,PHL,2015,2018,3,29.9,33.1,kalman,M7_Kalman,KF,30.83199253028822
+temporal,origin_2016,Stunting,POL,2011,2018,7,1.0,0.8,kalman,M7_Kalman,KF,0.0
+temporal,origin_2016,Stunting,PRK,2012,2017,5,19.1,27.9,kalman,M7_Kalman,KF,28.506695628250164
+temporal,origin_2016,Stunting,PSE,2014,2020,6,8.7,7.4,kalman,M7_Kalman,KF,7.481964382153869
+temporal,origin_2016,Stunting,QAT,1995,2021,26,5.4,11.6,kalman,M7_Kalman,KF,8.216448108580872
+temporal,origin_2016,Stunting,RWA,2015,2018,3,34.8,37.599999999999994,kalman,M7_Kalman,KF,36.704494115131965
+temporal,origin_2016,Stunting,SAU,2016,2017,1,17.2,17.1,kalman,M7_Kalman,KF,13.159449969055673
+temporal,origin_2016,Stunting,SEN,2016,2017,1,16.5,17.1,kalman,M7_Kalman,KF,16.723850441845613
+temporal,origin_2016,Stunting,SLE,2014,2017,3,30.15,29.1,kalman,M7_Kalman,KF,28.303671263015225
+temporal,origin_2016,Stunting,SLV,2014,2021,7,10.0,13.6,kalman,M7_Kalman,KF,12.582722915662119
+temporal,origin_2016,Stunting,SRB,2014,2019,5,5.4,6.0,kalman,M7_Kalman,KF,4.399302753248508
+temporal,origin_2016,Stunting,STP,2014,2019,5,11.7,17.2,kalman,M7_Kalman,KF,16.89962589349684
+temporal,origin_2016,Stunting,SUR,2010,2018,8,8.3,8.8,kalman,M7_Kalman,KF,6.389586942791807
+temporal,origin_2016,Stunting,SWZ,2014,2021,7,20.0,25.5,kalman,M7_Kalman,KF,27.085897193129924
+temporal,origin_2016,Stunting,TCD,2015,2017,2,32.1,35.849999999999994,kalman,M7_Kalman,KF,35.36988189554772
+temporal,origin_2016,Stunting,TGO,2014,2017,3,23.8,27.6,kalman,M7_Kalman,KF,25.53222618409761
+temporal,origin_2016,Stunting,THA,2016,2019,3,13.4,10.5,kalman,M7_Kalman,KF,10.76706734794558
+temporal,origin_2016,Stunting,TJK,2016,2017,1,17.5,19.6,kalman,M7_Kalman,KF,21.467681175593388
+temporal,origin_2016,Stunting,TKM,2015,2019,4,7.2,11.5,kalman,M7_Kalman,KF,11.582286421228698
+temporal,origin_2016,Stunting,TLS,2014,2020,6,46.7,49.2,kalman,M7_Kalman,KF,48.27709532052246
+temporal,origin_2016,Stunting,TON,2012,2019,7,2.2,8.1,kalman,M7_Kalman,KF,0.9778119295214793
+temporal,origin_2016,Stunting,TUN,2012,2018,6,8.4,10.1,kalman,M7_Kalman,KF,10.115147925492781
+temporal,origin_2016,Stunting,TUR,2013,2018,5,6.0,10.0,kalman,M7_Kalman,KF,10.715260207393843
+temporal,origin_2016,Stunting,TUV,2007,2019,12,5.7,10.0,kalman,M7_Kalman,KF,9.781144145486898
+temporal,origin_2016,Stunting,TZA,2015,2018,3,31.8,34.5,kalman,M7_Kalman,KF,32.92323348601241
+temporal,origin_2016,Stunting,UGA,2016,2018,2,23.9,28.9,kalman,M7_Kalman,KF,28.79381188436644
+temporal,origin_2016,Stunting,URY,2016,2018,2,6.9,10.8,kalman,M7_Kalman,KF,7.663607438553905
+temporal,origin_2016,Stunting,USA,2016,2018,2,3.4,3.5,kalman,M7_Kalman,KF,1.0017659473568683
+temporal,origin_2016,Stunting,UZB,2006,2017,11,10.8,19.6,kalman,M7_Kalman,KF,16.79946105223494
+temporal,origin_2016,Stunting,VNM,2016,2017,1,23.8,24.3,kalman,M7_Kalman,KF,24.24981267709802
+temporal,origin_2016,Stunting,WSM,2014,2019,5,7.3,4.9,kalman,M7_Kalman,KF,2.7704761331066132
+temporal,origin_2016,Stunting,YEM,2013,2021,8,45.1,46.4,kalman,M7_Kalman,KF,44.94949121679176
+temporal,origin_2016,Stunting,ZAF,2016,2017,1,21.3,27.4,kalman,M7_Kalman,KF,23.051661947824883
+temporal,origin_2016,Stunting,ZMB,2013,2018,5,34.6,40.0,kalman,M7_Kalman,KF,37.46575936065384
+temporal,origin_2016,Stunting,ZWE,2015,2019,4,23.5,27.1,kalman,M7_Kalman,KF,25.176480127874548
+temporal,origin_2019,Stunting,AFG,2018,2022,4,44.6,38.2,kalman,M7_Kalman,KF,36.131120973330304
+temporal,origin_2019,Stunting,AZE,2013,2023,10,6.6,17.8,kalman,M7_Kalman,KF,15.168808304324475
+temporal,origin_2019,Stunting,BDI,2019,2020,1,50.9,54.0,kalman,M7_Kalman,KF,53.799034488281336
+temporal,origin_2019,Stunting,BEL,2014,2023,9,1.9,1.6,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Stunting,BEN,2018,2021,3,34.1,32.2,kalman,M7_Kalman,KF,31.101568510805336
+temporal,origin_2019,Stunting,BFA,2019,2020,1,18.9,23.8,kalman,M7_Kalman,KF,23.413103285368614
+temporal,origin_2019,Stunting,BGD,2019,2022,3,23.6,27.1,kalman,M7_Kalman,KF,26.44481204058788
+temporal,origin_2019,Stunting,BLR,2019,2020,1,1.2,1.1,kalman,M7_Kalman,KF,0.8558637539082944
+temporal,origin_2019,Stunting,BTN,2010,2023,13,17.9,33.5,kalman,M7_Kalman,KF,27.05898535297164
+temporal,origin_2019,Stunting,CAF,2019,2022,3,37.9,40.0,kalman,M7_Kalman,KF,38.94230326878074
+temporal,origin_2019,Stunting,CIV,2016,2021,5,23.4,21.6,kalman,M7_Kalman,KF,20.659974832139735
+temporal,origin_2019,Stunting,COD,2017,2023,6,44.7,41.8,kalman,M7_Kalman,KF,40.68738724873021
+temporal,origin_2019,Stunting,COM,2012,2022,10,18.2,31.1,kalman,M7_Kalman,KF,26.651839473988495
+temporal,origin_2019,Stunting,DJI,2019,2023,4,25.5,20.9,kalman,M7_Kalman,KF,19.271132837371905
+temporal,origin_2019,Stunting,ECU,2014,2023,9,17.5,23.9,kalman,M7_Kalman,KF,21.341720182628784
+temporal,origin_2019,Stunting,EGY,2014,2021,7,12.8,22.3,kalman,M7_Kalman,KF,21.93902360134887
+temporal,origin_2019,Stunting,FIN,2019,2020,1,1.3,1.3,kalman,M7_Kalman,KF,1.0497047669605828
+temporal,origin_2019,Stunting,FJI,2014,2021,7,7.2,6.2,kalman,M7_Kalman,KF,3.889185788767941
+temporal,origin_2019,Stunting,GAB,2012,2020,8,14.4,17.0,kalman,M7_Kalman,KF,16.495829545322092
+temporal,origin_2019,Stunting,GHA,2017,2022,5,17.4,17.5,kalman,M7_Kalman,KF,16.178697190898646
+temporal,origin_2019,Stunting,GIN,2018,2022,4,26.1,30.3,kalman,M7_Kalman,KF,29.242850165116465
+temporal,origin_2019,Stunting,GMB,2018,2020,2,17.5,16.3,kalman,M7_Kalman,KF,17.065166162997354
+temporal,origin_2019,Stunting,GTM,2015,2021,6,46.0,45.1,kalman,M7_Kalman,KF,43.86218065736382
+temporal,origin_2019,Stunting,HTI,2017,2023,6,22.0,21.9,kalman,M7_Kalman,KF,20.682413531951912
+temporal,origin_2019,Stunting,IDN,2019,2021,2,24.4,26.6,kalman,M7_Kalman,KF,28.376644720397017
+temporal,origin_2019,Stunting,IND,2017,2020,3,35.5,36.1,kalman,M7_Kalman,KF,34.588721634886674
+temporal,origin_2019,Stunting,JOR,2019,2023,4,8.2,7.4,kalman,M7_Kalman,KF,5.538952647056082
+temporal,origin_2019,Stunting,KEN,2016,2022,6,17.6,28.6,kalman,M7_Kalman,KF,23.61906886575239
+temporal,origin_2019,Stunting,KGZ,2018,2021,3,8.6,11.8,kalman,M7_Kalman,KF,11.524080117098315
+temporal,origin_2019,Stunting,KHM,2014,2021,7,21.9,32.4,kalman,M7_Kalman,KF,31.332740130133907
+temporal,origin_2019,Stunting,KOR,2017,2020,3,0.9,2.3,kalman,M7_Kalman,KF,0.0
+temporal,origin_2019,Stunting,KWT,2019,2020,1,3.8,4.6,kalman,M7_Kalman,KF,3.5633449195948415
+temporal,origin_2019,Stunting,LAO,2017,2023,6,32.8,33.1,kalman,M7_Kalman,KF,31.626580694914523
+temporal,origin_2019,Stunting,LBN,2004,2021,17,7.0,16.5,kalman,M7_Kalman,KF,12.88577890480073
+temporal,origin_2019,Stunting,LBY,2014,2022,8,7.9,38.1,kalman,M7_Kalman,KF,33.91488676202533
+temporal,origin_2019,Stunting,LKA,2019,2020,1,8.2,8.4,kalman,M7_Kalman,KF,11.70778787115381
+temporal,origin_2019,Stunting,LSO,2018,2024,6,35.6,34.6,kalman,M7_Kalman,KF,32.850773948627406
+temporal,origin_2019,Stunting,MDG,2018,2021,3,39.8,41.6,kalman,M7_Kalman,KF,40.20663149334539
+temporal,origin_2019,Stunting,MEX,2019,2020,1,13.9,14.1,kalman,M7_Kalman,KF,11.771149818860932
+temporal,origin_2019,Stunting,MLI,2019,2020,1,23.0,26.4,kalman,M7_Kalman,KF,25.481034772658855
+temporal,origin_2019,Stunting,MNG,2018,2023,5,8.8,9.4,kalman,M7_Kalman,KF,8.102647153971695
+temporal,origin_2019,Stunting,MOZ,2015,2020,5,37.5,42.3,kalman,M7_Kalman,KF,39.26930905196673
+temporal,origin_2019,Stunting,MRT,2019,2020,1,25.8,19.4,kalman,M7_Kalman,KF,20.170448615373676
+temporal,origin_2019,Stunting,MWI,2019,2020,1,35.2,37.45,kalman,M7_Kalman,KF,37.24830769895065
+temporal,origin_2019,Stunting,MYS,2019,2022,3,21.2,25.5,kalman,M7_Kalman,KF,20.966443399687215
+temporal,origin_2019,Stunting,NER,2019,2020,1,45.3,47.1,kalman,M7_Kalman,KF,46.687608526254756
+temporal,origin_2019,Stunting,NGA,2018,2020,2,31.5,34.95,kalman,M7_Kalman,KF,34.65496608873556
+temporal,origin_2019,Stunting,NPL,2019,2022,3,24.8,31.5,kalman,M7_Kalman,KF,30.665278861192963
+temporal,origin_2019,Stunting,NRU,2007,2023,16,15.7,24.0,kalman,M7_Kalman,KF,19.3780731309425
+temporal,origin_2019,Stunting,PER,2019,2020,1,11.4,12.649999999999999,kalman,M7_Kalman,KF,11.931611590498308
+temporal,origin_2019,Stunting,PHL,2019,2021,2,26.7,28.7,kalman,M7_Kalman,KF,28.723714657415478
+temporal,origin_2019,Stunting,PSE,2014,2020,6,8.7,7.4,kalman,M7_Kalman,KF,7.055502089817007
+temporal,origin_2019,Stunting,QAT,1995,2021,26,5.4,11.6,kalman,M7_Kalman,KF,5.889436344492742
+temporal,origin_2019,Stunting,RWA,2018,2020,2,33.1,34.8,kalman,M7_Kalman,KF,34.24519620763626
+temporal,origin_2019,Stunting,SAU,2019,2020,1,10.8,13.2,kalman,M7_Kalman,KF,12.899041319337377
+temporal,origin_2019,Stunting,SEN,2019,2023,4,17.5,18.35,kalman,M7_Kalman,KF,16.199591971973646
+temporal,origin_2019,Stunting,SLE,2019,2021,2,26.3,29.5,kalman,M7_Kalman,KF,28.607057301339438
+temporal,origin_2019,Stunting,SLV,2014,2021,7,10.0,13.6,kalman,M7_Kalman,KF,12.933502271153799
+temporal,origin_2019,Stunting,SWZ,2014,2021,7,20.0,25.5,kalman,M7_Kalman,KF,25.7835769874943
+temporal,origin_2019,Stunting,TCD,2019,2020,1,30.5,35.15,kalman,M7_Kalman,KF,34.43379476415932
+temporal,origin_2019,Stunting,THA,2019,2022,3,12.4,13.4,kalman,M7_Kalman,KF,11.387331651716185
+temporal,origin_2019,Stunting,TJK,2017,2023,6,13.7,17.5,kalman,M7_Kalman,KF,16.675833163123936
+temporal,origin_2019,Stunting,TLS,2014,2020,6,46.7,49.2,kalman,M7_Kalman,KF,48.07813015004701
+temporal,origin_2019,Stunting,TZA,2018,2021,3,32.7,31.8,kalman,M7_Kalman,KF,30.380115393425847
+temporal,origin_2019,Stunting,UGA,2018,2020,2,25.4,23.9,kalman,M7_Kalman,KF,26.486881817002846
+temporal,origin_2019,Stunting,USA,2018,2022,4,3.8,3.4,kalman,M7_Kalman,KF,0.7452749343306282
+temporal,origin_2019,Stunting,UZB,2017,2021,4,6.5,10.8,kalman,M7_Kalman,KF,11.641771005933698
+temporal,origin_2019,Stunting,VNM,2019,2020,1,19.55,22.4,kalman,M7_Kalman,KF,22.61476758199969
+temporal,origin_2019,Stunting,YEM,2013,2021,8,45.1,46.4,kalman,M7_Kalman,KF,44.56746521828998
+temporal,origin_2019,Stunting,ZWE,2019,2024,5,25.9,23.5,kalman,M7_Kalman,KF,21.297991245132593

@@ -1,0 +1,25 @@
+\begin{tabular}{llcccc}
+\toprule
+Model & Inputs & Severe wasting & Wasting & Underweight & Stunting \\
+\midrule
+\multicolumn{6}{l}{\emph{MAE skill relative to persistence}} \\
+Ridge$[\Delta]$ & latest survey (M1) & \textbf{+0.18\,[+0.13,+0.22]} & \textbf{+0.11\,[+0.07,+0.15]} & \textbf{+0.13\,[+0.06,+0.18]} & \textbf{+0.22\,[+0.16,+0.28]} \\
+Ridge$[\Delta]$ & M1 + sub-region & \textbf{+0.11\,[+0.02,+0.18]} & \textbf{+0.07\,[+0.02,+0.11]} & \textbf{+0.10\,[+0.05,+0.15]} & \textbf{+0.21\,[+0.15,+0.27]} \\
+Ridge$[\Delta]$ & M1 + history features & \textbf{+0.15\,[+0.09,+0.21]} & \textbf{+0.15\,[+0.11,+0.20]} & \textbf{+0.18\,[+0.12,+0.23]} & \textbf{+0.21\,[+0.14,+0.26]} \\
+Ridge$[\Delta]$ & M1 + history + sub-region & \textbf{+0.12\,[+0.02,+0.20]} & \textbf{+0.12\,[+0.07,+0.16]} & \textbf{+0.14\,[+0.08,+0.19]} & \textbf{+0.20\,[+0.15,+0.25]} \\
+Random forest$[\Delta]$ & latest survey (M1) & \textbf{+0.16\,[+0.11,+0.20]} & \textbf{+0.13\,[+0.09,+0.18]} & \textbf{+0.11\,[+0.04,+0.18]} & \textbf{+0.19\,[+0.13,+0.25]} \\
+Random forest$[\Delta]$ & M1 + sub-region & \textbf{+0.17\,[+0.11,+0.21]} & \textbf{+0.14\,[+0.09,+0.18]} & \textbf{+0.11\,[+0.04,+0.17]} & \textbf{+0.19\,[+0.14,+0.25]} \\
+Random forest$[\Delta]$ & M1 + history features & \textbf{+0.18\,[+0.12,+0.23]} & \textbf{+0.17\,[+0.12,+0.21]} & \textbf{+0.14\,[+0.08,+0.19]} & \textbf{+0.21\,[+0.15,+0.26]} \\
+Random forest$[\Delta]$ & M1 + history + sub-region & \textbf{+0.19\,[+0.13,+0.24]} & \textbf{+0.17\,[+0.12,+0.21]} & \textbf{+0.13\,[+0.07,+0.19]} & \textbf{+0.21\,[+0.15,+0.26]} \\
+\addlinespace[2pt]
+\multicolumn{6}{l}{\emph{Main model (HB-trend, from 2002) minus the model: MAE difference (pp)}} \\
+Ridge$[\Delta]$ & latest survey (M1) & \textbf{$-$0.07\,[$-$0.11,$-$0.03]} & \textbf{$-$0.15\,[$-$0.24,$-$0.07]} & \textbf{$-$0.19\,[$-$0.32,$-$0.06]} & \textbf{$-$0.23\,[$-$0.39,$-$0.08]} \\
+Ridge$[\Delta]$ & M1 + sub-region & \textbf{$-$0.12\,[$-$0.18,$-$0.06]} & \textbf{$-$0.22\,[$-$0.32,$-$0.12]} & \textbf{$-$0.24\,[$-$0.38,$-$0.10]} & \textbf{$-$0.27\,[$-$0.43,$-$0.12]} \\
+Ridge$[\Delta]$ & M1 + history features & \textbf{$-$0.09\,[$-$0.13,$-$0.04]} & \textbf{$-$0.09\,[$-$0.17,$-$0.01]} & $-$0.08\,[$-$0.20,+0.03] & \textbf{$-$0.30\,[$-$0.45,$-$0.15]} \\
+Ridge$[\Delta]$ & M1 + history + sub-region & \textbf{$-$0.11\,[$-$0.17,$-$0.06]} & \textbf{$-$0.15\,[$-$0.24,$-$0.06]} & \textbf{$-$0.17\,[$-$0.30,$-$0.04]} & \textbf{$-$0.32\,[$-$0.46,$-$0.18]} \\
+Random forest$[\Delta]$ & latest survey (M1) & \textbf{$-$0.08\,[$-$0.13,$-$0.04]} & \textbf{$-$0.12\,[$-$0.22,$-$0.03]} & \textbf{$-$0.21\,[$-$0.34,$-$0.09]} & \textbf{$-$0.35\,[$-$0.52,$-$0.18]} \\
+Random forest$[\Delta]$ & M1 + sub-region & \textbf{$-$0.07\,[$-$0.12,$-$0.03]} & \textbf{$-$0.12\,[$-$0.22,$-$0.03]} & \textbf{$-$0.23\,[$-$0.35,$-$0.10]} & \textbf{$-$0.33\,[$-$0.50,$-$0.17]} \\
+Random forest$[\Delta]$ & M1 + history features & \textbf{$-$0.07\,[$-$0.11,$-$0.02]} & $-$0.07\,[$-$0.16,+0.00] & \textbf{$-$0.16\,[$-$0.28,$-$0.04]} & \textbf{$-$0.29\,[$-$0.43,$-$0.14]} \\
+Random forest$[\Delta]$ & M1 + history + sub-region & \textbf{$-$0.06\,[$-$0.11,$-$0.02]} & $-$0.07\,[$-$0.16,+0.01] & \textbf{$-$0.17\,[$-$0.30,$-$0.06]} & \textbf{$-$0.28\,[$-$0.43,$-$0.13]} \\
+\bottomrule
+\end{tabular}

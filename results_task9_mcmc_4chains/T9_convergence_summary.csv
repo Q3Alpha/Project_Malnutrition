@@ -1,0 +1,3 @@
+variant,n_fits,chains,warmup,draws,divergences_total,max_rhat,min_bulk_ess,min_tail_ess,fits_rhat_gt_1_01,fits_bulk_lt_400,fits_tail_lt_400,worst_rhat_fit,worst_ess_fit
+full,16,4,1500,1500,0,1.0099666934117266,592.8797975170623,817.4035902691849,0,0,0,Stunting T=2016 z_ca[138],Underweight T=2019 z_ca[74]
+global_pool,16,4,1500,1500,9,1.0711845913076004,88.58637099270113,171.37347278540585,10,10,6,Stunting T=2016 mu_a[0],Stunting T=2016 z_ca[142]

@@ -1,0 +1,194 @@
+{
+ "skill|M1|Ridge[\u0394]|Severe Wasting": 0.177102,
+ "skill|M1|Ridge[\u0394]|Wasting": 0.111774,
+ "skill|M1|Ridge[\u0394]|Underweight": 0.126082,
+ "skill|M1|Ridge[\u0394]|Stunting": 0.222423,
+ "skill|M1+SR|Ridge[\u0394]|Severe Wasting": 0.106572,
+ "skill|M1+SR|Ridge[\u0394]|Wasting": 0.069553,
+ "skill|M1+SR|Ridge[\u0394]|Underweight": 0.104569,
+ "skill|M1+SR|Ridge[\u0394]|Stunting": 0.212229,
+ "skill|H1|Ridge[\u0394]|Severe Wasting": 0.153333,
+ "skill|H1|Ridge[\u0394]|Wasting": 0.15405,
+ "skill|H1|Ridge[\u0394]|Underweight": 0.176673,
+ "skill|H1|Ridge[\u0394]|Stunting": 0.205252,
+ "skill|H2|Ridge[\u0394]|Severe Wasting": 0.117696,
+ "skill|H2|Ridge[\u0394]|Wasting": 0.115836,
+ "skill|H2|Ridge[\u0394]|Underweight": 0.136135,
+ "skill|H2|Ridge[\u0394]|Stunting": 0.200197,
+ "skill|M1|RF[\u0394]|Severe Wasting": 0.157901,
+ "skill|M1|RF[\u0394]|Wasting": 0.134334,
+ "skill|M1|RF[\u0394]|Underweight": 0.114921,
+ "skill|M1|RF[\u0394]|Stunting": 0.191512,
+ "skill|M1+SR|RF[\u0394]|Severe Wasting": 0.167964,
+ "skill|M1+SR|RF[\u0394]|Wasting": 0.135613,
+ "skill|M1+SR|RF[\u0394]|Underweight": 0.109878,
+ "skill|M1+SR|RF[\u0394]|Stunting": 0.194927,
+ "skill|H1|RF[\u0394]|Severe Wasting": 0.176131,
+ "skill|H1|RF[\u0394]|Wasting": 0.165191,
+ "skill|H1|RF[\u0394]|Underweight": 0.139248,
+ "skill|H1|RF[\u0394]|Stunting": 0.207772,
+ "skill|H2|RF[\u0394]|Severe Wasting": 0.185043,
+ "skill|H2|RF[\u0394]|Wasting": 0.165424,
+ "skill|H2|RF[\u0394]|Underweight": 0.133136,
+ "skill|H2|RF[\u0394]|Stunting": 0.210896,
+ "hbminus|M1|Ridge[\u0394]|Severe Wasting": -0.067,
+ "hbminus|M1|Ridge[\u0394]|Wasting": -0.154,
+ "hbminus|M1|Ridge[\u0394]|Underweight": -0.19,
+ "hbminus|M1|Ridge[\u0394]|Stunting": -0.234,
+ "hbminus|M1+SR|Ridge[\u0394]|Severe Wasting": -0.121,
+ "hbminus|M1+SR|Ridge[\u0394]|Wasting": -0.22,
+ "hbminus|M1+SR|Ridge[\u0394]|Underweight": -0.236,
+ "hbminus|M1+SR|Ridge[\u0394]|Stunting": -0.271,
+ "hbminus|H1|Ridge[\u0394]|Severe Wasting": -0.085,
+ "hbminus|H1|Ridge[\u0394]|Wasting": -0.088,
+ "hbminus|H1|Ridge[\u0394]|Underweight": -0.082,
+ "hbminus|H1|Ridge[\u0394]|Stunting": -0.297,
+ "hbminus|H2|Ridge[\u0394]|Severe Wasting": -0.113,
+ "hbminus|H2|Ridge[\u0394]|Wasting": -0.148,
+ "hbminus|H2|Ridge[\u0394]|Underweight": -0.169,
+ "hbminus|H2|Ridge[\u0394]|Stunting": -0.315,
+ "hbminus|M1|RF[\u0394]|Severe Wasting": -0.082,
+ "hbminus|M1|RF[\u0394]|Wasting": -0.119,
+ "hbminus|M1|RF[\u0394]|Underweight": -0.214,
+ "hbminus|M1|RF[\u0394]|Stunting": -0.346,
+ "hbminus|M1+SR|RF[\u0394]|Severe Wasting": -0.074,
+ "hbminus|M1+SR|RF[\u0394]|Wasting": -0.117,
+ "hbminus|M1+SR|RF[\u0394]|Underweight": -0.225,
+ "hbminus|M1+SR|RF[\u0394]|Stunting": -0.334,
+ "hbminus|H1|RF[\u0394]|Severe Wasting": -0.068,
+ "hbminus|H1|RF[\u0394]|Wasting": -0.071,
+ "hbminus|H1|RF[\u0394]|Underweight": -0.162,
+ "hbminus|H1|RF[\u0394]|Stunting": -0.287,
+ "hbminus|H2|RF[\u0394]|Severe Wasting": -0.061,
+ "hbminus|H2|RF[\u0394]|Wasting": -0.07,
+ "hbminus|H2|RF[\u0394]|Underweight": -0.175,
+ "hbminus|H2|RF[\u0394]|Stunting": -0.276,
+ "hb_sig": [
+  29,
+  32
+ ],
+ "pool_skill|full|Severe Wasting": 0.255958,
+ "pool_skill|full|Wasting": 0.207913,
+ "pool_skill|full|Underweight": 0.22165,
+ "pool_skill|full|Stunting": 0.293171,
+ "pool_skill|global_pool|Severe Wasting": 0.247785,
+ "pool_skill|global_pool|Wasting": 0.200969,
+ "pool_skill|global_pool|Underweight": 0.208265,
+ "pool_skill|global_pool|Stunting": 0.285472,
+ "pool_skill|no_pool|Severe Wasting": 0.041722,
+ "pool_skill|no_pool|Wasting": -0.016631,
+ "pool_skill|no_pool|Underweight": -0.043742,
+ "pool_skill|no_pool|Stunting": 0.052891,
+ "pool_skill|intercept_only|Severe Wasting": 0.061572,
+ "pool_skill|intercept_only|Wasting": 0.036522,
+ "pool_skill|intercept_only|Underweight": -0.27933,
+ "pool_skill|intercept_only|Stunting": -0.450231,
+ "pool_skill|gaussian|Severe Wasting": 0.262761,
+ "pool_skill|gaussian|Wasting": 0.208635,
+ "pool_skill|gaussian|Underweight": 0.216348,
+ "pool_skill|gaussian|Stunting": 0.271021,
+ "pool_skill|prior_wide|Severe Wasting": 0.255595,
+ "pool_skill|prior_wide|Wasting": 0.209309,
+ "pool_skill|prior_wide|Underweight": 0.22084,
+ "pool_skill|prior_wide|Stunting": 0.294203,
+ "pool_diff|global_pool|Severe Wasting": [
+  0.0063,
+  -0.007,
+  0.0208
+ ],
+ "pool_diff|global_pool|Wasting": [
+  0.0108,
+  -0.0108,
+  0.0304
+ ],
+ "pool_diff|global_pool|Underweight": [
+  0.0286,
+  -0.0052,
+  0.058
+ ],
+ "pool_diff|global_pool|Stunting": [
+  0.0279,
+  -0.0183,
+  0.0762
+ ],
+ "pool_diff|no_pool|Severe Wasting": [
+  0.1642,
+  0.0965,
+  0.2325
+ ],
+ "pool_diff|no_pool|Wasting": [
+  0.3497,
+  0.2173,
+  0.5092
+ ],
+ "pool_diff|no_pool|Underweight": [
+  0.5664,
+  0.3281,
+  0.8175
+ ],
+ "pool_diff|no_pool|Stunting": [
+  0.8696,
+  0.5517,
+  1.2438
+ ],
+ "pool_diff|intercept_only|Severe Wasting": [
+  0.149,
+  0.0902,
+  0.2071
+ ],
+ "pool_diff|intercept_only|Wasting": [
+  0.2669,
+  0.1548,
+  0.3869
+ ],
+ "pool_diff|intercept_only|Underweight": [
+  1.0691,
+  0.7179,
+  1.418
+ ],
+ "pool_diff|intercept_only|Stunting": [
+  2.6905,
+  2.1102,
+  3.2718
+ ],
+ "pool_diff|gaussian|Severe Wasting": [
+  -0.0052,
+  -0.0143,
+  0.0039
+ ],
+ "pool_diff|gaussian|Wasting": [
+  -0.0011,
+  -0.0213,
+  0.0218
+ ],
+ "pool_diff|gaussian|Underweight": [
+  0.0113,
+  -0.0239,
+  0.0498
+ ],
+ "pool_diff|gaussian|Stunting": [
+  0.0802,
+  -0.0205,
+  0.2243
+ ],
+ "pool_diff|prior_wide|Severe Wasting": [
+  0.0003,
+  -0.0013,
+  0.002
+ ],
+ "pool_diff|prior_wide|Wasting": [
+  -0.0022,
+  -0.0051,
+  0.0008
+ ],
+ "pool_diff|prior_wide|Underweight": [
+  0.0017,
+  -0.0036,
+  0.007
+ ],
+ "pool_diff|prior_wide|Stunting": [
+  -0.0037,
+  -0.0117,
+  0.004
+ ]
+}

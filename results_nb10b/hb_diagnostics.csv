@@ -1,0 +1,33 @@
+target,split,model,n_obs,n_countries,divergences,max_rhat,seconds
+Severe Wasting,origin_2010,HB-trend,270,130,0,1.013,31.6
+Severe Wasting,origin_2010,HB-drift,270,130,0,1.004,23.8
+Severe Wasting,origin_2013,HB-trend,381,142,0,1.008,23.4
+Severe Wasting,origin_2013,HB-drift,381,142,0,1.011,24.8
+Severe Wasting,origin_2016,HB-trend,499,147,0,1.009,22.5
+Severe Wasting,origin_2016,HB-drift,499,147,0,1.005,29.5
+Severe Wasting,origin_2019,HB-trend,621,152,0,1.015,27.1
+Severe Wasting,origin_2019,HB-drift,621,152,0,1.002,33.3
+Wasting,origin_2010,HB-trend,293,133,0,1.008,23.6
+Wasting,origin_2010,HB-drift,293,133,0,1.007,27.0
+Wasting,origin_2013,HB-trend,408,145,0,1.006,25.5
+Wasting,origin_2013,HB-drift,408,145,0,1.007,32.1
+Wasting,origin_2016,HB-trend,527,150,0,1.003,29.1
+Wasting,origin_2016,HB-drift,527,150,0,1.004,33.5
+Wasting,origin_2019,HB-trend,651,154,0,1.028,32.0
+Wasting,origin_2019,HB-drift,651,154,0,1.015,37.4
+Underweight,origin_2010,HB-trend,290,133,0,1.011,34.4
+Underweight,origin_2010,HB-drift,290,133,0,1.012,35.5
+Underweight,origin_2013,HB-trend,404,144,0,1.007,42.4
+Underweight,origin_2013,HB-drift,404,144,0,1.009,51.4
+Underweight,origin_2016,HB-trend,521,149,0,1.006,43.2
+Underweight,origin_2016,HB-drift,521,149,0,1.002,51.7
+Underweight,origin_2019,HB-trend,640,152,0,1.005,44.1
+Underweight,origin_2019,HB-drift,640,152,0,1.001,54.0
+Stunting,origin_2010,HB-trend,288,132,0,1.011,40.8
+Stunting,origin_2010,HB-drift,288,132,0,1.004,44.6
+Stunting,origin_2013,HB-trend,403,144,0,1.008,41.9
+Stunting,origin_2013,HB-drift,403,144,0,1.004,48.4
+Stunting,origin_2016,HB-trend,523,149,0,1.009,48.9
+Stunting,origin_2016,HB-drift,523,149,0,1.003,59.8
+Stunting,origin_2019,HB-trend,647,153,0,1.007,64.5
+Stunting,origin_2019,HB-drift,647,153,0,1.004,58.2

@@ -1,0 +1,7 @@
+variant,fits,at_edge,kappa_low,kappa_high,q_edge,median_kappa,mean_drift_mult
+KF_drift_only,20,0,0,0,0,1e-08,0.375
+KF_full,20,0,0,0,0,16.0,0.375
+KF_full_homosc,20,0,0,0,0,32.00000000000001,0.375
+KF_level,20,0,0,0,0,16.0,0.0
+KF_level_analytic,20,0,0,0,0,1.0,0.0
+KF_level_homosc,20,0,0,0,0,32.00000000000001,0.0

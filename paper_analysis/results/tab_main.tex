@@ -1,0 +1,25 @@
+\begin{tabular}{lcccc}
+\toprule
+Method & Severe wasting & Wasting & Underweight & Stunting \\
+\midrule
+Persistence MAE (pp) & 0.77 & 1.56 & 2.13 & 3.62 \\
+\midrule
+\multicolumn{5}{l}{\emph{Baselines}} \\
+Sub-regional drift & $-$0.16\,[$-$0.30,$-$0.06]$^{\downarrow}$ & $-$0.16\,[$-$0.28,$-$0.08]$^{\downarrow}$ & $-$0.10\,[$-$0.23,+0.01] & \textbf{+0.16\,[+0.08,+0.24]} \\
+Kalman filter & +0.06\,[$-$0.02,+0.13] & +0.04\,[$-$0.05,+0.11] & \textbf{+0.10\,[+0.04,+0.15]} & \textbf{+0.16\,[+0.12,+0.20]} \\
+\addlinespace[2pt]
+\multicolumn{5}{l}{\emph{Latest-survey inputs only (M1)}} \\
+Ridge$[\Delta]$ & \textbf{+0.18\,[+0.13,+0.22]} & \textbf{+0.11\,[+0.07,+0.15]} & \textbf{+0.13\,[+0.06,+0.18]} & \textbf{+0.22\,[+0.16,+0.28]} \\
+Random forest$[\Delta]$ & \textbf{+0.16\,[+0.11,+0.20]} & \textbf{+0.13\,[+0.09,+0.18]} & \textbf{+0.11\,[+0.04,+0.18]} & \textbf{+0.19\,[+0.13,+0.25]} \\
+\addlinespace[2pt]
+\multicolumn{5}{l}{\emph{Latest survey plus covariates}} \\
+Ridge$[\Delta]$ + WB (M4) & \textbf{+0.08\,[+0.02,+0.13]} & \textbf{+0.07\,[+0.03,+0.11]} & \textbf{+0.09\,[+0.04,+0.14]} & \textbf{+0.18\,[+0.13,+0.23]} \\
+Ridge$[\Delta]$ + FAO (M5) & \textbf{+0.13\,[+0.06,+0.19]} & \textbf{+0.08\,[+0.03,+0.11]} & \textbf{+0.10\,[+0.05,+0.15]} & \textbf{+0.18\,[+0.12,+0.23]} \\
+Ridge$[\Delta]$ + WB + FAO (M6) & \textbf{+0.08\,[+0.02,+0.13]} & \textbf{+0.06\,[+0.01,+0.10]} & \textbf{+0.10\,[+0.04,+0.14]} & \textbf{+0.18\,[+0.12,+0.23]} \\
+Random forest$[\Delta]$ + WB + FAO (M6) & \textbf{+0.12\,[+0.07,+0.17]} & \textbf{+0.09\,[+0.05,+0.13]} & \textbf{+0.08\,[+0.03,+0.13]} & \textbf{+0.17\,[+0.12,+0.22]} \\
+\addlinespace[2pt]
+\multicolumn{5}{l}{\emph{Covariates only, no latest survey}} \\
+Ridge, WB only (M2) & +0.00\,[$-$0.17,+0.13] & $-$0.46\,[$-$0.70,$-$0.28]$^{\downarrow}$ & $-$1.07\,[$-$1.42,$-$0.79]$^{\downarrow}$ & $-$0.70\,[$-$0.99,$-$0.46]$^{\downarrow}$ \\
+Ridge, FAO only (M3) & +0.00\,[$-$0.16,+0.14] & $-$0.40\,[$-$0.62,$-$0.22]$^{\downarrow}$ & $-$0.88\,[$-$1.22,$-$0.60]$^{\downarrow}$ & $-$0.60\,[$-$0.87,$-$0.38]$^{\downarrow}$ \\
+\bottomrule
+\end{tabular}

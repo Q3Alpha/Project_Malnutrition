@@ -1,0 +1,140 @@
+{
+ "n": 12,
+ "all_raw_sig": true,
+ "n_holm_sig": 12,
+ "max_p_holm": 0.010699465026748662,
+ "rows": [
+  {
+   "ref": "persist",
+   "target": "Stunting",
+   "d": -1.03938,
+   "lo": -1.34992,
+   "hi": -0.73984,
+   "p": 0.0001,
+   "p_holm": 0.0012,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "persist",
+   "target": "Underweight",
+   "d": -0.45911,
+   "lo": -0.683,
+   "hi": -0.23467,
+   "p": 0.0001,
+   "p_holm": 0.0012,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "persist",
+   "target": "Wasting",
+   "d": -0.3281,
+   "lo": -0.45827,
+   "hi": -0.20296,
+   "p": 0.0001,
+   "p_holm": 0.0012,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "persist",
+   "target": "Severe Wasting",
+   "d": -0.20273,
+   "lo": -0.28403,
+   "hi": -0.12587,
+   "p": 0.0001,
+   "p_holm": 0.0012,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "RF[\u0394]",
+   "target": "Stunting",
+   "d": -0.34626,
+   "lo": -0.51883,
+   "hi": -0.17951,
+   "p": 0.0002,
+   "p_holm": 0.0016,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "RF[\u0394]",
+   "target": "Severe Wasting",
+   "d": -0.08172,
+   "lo": -0.1289,
+   "hi": -0.03632,
+   "p": 0.0002,
+   "p_holm": 0.0016,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "RF[\u0394]",
+   "target": "Underweight",
+   "d": -0.21385,
+   "lo": -0.33804,
+   "hi": -0.08956,
+   "p": 0.0005,
+   "p_holm": 0.003,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "Ridge[\u0394]",
+   "target": "Wasting",
+   "d": -0.15401,
+   "lo": -0.23839,
+   "hi": -0.07089,
+   "p": 0.0008,
+   "p_holm": 0.004,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "Ridge[\u0394]",
+   "target": "Severe Wasting",
+   "d": -0.067,
+   "lo": -0.10944,
+   "hi": -0.02474,
+   "p": 0.0014,
+   "p_holm": 0.0056,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "Ridge[\u0394]",
+   "target": "Stunting",
+   "d": -0.23439,
+   "lo": -0.39329,
+   "hi": -0.08171,
+   "p": 0.0025,
+   "p_holm": 0.0075,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "Ridge[\u0394]",
+   "target": "Underweight",
+   "d": -0.19004,
+   "lo": -0.32424,
+   "hi": -0.05674,
+   "p": 0.0048,
+   "p_holm": 0.0096,
+   "sig_raw": true,
+   "sig_holm": true
+  },
+  {
+   "ref": "RF[\u0394]",
+   "target": "Wasting",
+   "d": -0.11887,
+   "lo": -0.21351,
+   "hi": -0.02793,
+   "p": 0.0107,
+   "p_holm": 0.0107,
+   "sig_raw": true,
+   "sig_holm": true
+  }
+ ]
+}

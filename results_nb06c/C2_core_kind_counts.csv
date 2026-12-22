@@ -1,0 +1,81 @@
+src_file,target,bucket,n_evaluated,n_same_DHS,n_same_MICS,n_cross,n_excluded,core_def
+nb02,Severe Wasting,1-2y,107,5,0,3,99,family
+nb02,Severe Wasting,3-5y,156,13,22,30,91,family
+nb02,Severe Wasting,6y+,105,17,16,15,57,family
+nb02,Severe Wasting,1-5y,263,18,22,33,190,family
+nb02,Severe Wasting,All,368,35,38,48,247,family
+nb02,Stunting,1-2y,111,5,0,3,103,family
+nb02,Stunting,3-5y,161,13,22,30,96,family
+nb02,Stunting,6y+,115,17,17,14,67,family
+nb02,Stunting,1-5y,272,18,22,33,199,family
+nb02,Stunting,All,387,35,39,47,266,family
+nb02,Underweight,1-2y,107,5,0,3,99,family
+nb02,Underweight,3-5y,159,13,22,30,94,family
+nb02,Underweight,6y+,114,17,17,15,65,family
+nb02,Underweight,1-5y,266,18,22,33,193,family
+nb02,Underweight,All,380,35,39,48,258,family
+nb02,Wasting,1-2y,111,5,0,3,103,family
+nb02,Wasting,3-5y,162,13,22,30,97,family
+nb02,Wasting,6y+,114,17,17,14,66,family
+nb02,Wasting,1-5y,273,18,22,33,200,family
+nb02,Wasting,All,387,35,39,47,266,family
+nb05,Severe Wasting,1-2y,85,2,0,2,81,family
+nb05,Severe Wasting,3-5y,128,10,18,25,75,family
+nb05,Severe Wasting,6y+,88,15,14,11,48,family
+nb05,Severe Wasting,1-5y,213,12,18,27,156,family
+nb05,Severe Wasting,All,301,27,32,38,204,family
+nb05,Stunting,1-2y,88,2,0,2,84,family
+nb05,Stunting,3-5y,131,10,18,25,78,family
+nb05,Stunting,6y+,91,15,14,11,51,family
+nb05,Stunting,1-5y,219,12,18,27,162,family
+nb05,Stunting,All,310,27,32,38,213,family
+nb05,Underweight,1-2y,84,2,0,2,80,family
+nb05,Underweight,3-5y,129,10,18,25,76,family
+nb05,Underweight,6y+,91,15,14,12,50,family
+nb05,Underweight,1-5y,213,12,18,27,156,family
+nb05,Underweight,All,304,27,32,39,206,family
+nb05,Wasting,1-2y,88,2,0,2,84,family
+nb05,Wasting,3-5y,132,10,18,25,79,family
+nb05,Wasting,6y+,90,15,14,11,50,family
+nb05,Wasting,1-5y,220,12,18,27,163,family
+nb05,Wasting,All,310,27,32,38,213,family
+nb02,Severe Wasting,1-2y,107,0,0,3,104,strict
+nb02,Severe Wasting,3-5y,156,8,22,28,98,strict
+nb02,Severe Wasting,6y+,105,14,15,12,64,strict
+nb02,Severe Wasting,1-5y,263,8,22,31,202,strict
+nb02,Severe Wasting,All,368,22,37,43,266,strict
+nb02,Stunting,1-2y,111,0,0,3,108,strict
+nb02,Stunting,3-5y,161,8,22,28,103,strict
+nb02,Stunting,6y+,115,14,16,11,74,strict
+nb02,Stunting,1-5y,272,8,22,31,211,strict
+nb02,Stunting,All,387,22,38,42,285,strict
+nb02,Underweight,1-2y,107,0,0,3,104,strict
+nb02,Underweight,3-5y,159,8,22,28,101,strict
+nb02,Underweight,6y+,114,14,16,11,73,strict
+nb02,Underweight,1-5y,266,8,22,31,205,strict
+nb02,Underweight,All,380,22,38,42,278,strict
+nb02,Wasting,1-2y,111,0,0,3,108,strict
+nb02,Wasting,3-5y,162,8,22,28,104,strict
+nb02,Wasting,6y+,114,14,16,11,73,strict
+nb02,Wasting,1-5y,273,8,22,31,212,strict
+nb02,Wasting,All,387,22,38,42,285,strict
+nb05,Severe Wasting,1-2y,85,0,0,2,83,strict
+nb05,Severe Wasting,3-5y,128,5,18,23,82,strict
+nb05,Severe Wasting,6y+,88,13,14,8,53,strict
+nb05,Severe Wasting,1-5y,213,5,18,25,165,strict
+nb05,Severe Wasting,All,301,18,32,33,218,strict
+nb05,Stunting,1-2y,88,0,0,2,86,strict
+nb05,Stunting,3-5y,131,5,18,23,85,strict
+nb05,Stunting,6y+,91,13,14,8,56,strict
+nb05,Stunting,1-5y,219,5,18,25,171,strict
+nb05,Stunting,All,310,18,32,33,227,strict
+nb05,Underweight,1-2y,84,0,0,2,82,strict
+nb05,Underweight,3-5y,129,5,18,23,83,strict
+nb05,Underweight,6y+,91,13,14,8,56,strict
+nb05,Underweight,1-5y,213,5,18,25,165,strict
+nb05,Underweight,All,304,18,32,33,221,strict
+nb05,Wasting,1-2y,88,0,0,2,86,strict
+nb05,Wasting,3-5y,132,5,18,23,86,strict
+nb05,Wasting,6y+,90,13,14,8,55,strict
+nb05,Wasting,1-5y,220,5,18,25,172,strict
+nb05,Wasting,All,310,18,32,33,227,strict

@@ -1,0 +1,15 @@
+# Versions used for the reported results (Google Colab, Python 3.12/3.13).
+# scikit-learn MUST be 1.6.1: other versions (e.g. 1.9.1) give different RidgeCV predictions.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy
+matplotlib
+statsmodels
+# Bayesian hierarchical model (notebook 10, 10b, Tasks 3, 5, 9)
+numpyro==0.22.0
+jax==0.11.1
+# GRU-D style model (notebook 11, Task 8)
+torch==2.14.1
+# Foundation-model baselines (notebooks 07, 09; GPU Colab, installed inside the notebooks)
+# transformers, chronos-forecasting, etc. are installed by the first cell of each notebook.

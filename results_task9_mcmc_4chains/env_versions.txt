@@ -1,0 +1,1 @@
+python 3.13.18 | numpyro 0.22.0 | jax 0.11.1 | pandas 2.2.3 | numpy 2.4.6 | chains: sequential

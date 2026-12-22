@@ -1,0 +1,9 @@
+# data and large files are NOT stored in this repo (see DATA.md)
+dataset_files/
+*.zip
+**/ckpt/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+fm_inputs.npz

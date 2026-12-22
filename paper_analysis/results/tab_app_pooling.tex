@@ -1,0 +1,20 @@
+\begin{tabular}{lcccc}
+\toprule
+Variant & Severe wasting & Wasting & Underweight & Stunting \\
+\midrule
+\multicolumn{5}{l}{\emph{MAE skill relative to persistence}} \\
+Main model (country, sub-region and global levels) & \textbf{+0.26\,[+0.17,+0.33]} & \textbf{+0.21\,[+0.14,+0.27]} & \textbf{+0.22\,[+0.13,+0.30]} & \textbf{+0.29\,[+0.22,+0.36]} \\
+No sub-region level (countries pooled to the global mean) & \textbf{+0.25\,[+0.17,+0.32]} & \textbf{+0.20\,[+0.14,+0.26]} & \textbf{+0.21\,[+0.12,+0.28]} & \textbf{+0.29\,[+0.21,+0.35]} \\
+No pooling (independent country priors) & +0.04\,[$-$0.02,+0.10] & $-$0.02\,[$-$0.08,+0.05] & $-$0.04\,[$-$0.16,+0.05] & +0.05\,[$-$0.04,+0.14] \\
+No country trends ($\beta_c=0$) & +0.06\,[$-$0.03,+0.14] & +0.04\,[$-$0.05,+0.11] & $-$0.28\,[$-$0.41,$-$0.16]$^{\downarrow}$ & $-$0.45\,[$-$0.61,$-$0.31]$^{\downarrow}$ \\
+Gaussian instead of Student-$t$ noise & \textbf{+0.26\,[+0.18,+0.34]} & \textbf{+0.21\,[+0.14,+0.27]} & \textbf{+0.22\,[+0.12,+0.30]} & \textbf{+0.27\,[+0.20,+0.34]} \\
+All prior scales doubled & \textbf{+0.26\,[+0.17,+0.33]} & \textbf{+0.21\,[+0.14,+0.27]} & \textbf{+0.22\,[+0.13,+0.30]} & \textbf{+0.29\,[+0.22,+0.36]} \\
+\addlinespace[2pt]
+\multicolumn{5}{l}{\emph{Variant minus main model: MAE difference (pp; positive = variant worse)}} \\
+No sub-region level (countries pooled to the global mean) & +0.01\,[$-$0.01,+0.02] & +0.01\,[$-$0.01,+0.03] & +0.03\,[$-$0.01,+0.06] & +0.03\,[$-$0.02,+0.08] \\
+No pooling (independent country priors) & +0.16\,[+0.10,+0.23]$^{\dagger}$ & +0.35\,[+0.22,+0.51]$^{\dagger}$ & +0.57\,[+0.33,+0.82]$^{\dagger}$ & +0.87\,[+0.55,+1.24]$^{\dagger}$ \\
+No country trends ($\beta_c=0$) & +0.15\,[+0.09,+0.21]$^{\dagger}$ & +0.27\,[+0.15,+0.39]$^{\dagger}$ & +1.07\,[+0.72,+1.42]$^{\dagger}$ & +2.69\,[+2.11,+3.27]$^{\dagger}$ \\
+Gaussian instead of Student-$t$ noise & $-$0.01\,[$-$0.01,+0.00] & $-$0.00\,[$-$0.02,+0.02] & +0.01\,[$-$0.02,+0.05] & +0.08\,[$-$0.02,+0.22] \\
+All prior scales doubled & +0.00\,[$-$0.00,+0.00] & $-$0.00\,[$-$0.01,+0.00] & +0.00\,[$-$0.00,+0.01] & $-$0.00\,[$-$0.01,+0.00] \\
+\bottomrule
+\end{tabular}

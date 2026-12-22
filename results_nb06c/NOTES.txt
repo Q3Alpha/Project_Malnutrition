@@ -1,0 +1,8 @@
+ANGLE 1 FOLLOW-UP CHECKS -- NOTES
+============================================================
+Check 1: read the ablation table before writing ANY claim about noise-awareness; if KF_drift_only ~ KF_full,
+         the gain is drift, not noise-aware filtering.
+Check 2: DHS/MICS-only tests are lower-powered (fewer pairs); judge them by CI width, not only by sign.
+Check 3: footnote tokens were never interpreted by the code.  Fill --exclude-tokens ONLY from the JME
+         documentation, then re-run `--checks 3` and report the doc-based sensitivity next to the baseline.
+All CIs: 95% percentile, country-clustered bootstrap (n_boot = 2000).

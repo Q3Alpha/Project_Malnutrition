@@ -1,0 +1,33 @@
+target,split,model,n_train_samples,n_test,seconds
+Severe Wasting,origin_2010,GRU-D (consecutive),365,115,18.7
+Severe Wasting,origin_2010,GRU-D (all later),1186,115,38.6
+Severe Wasting,origin_2013,GRU-D (consecutive),469,116,14.7
+Severe Wasting,origin_2013,GRU-D (all later),1708,116,57.6
+Severe Wasting,origin_2016,GRU-D (consecutive),582,107,17.6
+Severe Wasting,origin_2016,GRU-D (all later),2429,107,71.2
+Severe Wasting,origin_2019,GRU-D (consecutive),699,66,22.8
+Severe Wasting,origin_2019,GRU-D (all later),3270,66,95.9
+Wasting,origin_2010,GRU-D (consecutive),501,119,17.0
+Wasting,origin_2010,GRU-D (all later),1892,119,55.8
+Wasting,origin_2013,GRU-D (consecutive),611,120,17.9
+Wasting,origin_2013,GRU-D (all later),2560,120,76.7
+Wasting,origin_2016,GRU-D (consecutive),727,110,23.3
+Wasting,origin_2016,GRU-D (all later),3386,110,98.5
+Wasting,origin_2019,GRU-D (consecutive),850,69,26.9
+Wasting,origin_2019,GRU-D (all later),4359,69,135.9
+Underweight,origin_2010,GRU-D (consecutive),518,119,20.6
+Underweight,origin_2010,GRU-D (all later),2015,119,59.0
+Underweight,origin_2013,GRU-D (consecutive),627,118,20.3
+Underweight,origin_2013,GRU-D (all later),2694,118,82.1
+Underweight,origin_2016,GRU-D (consecutive),741,108,23.5
+Underweight,origin_2016,GRU-D (all later),3547,108,107.0
+Underweight,origin_2019,GRU-D (consecutive),859,66,26.6
+Underweight,origin_2019,GRU-D (all later),4523,66,141.5
+Stunting,origin_2010,GRU-D (consecutive),494,119,18.3
+Stunting,origin_2010,GRU-D (all later),1866,119,60.4
+Stunting,origin_2013,GRU-D (consecutive),604,120,21.7
+Stunting,origin_2013,GRU-D (all later),2537,120,78.3
+Stunting,origin_2016,GRU-D (consecutive),721,110,21.4
+Stunting,origin_2016,GRU-D (all later),3383,110,104.7
+Stunting,origin_2019,GRU-D (consecutive),844,69,29.1
+Stunting,origin_2019,GRU-D (all later),4361,69,134.1

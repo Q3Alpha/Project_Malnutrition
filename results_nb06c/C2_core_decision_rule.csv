@@ -1,0 +1,17 @@
+target,status,core_def,bucket_used,verdict,contrast,contrast_lo,contrast_hi,c0_same,c0_all,cross_higher,same_nugget_lower,holds,null_contrast
+Severe Wasting,insufficient data,family,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Wasting,insufficient data,family,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Underweight,insufficient data,family,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Stunting,insufficient data,family,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Severe Wasting,ok,family,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,0.899424242424242,-0.08875479539641996,2.363122809878843,0.3259510106148551,0.1676651338281654,False,False,False,False
+Wasting,ok,family,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,2.681568181818182,-0.0030821618357485,6.162759960367125,-0.9897674780744218,3.015978875453226,False,True,False,False
+Underweight,ok,family,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,1.8433409090909088,-4.421128502415457,9.234309492705766,-65.5962877431776,10.364597845980622,False,True,False,False
+Stunting,ok,family,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,-1.280272727272731,-11.532672906403942,9.241528409090895,-17.907934553131675,12.494500201444529,False,True,False,False
+Severe Wasting,insufficient data,strict,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Wasting,insufficient data,strict,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Underweight,insufficient data,strict,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Stunting,insufficient data,strict,1-2y,INSUFFICIENT DATA (fewer than 3 targets testable),,,,,,,,,
+Severe Wasting,ok,strict,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,0.9371612903225804,-0.2231438454350059,2.552649222350229,0.9405384615385141,0.7784372151728185,False,False,False,False
+Wasting,ok,strict,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,2.6866344086021505,-0.2848613868934675,6.566335536910689,16.492887537993937,8.014751512235097,False,False,False,False
+Underweight,ok,strict,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,1.3935161290322586,-6.6543691287878755,9.843954667765386,-34.983417484320356,20.53275230594016,False,True,False,False
+Stunting,ok,strict,1-5y,BRANCH 3 - INCONCLUSIVE (low power or mixed): report the ranges as they are and move on to Angle 2 (stop rule).,-0.9284086021505384,-11.157040020069328,9.84828235091254,16.90019158183668,23.218045737365593,False,True,False,False

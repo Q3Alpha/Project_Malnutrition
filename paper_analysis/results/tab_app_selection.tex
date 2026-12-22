@@ -1,0 +1,25 @@
+\begin{tabular}{llccccc}
+\toprule
+Model & History & Severe wasting & Wasting & Underweight & Stunting & Mean \\
+\midrule
+\multicolumn{7}{l}{\emph{A. Selection: MAE skill on the 2010 and 2013 origins (188--194 pairs per indicator)}} \\
+\textbf{HB-trend (main)} & From 2002 & +0.31 & +0.25 & +0.25 & +0.37 & +0.29 \\
+HB-drift & From 2002 & +0.28 & +0.24 & +0.25 & +0.37 & +0.28 \\
+HB-trend & All & +0.25 & +0.23 & +0.23 & +0.21 & +0.23 \\
+HB-drift & All & +0.33 & +0.26 & +0.24 & +0.32 & +0.29 \\
+Ridge$[\Delta]$ & Latest & +0.21 & +0.14 & +0.16 & +0.27 & +0.19 \\
+Random forest$[\Delta]$ & Latest & +0.18 & +0.17 & +0.13 & +0.24 & +0.18 \\
+\addlinespace[3pt]
+\multicolumn{7}{l}{\emph{B. Held out: MAE skill on 2016 and 2019 pairs not used in A (112--116 pairs)}} \\
+\textbf{HB-trend (main)} & From 2002 & +0.15 & +0.13 & +0.15 & +0.11 & +0.14 \\
+HB-drift & From 2002 & +0.16 & +0.14 & +0.13 & +0.12 & +0.14 \\
+HB-trend & All & +0.14 & +0.11 & +0.10 & +0.17 & +0.13 \\
+HB-drift & All & +0.17 & +0.09 & +0.10 & +0.17 & +0.13 \\
+Ridge$[\Delta]$ & Latest & +0.10 & +0.05 & +0.07 & +0.11 & +0.08 \\
+Random forest$[\Delta]$ & Latest & +0.10 & +0.07 & +0.08 & +0.09 & +0.08 \\
+\addlinespace[3pt]
+\multicolumn{7}{l}{\emph{C. Held out: HB-trend (from 2002) minus reference, MAE (pp), 95\% interval}} \\
+vs Ridge$[\Delta]$ & & $-$0.04\,[$-$0.10,+0.03] & $-$0.11\,[$-$0.24,+0.02] & $-$0.15\,[$-$0.40,+0.07] & +0.00\,[$-$0.29,+0.27] & \\
+vs Random forest$[\Delta]$ & & $-$0.03\,[$-$0.10,+0.04] & $-$0.09\,[$-$0.21,+0.05] & $-$0.12\,[$-$0.39,+0.12] & $-$0.07\,[$-$0.36,+0.20] & \\
+\bottomrule
+\end{tabular}

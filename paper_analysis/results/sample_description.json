@@ -1,0 +1,496 @@
+{
+ "covariates": [
+  {
+   "src": "WB",
+   "name": "GDP per capita, constant 2015 US$",
+   "code": "GDP per capita, constant 2015 US$",
+   "avail": 0.9904,
+   "same_year": 0.9887,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "GDP growth (annual %)",
+   "code": "GDP growth (annual %)",
+   "avail": 0.9887,
+   "same_year": 0.987,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Poverty headcount ratio at $3.00/day",
+   "code": "Poverty headcount ratio at $3.00/day",
+   "avail": 0.801,
+   "same_year": 0.3913,
+   "med_age": 1.0,
+   "p90_age": 4.0,
+   "first_year": 1986
+  },
+  {
+   "src": "WB",
+   "name": "Gini index",
+   "code": "Gini index",
+   "avail": 0.801,
+   "same_year": 0.3913,
+   "med_age": 1.0,
+   "p90_age": 4.0,
+   "first_year": 1986
+  },
+  {
+   "src": "WB",
+   "name": "Unemployment, total (% of labor force)",
+   "code": "Unemployment, total (% of labor force)",
+   "avail": 0.9962,
+   "same_year": 0.9962,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1991
+  },
+  {
+   "src": "WB",
+   "name": "Inflation, consumer prices (annual %)",
+   "code": "Inflation, consumer prices (annual %)",
+   "avail": 0.9531,
+   "same_year": 0.9514,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Urban population (% of total)",
+   "code": "Urban population (% of total)",
+   "avail": 1.0,
+   "same_year": 1.0,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Population growth (annual %)",
+   "code": "Population growth (annual %)",
+   "avail": 1.0,
+   "same_year": 1.0,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Fertility rate, total (births per woman)",
+   "code": "Fertility rate, total (births per woman)",
+   "avail": 1.0,
+   "same_year": 1.0,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Adolescent fertility rate",
+   "code": "Adolescent fertility rate",
+   "avail": 1.0,
+   "same_year": 1.0,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Female literacy rate, adult",
+   "code": "Female literacy rate, adult",
+   "avail": 0.6883,
+   "same_year": 0.3096,
+   "med_age": 1.0,
+   "p90_age": 4.0,
+   "first_year": 1987
+  },
+  {
+   "src": "WB",
+   "name": "School enrollment, secondary, female",
+   "code": "School enrollment, secondary, female",
+   "avail": 0.8676,
+   "same_year": 0.682,
+   "med_age": 0.0,
+   "p90_age": 2.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Births attended by skilled health staff",
+   "code": "Births attended by skilled health staff",
+   "avail": 0.9518,
+   "same_year": 0.6581,
+   "med_age": 0.0,
+   "p90_age": 3.0,
+   "first_year": 1986
+  },
+  {
+   "src": "WB",
+   "name": "Antenatal care coverage (at least 1 visit)",
+   "code": "Antenatal care coverage (at least 1 visit)",
+   "avail": 0.8224,
+   "same_year": 0.4893,
+   "med_age": 0.0,
+   "p90_age": 3.0,
+   "first_year": 1986
+  },
+  {
+   "src": "WB",
+   "name": "DPT immunization (% children 12-23 months)",
+   "code": "DPT immunization (% children 12-23 months)",
+   "avail": 0.9966,
+   "same_year": 0.9966,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Measles immunization (% children 12-23 months)",
+   "code": "Measles immunization (% children 12-23 months)",
+   "avail": 0.9966,
+   "same_year": 0.9966,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Mortality rate, under-5",
+   "code": "Mortality rate, under-5",
+   "avail": 1.0,
+   "same_year": 1.0,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Food production index",
+   "code": "Food production index",
+   "avail": 0.9916,
+   "same_year": 0.9916,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Agriculture, value added (% of GDP)",
+   "code": "Agriculture, value added (% of GDP)",
+   "avail": 0.9803,
+   "same_year": 0.977,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1985
+  },
+  {
+   "src": "WB",
+   "name": "Access to electricity (% of population)",
+   "code": "Access to electricity (% of population)",
+   "avail": 0.9954,
+   "same_year": 0.9954,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1990
+  },
+  {
+   "src": "WB",
+   "name": "Current health expenditure per capita (US$)",
+   "code": "Current health expenditure per capita (US$)",
+   "avail": 0.9749,
+   "same_year": 0.9749,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2000
+  },
+  {
+   "src": "WB",
+   "name": "Labor force participation rate, female",
+   "code": "Labor force participation rate, female",
+   "avail": 0.9962,
+   "same_year": 0.9962,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 1990
+  },
+  {
+   "src": "FAO",
+   "name": "Anaemia among women of reproductive age (\\%)",
+   "code": "fs_anemia_women",
+   "avail": 0.9862,
+   "same_year": 0.9862,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2000
+  },
+  {
+   "src": "FAO",
+   "name": "Supply of protein of animal origin (g/cap/day)",
+   "code": "fs_animal_protein",
+   "avail": 0.9183,
+   "same_year": 0.8999,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Population using at least basic sanitation (\\%)",
+   "code": "fs_basic_sanitation",
+   "avail": 0.9899,
+   "same_year": 0.9899,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2000
+  },
+  {
+   "src": "FAO",
+   "name": "Population using at least basic drinking water (\\%)",
+   "code": "fs_basic_water",
+   "avail": 0.9866,
+   "same_year": 0.9866,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2000
+  },
+  {
+   "src": "FAO",
+   "name": "Cereal import dependency ratio (\\%)",
+   "code": "fs_cereal_import_dep",
+   "avail": 0.9145,
+   "same_year": 0.8928,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Dietary energy from cereals, roots and tubers (\\%)",
+   "code": "fs_cereal_share",
+   "avail": 0.9183,
+   "same_year": 0.8999,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Dietary energy supply adequacy (\\%)",
+   "code": "fs_energy_adequacy",
+   "avail": 0.8831,
+   "same_year": 0.8831,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Exclusive breastfeeding, infants 0--5 months (\\%)",
+   "code": "fs_excl_breastfeeding",
+   "avail": 0.7801,
+   "same_year": 0.5467,
+   "med_age": 0.0,
+   "p90_age": 3.0,
+   "first_year": 2000
+  },
+  {
+   "src": "FAO",
+   "name": "Fat supply (g/cap/day)",
+   "code": "fs_fat_supply",
+   "avail": 0.9183,
+   "same_year": 0.8999,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Food imports in merchandise exports (\\%)",
+   "code": "fs_food_imports_share",
+   "avail": 0.9916,
+   "same_year": 0.9916,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Arable land equipped for irrigation (\\%)",
+   "code": "fs_irrigation",
+   "avail": 0.9761,
+   "same_year": 0.9761,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Low birthweight (\\%)",
+   "code": "fs_low_birthweight",
+   "avail": 0.801,
+   "same_year": 0.7654,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2000
+  },
+  {
+   "src": "FAO",
+   "name": "Prevalence of undernourishment (\\%)",
+   "code": "fs_pou",
+   "avail": 0.9401,
+   "same_year": 0.9401,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Protein supply (g/cap/day)",
+   "code": "fs_protein_supply",
+   "avail": 0.9183,
+   "same_year": 0.8999,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2002
+  },
+  {
+   "src": "FAO",
+   "name": "Population using safely managed sanitation (\\%)",
+   "code": "fs_safe_sanitation",
+   "avail": 0.7842,
+   "same_year": 0.7842,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2000
+  },
+  {
+   "src": "FAO",
+   "name": "Population using safely managed drinking water (\\%)",
+   "code": "fs_safe_water",
+   "avail": 0.7051,
+   "same_year": 0.7051,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2000
+  },
+  {
+   "src": "FAO",
+   "name": "Per capita food supply variability (kcal/cap/day)",
+   "code": "fs_supply_variability",
+   "avail": 0.8831,
+   "same_year": 0.8831,
+   "med_age": 0.0,
+   "p90_age": 0.0,
+   "first_year": 2001
+  }
+ ],
+ "gaps": {
+  "Severe Wasting": {
+   "all": {
+    "n": 575,
+    "mean": 3.1252173913043477,
+    "median": 2.0,
+    "share6": 0.1634782608695652
+   },
+   "late": {
+    "n": 474,
+    "mean": 3.2763713080168775,
+    "median": 2.0,
+    "share6": 0.189873417721519
+   },
+   "test": {
+    "n": 301,
+    "mean": 4.26578073089701,
+    "median": 4.0,
+    "share6": 0.292358803986711
+   }
+  },
+  "Wasting": {
+   "all": {
+    "n": 611,
+    "mean": 3.0736497545008183,
+    "median": 2.0,
+    "share6": 0.15711947626841244
+   },
+   "late": {
+    "n": 492,
+    "mean": 3.282520325203252,
+    "median": 2.0,
+    "share6": 0.18902439024390244
+   },
+   "test": {
+    "n": 310,
+    "mean": 4.280645161290322,
+    "median": 4.0,
+    "share6": 0.2903225806451613
+   }
+  },
+  "Underweight": {
+   "all": {
+    "n": 593,
+    "mean": 3.1146711635750424,
+    "median": 2.0,
+    "share6": 0.163575042158516
+   },
+   "late": {
+    "n": 477,
+    "mean": 3.339622641509434,
+    "median": 3.0,
+    "share6": 0.1970649895178197
+   },
+   "test": {
+    "n": 304,
+    "mean": 4.322368421052632,
+    "median": 4.0,
+    "share6": 0.2993421052631579
+   }
+  },
+  "Stunting": {
+   "all": {
+    "n": 608,
+    "mean": 3.0838815789473686,
+    "median": 2.0,
+    "share6": 0.15953947368421054
+   },
+   "late": {
+    "n": 493,
+    "mean": 3.286004056795132,
+    "median": 2.0,
+    "share6": 0.19066937119675456
+   },
+   "test": {
+    "n": 310,
+    "mean": 4.2935483870967746,
+    "median": 4.0,
+    "share6": 0.29354838709677417
+   }
+  },
+  "All four": {
+   "all": {
+    "n": 2387,
+    "mean": 3.0988688730624214,
+    "median": 2.0,
+    "share6": 0.1608713866778383
+   },
+   "late": {
+    "n": 1936,
+    "mean": 3.2959710743801653,
+    "median": 2.0,
+    "share6": 0.19163223140495866
+   },
+   "test": {
+    "n": 1225,
+    "mean": 4.290612244897959,
+    "median": 4.0,
+    "share6": 0.2938775510204082
+   }
+  }
+ }
+}

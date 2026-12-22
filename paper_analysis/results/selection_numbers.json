@@ -1,0 +1,469 @@
+{
+ "n_early": {
+  "Severe Wasting": 188,
+  "Wasting": 194,
+  "Underweight": 192,
+  "Stunting": 194
+ },
+ "n_late_all": {
+  "Severe Wasting": 152,
+  "Wasting": 158,
+  "Underweight": 153,
+  "Stunting": 158
+ },
+ "n_heldout": {
+  "Severe Wasting": 113,
+  "Wasting": 116,
+  "Underweight": 112,
+  "Stunting": 116
+ },
+ "n_all": {
+  "Severe Wasting": 301,
+  "Wasting": 310,
+  "Underweight": 304,
+  "Stunting": 310
+ },
+ "rule_one_variant": "HB-trend 2002",
+ "picks": {
+  "Severe Wasting": {
+   "pick": "HB-drift all",
+   "heldout_skill_pick": 0.17402259900924222,
+   "best_heldout": "HB-drift all",
+   "best_heldout_skill": 0.17402259900924222,
+   "regret": 0.0
+  },
+  "Wasting": {
+   "pick": "HB-drift all",
+   "heldout_skill_pick": 0.08784038451431475,
+   "best_heldout": "HB-drift 2002",
+   "best_heldout_skill": 0.13508525048055953,
+   "regret": 0.047244865966244776
+  },
+  "Underweight": {
+   "pick": "HB-drift 2002",
+   "heldout_skill_pick": 0.13360814575809254,
+   "best_heldout": "HB-trend 2002",
+   "best_heldout_skill": 0.14721128627372027,
+   "regret": 0.01360314051562772
+  },
+  "Stunting": {
+   "pick": "HB-drift 2002",
+   "heldout_skill_pick": 0.12344854182483822,
+   "best_heldout": "HB-trend all",
+   "best_heldout_skill": 0.17396468318081426,
+   "regret": 0.05051614135597604
+  }
+ },
+ "heldout_mean_rule": 0.13663317589064397,
+ "heldout_mean_per_indicator": 0.12972991777662193,
+ "heldout_mean_oracle": 0.15757095473608407,
+ "heldout_mean_ridge": 0.08182241100538734,
+ "heldout_mean_rf": 0.08490093811305319,
+ "early": {
+  "HB-drift 2002": {
+   "Severe Wasting": 0.2836,
+   "Wasting": 0.2366,
+   "Underweight": 0.2494,
+   "Stunting": 0.3684,
+   "mean": 0.2845
+  },
+  "HB-drift all": {
+   "Severe Wasting": 0.3288,
+   "Wasting": 0.2612,
+   "Underweight": 0.2414,
+   "Stunting": 0.3237,
+   "mean": 0.2888
+  },
+  "HB-drift anchored 2002": {
+   "Severe Wasting": 0.0846,
+   "Wasting": 0.0941,
+   "Underweight": 0.155,
+   "Stunting": 0.3082,
+   "mean": 0.1605
+  },
+  "HB-drift anchored all": {
+   "Severe Wasting": 0.0924,
+   "Wasting": 0.0819,
+   "Underweight": 0.1089,
+   "Stunting": 0.2618,
+   "mean": 0.1362
+  },
+  "HB-trend 2002": {
+   "Severe Wasting": 0.3125,
+   "Wasting": 0.2493,
+   "Underweight": 0.2477,
+   "Stunting": 0.3659,
+   "mean": 0.2938
+  },
+  "HB-trend all": {
+   "Severe Wasting": 0.2477,
+   "Wasting": 0.233,
+   "Underweight": 0.2271,
+   "Stunting": 0.2088,
+   "mean": 0.2292
+  },
+  "HB-trend anchored 2002": {
+   "Severe Wasting": 0.111,
+   "Wasting": 0.1022,
+   "Underweight": 0.1667,
+   "Stunting": 0.3051,
+   "mean": 0.1713
+  },
+  "HB-trend anchored all": {
+   "Severe Wasting": 0.0464,
+   "Wasting": 0.0465,
+   "Underweight": 0.108,
+   "Stunting": 0.206,
+   "mean": 0.1017
+  },
+  "Ridge[Δ]": {
+   "Severe Wasting": 0.2067,
+   "Wasting": 0.1398,
+   "Underweight": 0.1558,
+   "Stunting": 0.2725,
+   "mean": 0.1937
+  },
+  "RF[Δ]": {
+   "Severe Wasting": 0.1797,
+   "Wasting": 0.1659,
+   "Underweight": 0.1294,
+   "Stunting": 0.2432,
+   "mean": 0.1795
+  }
+ },
+ "heldout": {
+  "HB-drift 2002": {
+   "Severe Wasting": 0.1624,
+   "Wasting": 0.1351,
+   "Underweight": 0.1336,
+   "Stunting": 0.1234,
+   "mean": 0.1386
+  },
+  "HB-drift all": {
+   "Severe Wasting": 0.174,
+   "Wasting": 0.0878,
+   "Underweight": 0.1003,
+   "Stunting": 0.1712,
+   "mean": 0.1333
+  },
+  "HB-drift anchored 2002": {
+   "Severe Wasting": 0.0156,
+   "Wasting": -0.0181,
+   "Underweight": 0.0033,
+   "Stunting": 0.0437,
+   "mean": 0.0111
+  },
+  "HB-drift anchored all": {
+   "Severe Wasting": 0.0093,
+   "Wasting": -0.0335,
+   "Underweight": -0.0027,
+   "Stunting": 0.111,
+   "mean": 0.021
+  },
+  "HB-trend 2002": {
+   "Severe Wasting": 0.155,
+   "Wasting": 0.1318,
+   "Underweight": 0.1472,
+   "Stunting": 0.1126,
+   "mean": 0.1366
+  },
+  "HB-trend all": {
+   "Severe Wasting": 0.1398,
+   "Wasting": 0.1062,
+   "Underweight": 0.0994,
+   "Stunting": 0.174,
+   "mean": 0.1299
+  },
+  "HB-trend anchored 2002": {
+   "Severe Wasting": 0.0131,
+   "Wasting": -0.0119,
+   "Underweight": 0.0075,
+   "Stunting": 0.0388,
+   "mean": 0.0119
+  },
+  "HB-trend anchored all": {
+   "Severe Wasting": -0.0079,
+   "Wasting": -0.0331,
+   "Underweight": 0.041,
+   "Stunting": 0.1347,
+   "mean": 0.0337
+  },
+  "Ridge[Δ]": {
+   "Severe Wasting": 0.0974,
+   "Wasting": 0.0489,
+   "Underweight": 0.0679,
+   "Stunting": 0.113,
+   "mean": 0.0818
+  },
+  "RF[Δ]": {
+   "Severe Wasting": 0.0999,
+   "Wasting": 0.067,
+   "Underweight": 0.0847,
+   "Stunting": 0.0881,
+   "mean": 0.0849
+  }
+ },
+ "allpairs": {
+  "HB-drift 2002": {
+   "Severe Wasting": 0.2505,
+   "Wasting": 0.1999,
+   "Underweight": 0.2068,
+   "Stunting": 0.2899,
+   "mean": 0.2368
+  },
+  "HB-drift all": {
+   "Severe Wasting": 0.2793,
+   "Wasting": 0.2007,
+   "Underweight": 0.1975,
+   "Stunting": 0.2774,
+   "mean": 0.2387
+  },
+  "HB-drift anchored 2002": {
+   "Severe Wasting": 0.0679,
+   "Wasting": 0.0546,
+   "Underweight": 0.0981,
+   "Stunting": 0.225,
+   "mean": 0.1114
+  },
+  "HB-drift anchored all": {
+   "Severe Wasting": 0.067,
+   "Wasting": 0.0441,
+   "Underweight": 0.0726,
+   "Stunting": 0.2167,
+   "mean": 0.1001
+  },
+  "HB-trend 2002": {
+   "Severe Wasting": 0.2645,
+   "Wasting": 0.2107,
+   "Underweight": 0.2151,
+   "Stunting": 0.2872,
+   "mean": 0.2444
+  },
+  "HB-trend all": {
+   "Severe Wasting": 0.2201,
+   "Wasting": 0.1915,
+   "Underweight": 0.189,
+   "Stunting": 0.2001,
+   "mean": 0.2002
+  },
+  "HB-trend anchored 2002": {
+   "Severe Wasting": 0.0822,
+   "Wasting": 0.066,
+   "Underweight": 0.1136,
+   "Stunting": 0.2237,
+   "mean": 0.1214
+  },
+  "HB-trend anchored all": {
+   "Severe Wasting": 0.0328,
+   "Wasting": 0.0212,
+   "Underweight": 0.0876,
+   "Stunting": 0.1859,
+   "mean": 0.0819
+  },
+  "Ridge[Δ]": {
+   "Severe Wasting": 0.1771,
+   "Wasting": 0.1118,
+   "Underweight": 0.1261,
+   "Stunting": 0.2224,
+   "mean": 0.1593
+  },
+  "RF[Δ]": {
+   "Severe Wasting": 0.1579,
+   "Wasting": 0.1343,
+   "Underweight": 0.1149,
+   "Stunting": 0.1915,
+   "mean": 0.1497
+  }
+ },
+ "heldout_contrasts": {
+  "HB-trend 2002|Ridge[Δ]|Severe Wasting": [
+   -0.036,
+   -0.0974,
+   0.032
+  ],
+  "HB-trend 2002|Ridge[Δ]|Wasting": [
+   -0.1111,
+   -0.2388,
+   0.0223
+  ],
+  "HB-trend 2002|Ridge[Δ]|Underweight": [
+   -0.1535,
+   -0.4047,
+   0.0714
+  ],
+  "HB-trend 2002|Ridge[Δ]|Stunting": [
+   0.0014,
+   -0.2922,
+   0.2689
+  ],
+  "HB-trend 2002|RF[Δ]|Severe Wasting": [
+   -0.0344,
+   -0.0951,
+   0.0352
+  ],
+  "HB-trend 2002|RF[Δ]|Wasting": [
+   -0.087,
+   -0.2121,
+   0.0493
+  ],
+  "HB-trend 2002|RF[Δ]|Underweight": [
+   -0.121,
+   -0.387,
+   0.1236
+  ],
+  "HB-trend 2002|RF[Δ]|Stunting": [
+   -0.0722,
+   -0.3644,
+   0.2031
+  ],
+  "HB-drift 2002|Ridge[Δ]|Severe Wasting": [
+   -0.0406,
+   -0.0975,
+   0.0219
+  ],
+  "HB-drift 2002|Ridge[Δ]|Wasting": [
+   -0.1155,
+   -0.2381,
+   0.0102
+  ],
+  "HB-drift 2002|Ridge[Δ]|Underweight": [
+   -0.1271,
+   -0.3565,
+   0.0838
+  ],
+  "HB-drift 2002|Ridge[Δ]|Stunting": [
+   -0.0307,
+   -0.2754,
+   0.2073
+  ],
+  "HB-drift 2002|RF[Δ]|Severe Wasting": [
+   -0.0391,
+   -0.0973,
+   0.0264
+  ],
+  "HB-drift 2002|RF[Δ]|Wasting": [
+   -0.0914,
+   -0.2171,
+   0.0491
+  ],
+  "HB-drift 2002|RF[Δ]|Underweight": [
+   -0.0947,
+   -0.3365,
+   0.1318
+  ],
+  "HB-drift 2002|RF[Δ]|Stunting": [
+   -0.1043,
+   -0.3654,
+   0.1429
+  ],
+  "HB-trend all|Ridge[Δ]|Severe Wasting": [
+   -0.0265,
+   -0.0822,
+   0.036
+  ],
+  "HB-trend all|Ridge[Δ]|Wasting": [
+   -0.0768,
+   -0.2004,
+   0.0522
+  ],
+  "HB-trend all|Ridge[Δ]|Underweight": [
+   -0.061,
+   -0.3763,
+   0.2072
+  ],
+  "HB-trend all|Ridge[Δ]|Stunting": [
+   -0.1796,
+   -0.5916,
+   0.1951
+  ],
+  "HB-trend all|RF[Δ]|Severe Wasting": [
+   -0.0249,
+   -0.0867,
+   0.0468
+  ],
+  "HB-trend all|RF[Δ]|Wasting": [
+   -0.0526,
+   -0.1866,
+   0.1001
+  ],
+  "HB-trend all|RF[Δ]|Underweight": [
+   -0.0285,
+   -0.3436,
+   0.2336
+  ],
+  "HB-trend all|RF[Δ]|Stunting": [
+   -0.2532,
+   -0.6699,
+   0.1199
+  ],
+  "HB-drift all|Ridge[Δ]|Severe Wasting": [
+   -0.0479,
+   -0.1229,
+   0.0348
+  ],
+  "HB-drift all|Ridge[Δ]|Wasting": [
+   -0.0522,
+   -0.2002,
+   0.0991
+  ],
+  "HB-drift all|Ridge[Δ]|Underweight": [
+   -0.0626,
+   -0.3584,
+   0.2022
+  ],
+  "HB-drift all|Ridge[Δ]|Stunting": [
+   -0.1713,
+   -0.5739,
+   0.1802
+  ],
+  "HB-drift all|RF[Δ]|Severe Wasting": [
+   -0.0463,
+   -0.1207,
+   0.0387
+  ],
+  "HB-drift all|RF[Δ]|Wasting": [
+   -0.028,
+   -0.1676,
+   0.117
+  ],
+  "HB-drift all|RF[Δ]|Underweight": [
+   -0.0301,
+   -0.3299,
+   0.2494
+  ],
+  "HB-drift all|RF[Δ]|Stunting": [
+   -0.2449,
+   -0.6443,
+   0.099
+  ]
+ },
+ "heldout_sig_better": {
+  "HB-trend 2002|Ridge[Δ]": 0,
+  "HB-trend 2002|RF[Δ]": 0,
+  "HB-drift 2002|Ridge[Δ]": 0,
+  "HB-drift 2002|RF[Δ]": 0,
+  "HB-trend all|Ridge[Δ]": 0,
+  "HB-trend all|RF[Δ]": 0,
+  "HB-drift all|Ridge[Δ]": 0,
+  "HB-drift all|RF[Δ]": 0
+ },
+ "heldout_sig_worse": {
+  "HB-trend 2002|Ridge[Δ]": 0,
+  "HB-trend 2002|RF[Δ]": 0,
+  "HB-drift 2002|Ridge[Δ]": 0,
+  "HB-drift 2002|RF[Δ]": 0,
+  "HB-trend all|Ridge[Δ]": 0,
+  "HB-trend all|RF[Δ]": 0,
+  "HB-drift all|Ridge[Δ]": 0,
+  "HB-drift all|RF[Δ]": 0
+ },
+ "heldout_all_point_negative": false,
+ "allhist_sig_better_of_8": {
+  "HB-trend (level)": 1,
+  "HB-drift (level)": 5
+ },
+ "allhist_sig_worse_of_8": {
+  "HB-trend (level)": 0,
+  "HB-drift (level)": 0
+ }
+}

@@ -1,0 +1,145 @@
+target,filter,kind,n_pairs,n_countries,note,core_def
+Severe Wasting,h0_all_defined,cross,0,0,too few pairs,family
+Severe Wasting,h0_all_defined,same,0,0,too few pairs,family
+Severe Wasting,h0_all_defined,both,0,0,too few pairs,family
+Severe Wasting,h0_fieldwork_known,cross,0,0,too few pairs,family
+Severe Wasting,h0_fieldwork_known,same,0,0,too few pairs,family
+Severe Wasting,h0_fieldwork_known,both,0,0,too few pairs,family
+Severe Wasting,h0_mid<=3m,cross,0,0,too few pairs,family
+Severe Wasting,h0_mid<=3m,same,0,0,too few pairs,family
+Severe Wasting,h0_mid<=3m,both,0,0,too few pairs,family
+Severe Wasting,h<=1_mid<=3m,cross,0,0,too few pairs,family
+Severe Wasting,h<=1_mid<=3m,same,0,0,too few pairs,family
+Severe Wasting,h<=1_mid<=3m,both,0,0,too few pairs,family
+Severe Wasting,h0_mid<=6m,cross,0,0,too few pairs,family
+Severe Wasting,h0_mid<=6m,same,0,0,too few pairs,family
+Severe Wasting,h0_mid<=6m,both,0,0,too few pairs,family
+Severe Wasting,h<=1_mid<=6m,cross,0,0,too few pairs,family
+Severe Wasting,h<=1_mid<=6m,same,0,0,too few pairs,family
+Severe Wasting,h<=1_mid<=6m,both,0,0,too few pairs,family
+Wasting,h0_all_defined,cross,0,0,too few pairs,family
+Wasting,h0_all_defined,same,0,0,too few pairs,family
+Wasting,h0_all_defined,both,0,0,too few pairs,family
+Wasting,h0_fieldwork_known,cross,0,0,too few pairs,family
+Wasting,h0_fieldwork_known,same,0,0,too few pairs,family
+Wasting,h0_fieldwork_known,both,0,0,too few pairs,family
+Wasting,h0_mid<=3m,cross,0,0,too few pairs,family
+Wasting,h0_mid<=3m,same,0,0,too few pairs,family
+Wasting,h0_mid<=3m,both,0,0,too few pairs,family
+Wasting,h<=1_mid<=3m,cross,0,0,too few pairs,family
+Wasting,h<=1_mid<=3m,same,0,0,too few pairs,family
+Wasting,h<=1_mid<=3m,both,0,0,too few pairs,family
+Wasting,h0_mid<=6m,cross,0,0,too few pairs,family
+Wasting,h0_mid<=6m,same,0,0,too few pairs,family
+Wasting,h0_mid<=6m,both,0,0,too few pairs,family
+Wasting,h<=1_mid<=6m,cross,0,0,too few pairs,family
+Wasting,h<=1_mid<=6m,same,0,0,too few pairs,family
+Wasting,h<=1_mid<=6m,both,0,0,too few pairs,family
+Underweight,h0_all_defined,cross,0,0,too few pairs,family
+Underweight,h0_all_defined,same,0,0,too few pairs,family
+Underweight,h0_all_defined,both,0,0,too few pairs,family
+Underweight,h0_fieldwork_known,cross,0,0,too few pairs,family
+Underweight,h0_fieldwork_known,same,0,0,too few pairs,family
+Underweight,h0_fieldwork_known,both,0,0,too few pairs,family
+Underweight,h0_mid<=3m,cross,0,0,too few pairs,family
+Underweight,h0_mid<=3m,same,0,0,too few pairs,family
+Underweight,h0_mid<=3m,both,0,0,too few pairs,family
+Underweight,h<=1_mid<=3m,cross,0,0,too few pairs,family
+Underweight,h<=1_mid<=3m,same,0,0,too few pairs,family
+Underweight,h<=1_mid<=3m,both,0,0,too few pairs,family
+Underweight,h0_mid<=6m,cross,0,0,too few pairs,family
+Underweight,h0_mid<=6m,same,0,0,too few pairs,family
+Underweight,h0_mid<=6m,both,0,0,too few pairs,family
+Underweight,h<=1_mid<=6m,cross,0,0,too few pairs,family
+Underweight,h<=1_mid<=6m,same,0,0,too few pairs,family
+Underweight,h<=1_mid<=6m,both,0,0,too few pairs,family
+Stunting,h0_all_defined,cross,0,0,too few pairs,family
+Stunting,h0_all_defined,same,0,0,too few pairs,family
+Stunting,h0_all_defined,both,0,0,too few pairs,family
+Stunting,h0_fieldwork_known,cross,0,0,too few pairs,family
+Stunting,h0_fieldwork_known,same,0,0,too few pairs,family
+Stunting,h0_fieldwork_known,both,0,0,too few pairs,family
+Stunting,h0_mid<=3m,cross,0,0,too few pairs,family
+Stunting,h0_mid<=3m,same,0,0,too few pairs,family
+Stunting,h0_mid<=3m,both,0,0,too few pairs,family
+Stunting,h<=1_mid<=3m,cross,0,0,too few pairs,family
+Stunting,h<=1_mid<=3m,same,0,0,too few pairs,family
+Stunting,h<=1_mid<=3m,both,0,0,too few pairs,family
+Stunting,h0_mid<=6m,cross,0,0,too few pairs,family
+Stunting,h0_mid<=6m,same,0,0,too few pairs,family
+Stunting,h0_mid<=6m,both,0,0,too few pairs,family
+Stunting,h<=1_mid<=6m,cross,0,0,too few pairs,family
+Stunting,h<=1_mid<=6m,same,0,0,too few pairs,family
+Stunting,h<=1_mid<=6m,both,0,0,too few pairs,family
+Severe Wasting,h0_all_defined,cross,0,0,too few pairs,strict
+Severe Wasting,h0_all_defined,same,0,0,too few pairs,strict
+Severe Wasting,h0_all_defined,both,0,0,too few pairs,strict
+Severe Wasting,h0_fieldwork_known,cross,0,0,too few pairs,strict
+Severe Wasting,h0_fieldwork_known,same,0,0,too few pairs,strict
+Severe Wasting,h0_fieldwork_known,both,0,0,too few pairs,strict
+Severe Wasting,h0_mid<=3m,cross,0,0,too few pairs,strict
+Severe Wasting,h0_mid<=3m,same,0,0,too few pairs,strict
+Severe Wasting,h0_mid<=3m,both,0,0,too few pairs,strict
+Severe Wasting,h<=1_mid<=3m,cross,0,0,too few pairs,strict
+Severe Wasting,h<=1_mid<=3m,same,0,0,too few pairs,strict
+Severe Wasting,h<=1_mid<=3m,both,0,0,too few pairs,strict
+Severe Wasting,h0_mid<=6m,cross,0,0,too few pairs,strict
+Severe Wasting,h0_mid<=6m,same,0,0,too few pairs,strict
+Severe Wasting,h0_mid<=6m,both,0,0,too few pairs,strict
+Severe Wasting,h<=1_mid<=6m,cross,0,0,too few pairs,strict
+Severe Wasting,h<=1_mid<=6m,same,0,0,too few pairs,strict
+Severe Wasting,h<=1_mid<=6m,both,0,0,too few pairs,strict
+Wasting,h0_all_defined,cross,0,0,too few pairs,strict
+Wasting,h0_all_defined,same,0,0,too few pairs,strict
+Wasting,h0_all_defined,both,0,0,too few pairs,strict
+Wasting,h0_fieldwork_known,cross,0,0,too few pairs,strict
+Wasting,h0_fieldwork_known,same,0,0,too few pairs,strict
+Wasting,h0_fieldwork_known,both,0,0,too few pairs,strict
+Wasting,h0_mid<=3m,cross,0,0,too few pairs,strict
+Wasting,h0_mid<=3m,same,0,0,too few pairs,strict
+Wasting,h0_mid<=3m,both,0,0,too few pairs,strict
+Wasting,h<=1_mid<=3m,cross,0,0,too few pairs,strict
+Wasting,h<=1_mid<=3m,same,0,0,too few pairs,strict
+Wasting,h<=1_mid<=3m,both,0,0,too few pairs,strict
+Wasting,h0_mid<=6m,cross,0,0,too few pairs,strict
+Wasting,h0_mid<=6m,same,0,0,too few pairs,strict
+Wasting,h0_mid<=6m,both,0,0,too few pairs,strict
+Wasting,h<=1_mid<=6m,cross,0,0,too few pairs,strict
+Wasting,h<=1_mid<=6m,same,0,0,too few pairs,strict
+Wasting,h<=1_mid<=6m,both,0,0,too few pairs,strict
+Underweight,h0_all_defined,cross,0,0,too few pairs,strict
+Underweight,h0_all_defined,same,0,0,too few pairs,strict
+Underweight,h0_all_defined,both,0,0,too few pairs,strict
+Underweight,h0_fieldwork_known,cross,0,0,too few pairs,strict
+Underweight,h0_fieldwork_known,same,0,0,too few pairs,strict
+Underweight,h0_fieldwork_known,both,0,0,too few pairs,strict
+Underweight,h0_mid<=3m,cross,0,0,too few pairs,strict
+Underweight,h0_mid<=3m,same,0,0,too few pairs,strict
+Underweight,h0_mid<=3m,both,0,0,too few pairs,strict
+Underweight,h<=1_mid<=3m,cross,0,0,too few pairs,strict
+Underweight,h<=1_mid<=3m,same,0,0,too few pairs,strict
+Underweight,h<=1_mid<=3m,both,0,0,too few pairs,strict
+Underweight,h0_mid<=6m,cross,0,0,too few pairs,strict
+Underweight,h0_mid<=6m,same,0,0,too few pairs,strict
+Underweight,h0_mid<=6m,both,0,0,too few pairs,strict
+Underweight,h<=1_mid<=6m,cross,0,0,too few pairs,strict
+Underweight,h<=1_mid<=6m,same,0,0,too few pairs,strict
+Underweight,h<=1_mid<=6m,both,0,0,too few pairs,strict
+Stunting,h0_all_defined,cross,0,0,too few pairs,strict
+Stunting,h0_all_defined,same,0,0,too few pairs,strict
+Stunting,h0_all_defined,both,0,0,too few pairs,strict
+Stunting,h0_fieldwork_known,cross,0,0,too few pairs,strict
+Stunting,h0_fieldwork_known,same,0,0,too few pairs,strict
+Stunting,h0_fieldwork_known,both,0,0,too few pairs,strict
+Stunting,h0_mid<=3m,cross,0,0,too few pairs,strict
+Stunting,h0_mid<=3m,same,0,0,too few pairs,strict
+Stunting,h0_mid<=3m,both,0,0,too few pairs,strict
+Stunting,h<=1_mid<=3m,cross,0,0,too few pairs,strict
+Stunting,h<=1_mid<=3m,same,0,0,too few pairs,strict
+Stunting,h<=1_mid<=3m,both,0,0,too few pairs,strict
+Stunting,h0_mid<=6m,cross,0,0,too few pairs,strict
+Stunting,h0_mid<=6m,same,0,0,too few pairs,strict
+Stunting,h0_mid<=6m,both,0,0,too few pairs,strict
+Stunting,h<=1_mid<=6m,cross,0,0,too few pairs,strict
+Stunting,h<=1_mid<=6m,same,0,0,too few pairs,strict
+Stunting,h<=1_mid<=6m,both,0,0,too few pairs,strict

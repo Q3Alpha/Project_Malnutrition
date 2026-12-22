@@ -1,0 +1,72 @@
+target,rid,ISO code,year,src,family,value,n,footnote_raw,nearest_src,nearest_year,nearest_abs_diff
+Severe Wasting,529,KWT,2001,Surveillance,ADMIN_SURV,0.4,4928.0,r 45,Surveillance,2002.0,0.09999999999999998
+Severe Wasting,530,KWT,2002,Surveillance,ADMIN_SURV,0.5,3836.0,r 45,Surveillance,2001.0,0.09999999999999998
+Severe Wasting,531,KWT,2003,Surveillance,ADMIN_SURV,0.7,4306.0,r 45,Surveillance,2002.0,0.19999999999999996
+Severe Wasting,532,KWT,2004,Surveillance,ADMIN_SURV,1.1,4377.0,r 45,Surveillance,2005.0,0.10000000000000009
+Severe Wasting,533,KWT,2005,Surveillance,ADMIN_SURV,1.0,5593.0,r 45,Surveillance,2004.0,0.10000000000000009
+Severe Wasting,534,KWT,2006,Surveillance,ADMIN_SURV,0.7,3481.0,r 45,Surveillance,2007.0,0.10000000000000009
+Severe Wasting,535,KWT,2007,Surveillance,ADMIN_SURV,0.8,3819.0,r 45,Surveillance,2006.0,0.10000000000000009
+Severe Wasting,536,KWT,2008,Surveillance,ADMIN_SURV,0.6,4263.0,r 45,Surveillance,2007.0,0.20000000000000007
+Severe Wasting,537,KWT,2009,Surveillance,ADMIN_SURV,0.3,4048.0,r 45,Surveillance,2008.0,0.3
+Severe Wasting,538,KWT,2010,Surveillance,ADMIN_SURV,0.6,4047.0,r 45,Surveillance,2011.0,0.19999999999999996
+Severe Wasting,539,KWT,2011,Surveillance,ADMIN_SURV,0.4,4168.0,r 45,Surveillance,2010.0,0.19999999999999996
+Severe Wasting,540,KWT,2012,Surveillance,ADMIN_SURV,0.6,3846.0,r 45,Surveillance,2013.0,0.0
+Severe Wasting,541,KWT,2013,Surveillance,ADMIN_SURV,0.6,2931.0,r 45,Surveillance,2012.0,0.0
+Severe Wasting,542,KWT,2014,Surveillance,ADMIN_SURV,0.6,3294.0,r 45,Surveillance,2013.0,0.0
+Severe Wasting,543,KWT,2015,Surveillance,ADMIN_SURV,0.7,2615.0,r 45,Surveillance,2014.0,0.09999999999999998
+Severe Wasting,544,KWT,2016,Surveillance,ADMIN_SURV,0.5,3099.0,r 45,Surveillance,2015.0,0.19999999999999996
+Severe Wasting,545,KWT,2017,Surveillance,ADMIN_SURV,0.7,3406.0,r 45,Surveillance,2016.0,0.19999999999999996
+Severe Wasting,546,KWT,2018,Surveillance,ADMIN_SURV,0.9,3382.8,fr 45,Surveillance,2017.0,0.20000000000000007
+Severe Wasting,547,KWT,2019,Surveillance,ADMIN_SURV,0.7,3394.3,fr 45,Surveillance,2020.0,0.0
+Severe Wasting,548,KWT,2020,Surveillance,ADMIN_SURV,0.7,2212.1,fr 45,Surveillance,2019.0,0.0
+Severe Wasting,549,KWT,2021,Surveillance,ADMIN_SURV,0.8,3411.4,fr 45,Surveillance,2020.0,0.10000000000000009
+Severe Wasting,550,KWT,2022,Surveillance,ADMIN_SURV,0.7,3192.3,fr 45,Surveillance,2021.0,0.10000000000000009
+Severe Wasting,551,KWT,2023,Surveillance,ADMIN_SURV,0.9,2911.6,fr 45,Surveillance,2022.0,0.20000000000000007
+Wasting,528,KWT,1996,Surveillance,ADMIN_SURV,1.7,12376.0,c 45,,,
+Wasting,529,KWT,2001,Surveillance,ADMIN_SURV,2.1,4928.0,r 45,Surveillance,2002.0,0.10000000000000009
+Wasting,530,KWT,2002,Surveillance,ADMIN_SURV,2.2,3836.0,r 45,Surveillance,2001.0,0.10000000000000009
+Wasting,531,KWT,2003,Surveillance,ADMIN_SURV,2.6,4306.0,r 45,Surveillance,2002.0,0.3999999999999999
+Wasting,532,KWT,2004,Surveillance,ADMIN_SURV,3.4,4377.0,r 45,Surveillance,2005.0,0.10000000000000009
+Wasting,533,KWT,2005,Surveillance,ADMIN_SURV,3.3,5593.0,r 45,Surveillance,2004.0,0.10000000000000009
+Wasting,534,KWT,2006,Surveillance,ADMIN_SURV,3.0,3481.0,r 45,Surveillance,2005.0,0.2999999999999998
+Wasting,535,KWT,2007,Surveillance,ADMIN_SURV,3.5,3819.0,r 45,Surveillance,2006.0,0.5
+Wasting,536,KWT,2008,Surveillance,ADMIN_SURV,2.3,4263.0,r 45,Surveillance,2009.0,0.4999999999999998
+Wasting,537,KWT,2009,Surveillance,ADMIN_SURV,1.8,4048.0,r 45,Surveillance,2008.0,0.4999999999999998
+Wasting,538,KWT,2010,Surveillance,ADMIN_SURV,2.4,4047.0,r 45,Surveillance,2009.0,0.5999999999999999
+Wasting,539,KWT,2011,Surveillance,ADMIN_SURV,1.7,4168.0,r 45,Surveillance,2010.0,0.7
+Wasting,540,KWT,2012,Surveillance,ADMIN_SURV,2.4,3846.0,r 45,Surveillance,2013.0,0.3999999999999999
+Wasting,541,KWT,2013,Surveillance,ADMIN_SURV,2.8,2931.0,r 45,Surveillance,2014.0,0.2999999999999998
+Wasting,542,KWT,2014,Surveillance,ADMIN_SURV,2.5,3294.0,r 45,Surveillance,2013.0,0.2999999999999998
+Wasting,543,KWT,2015,Surveillance,ADMIN_SURV,3.0,2615.0,r 45,Surveillance,2014.0,0.5
+Wasting,544,KWT,2016,Surveillance,ADMIN_SURV,2.3,3099.0,r 45,Surveillance,2017.0,0.10000000000000009
+Wasting,545,KWT,2017,Surveillance,ADMIN_SURV,2.4,3406.0,r 45,Surveillance,2016.0,0.10000000000000009
+Wasting,546,KWT,2018,Surveillance,ADMIN_SURV,2.2,3382.8,fr 45,Surveillance,2017.0,0.19999999999999973
+Wasting,547,KWT,2019,Surveillance,ADMIN_SURV,1.7,3394.3,fr 45,Surveillance,2020.0,0.19999999999999996
+Wasting,548,KWT,2020,Surveillance,ADMIN_SURV,1.9,2212.1,fr 45,Surveillance,2019.0,0.19999999999999996
+Wasting,549,KWT,2021,Surveillance,ADMIN_SURV,3.2,3411.4,fr 45,Surveillance,2022.0,0.19999999999999973
+Wasting,550,KWT,2022,Surveillance,ADMIN_SURV,3.4,3192.3,fr 45,Surveillance,2023.0,0.10000000000000009
+Wasting,551,KWT,2023,Surveillance,ADMIN_SURV,3.5,2911.6,fr 45,Surveillance,2022.0,0.10000000000000009
+Underweight,528,KWT,1996,Surveillance,ADMIN_SURV,1.5,12376.0,c 45,,,
+Underweight,529,KWT,2001,Surveillance,ADMIN_SURV,2.2,4945.0,45,Surveillance,2002.0,0.10000000000000009
+Underweight,530,KWT,2002,Surveillance,ADMIN_SURV,2.1,3842.0,45,Surveillance,2001.0,0.10000000000000009
+Underweight,531,KWT,2003,Surveillance,ADMIN_SURV,2.3,4308.0,45,Surveillance,2002.0,0.19999999999999973
+Underweight,532,KWT,2004,Surveillance,ADMIN_SURV,2.8,4381.0,45,Surveillance,2005.0,0.19999999999999973
+Underweight,533,KWT,2005,Surveillance,ADMIN_SURV,2.6,5601.0,45,Surveillance,2004.0,0.19999999999999973
+Underweight,534,KWT,2006,Surveillance,ADMIN_SURV,2.9,3502.0,45,Surveillance,2007.0,0.0
+Underweight,535,KWT,2007,Surveillance,ADMIN_SURV,2.9,3839.0,45,Surveillance,2006.0,0.0
+Underweight,536,KWT,2008,Surveillance,ADMIN_SURV,2.4,4290.0,45,Surveillance,2007.0,0.5
+Underweight,537,KWT,2009,Surveillance,ADMIN_SURV,1.7,4083.0,45,Surveillance,2010.0,0.0
+Underweight,538,KWT,2010,Surveillance,ADMIN_SURV,1.7,4059.0,45,Surveillance,2009.0,0.0
+Underweight,539,KWT,2011,Surveillance,ADMIN_SURV,2.1,4199.0,45,Surveillance,2012.0,0.0
+Underweight,540,KWT,2012,Surveillance,ADMIN_SURV,2.1,3860.0,45,Surveillance,2011.0,0.0
+Underweight,541,KWT,2013,Surveillance,ADMIN_SURV,3.6,2944.0,45,Surveillance,2014.0,0.6000000000000001
+Underweight,542,KWT,2014,Surveillance,ADMIN_SURV,3.0,3299.0,45,Surveillance,2015.0,0.20000000000000018
+Underweight,543,KWT,2015,Surveillance,ADMIN_SURV,3.2,2612.0,45,Surveillance,2016.0,0.09999999999999964
+Underweight,544,KWT,2016,Surveillance,ADMIN_SURV,3.3,3097.0,45,Surveillance,2015.0,0.09999999999999964
+Underweight,545,KWT,2017,Surveillance,ADMIN_SURV,3.6,3424.0,45,Surveillance,2016.0,0.30000000000000027
+Underweight,546,KWT,2018,Surveillance,ADMIN_SURV,3.3,3433.9,f 45,Surveillance,2017.0,0.30000000000000027
+Underweight,547,KWT,2019,Surveillance,ADMIN_SURV,2.0,3417.2,f 45,Surveillance,2020.0,0.19999999999999996
+Underweight,548,KWT,2020,Surveillance,ADMIN_SURV,1.8,2225.5,f 45,Surveillance,2019.0,0.19999999999999996
+Underweight,549,KWT,2021,Surveillance,ADMIN_SURV,2.4,3450.4,f 45,Surveillance,2022.0,0.5
+Underweight,550,KWT,2022,Surveillance,ADMIN_SURV,2.9,3219.9,f 45,Surveillance,2023.0,0.10000000000000009
+Underweight,551,KWT,2023,Surveillance,ADMIN_SURV,2.8,2938.2,f 45,Surveillance,2022.0,0.10000000000000009

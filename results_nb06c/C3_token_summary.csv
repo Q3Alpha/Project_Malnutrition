@@ -1,0 +1,4 @@
+target,token,n_tagged,share_tagged_with_near_identical,n_untagged,share_untagged_with_near_identical
+Severe Wasting,num:45,23,0.34782608695652173,1000,0.125
+Wasting,num:45,24,0.0,1163,0.09286328460877043
+Underweight,num:45,24,0.3333333333333333,1158,0.05181347150259067

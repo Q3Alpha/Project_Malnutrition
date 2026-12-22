@@ -1,0 +1,54 @@
+{
+ "Severe Wasting": {
+  "med_level": 0.40294778696586064,
+  "med_delta": 0.06200829950536724,
+  "med_res": 0.1678625726640268,
+  "nsig": 28,
+  "med_res_y": 0.1665609024829221,
+  "nsig_y": 27,
+  "max_res_y": -0.22986613542981324,
+  "max_cov_y": "Births attended by skilled health staff",
+  "ncov": 39,
+  "n_min": 391,
+  "n_max": 575
+ },
+ "Wasting": {
+  "med_level": 0.4796024226632829,
+  "med_delta": 0.04867920034021848,
+  "med_res": 0.11212238941838236,
+  "nsig": 24,
+  "med_res_y": 0.11409076827840554,
+  "nsig_y": 24,
+  "max_res_y": 0.1850298059902243,
+  "max_cov_y": "fs_low_birthweight",
+  "ncov": 39,
+  "n_min": 422,
+  "n_max": 611
+ },
+ "Underweight": {
+  "med_level": 0.6213876020077206,
+  "med_delta": 0.14434568750732488,
+  "med_res": 0.045350986539047726,
+  "nsig": 3,
+  "med_res_y": 0.04411835750586638,
+  "nsig_y": 3,
+  "max_res_y": -0.11798107321402157,
+  "max_cov_y": "Female literacy rate, adult",
+  "ncov": 39,
+  "n_min": 412,
+  "n_max": 593
+ },
+ "Stunting": {
+  "med_level": 0.6294680635002827,
+  "med_delta": 0.12338507757625196,
+  "med_res": 0.08807966504150808,
+  "nsig": 24,
+  "med_res_y": 0.08821838606026894,
+  "nsig_y": 25,
+  "max_res_y": -0.18635897131992152,
+  "max_cov_y": "Female literacy rate, adult",
+  "ncov": 39,
+  "n_min": 418,
+  "n_max": 608
+ }
+}

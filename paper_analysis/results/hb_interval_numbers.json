@@ -1,0 +1,13 @@
+{
+ "cov_all": 0.781,
+ "cov_lo": 0.747,
+ "cov_hi": 0.814,
+ "cov_by_h": [
+  0.85,
+  0.77,
+  0.73
+ ],
+ "width_all": 5.07,
+ "cov_mean_only": 0.58,
+ "cov_stunting": 0.722
+}

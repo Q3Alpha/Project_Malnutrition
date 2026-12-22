@@ -1,0 +1,97 @@
+variant,target,split,n,skill_MAE
+full,Severe Wasting,origin_2010,115.0,0.25637201680529664
+full,Severe Wasting,origin_2013,116.0,0.35811564414877894
+full,Severe Wasting,origin_2016,107.0,0.3583337585312165
+full,Severe Wasting,origin_2019,66.0,0.2637901213575917
+full,Stunting,origin_2010,119.0,0.39287115956211305
+full,Stunting,origin_2013,120.0,0.33467964556047447
+full,Stunting,origin_2016,110.0,0.34680160915726344
+full,Stunting,origin_2019,69.0,0.1814358889515697
+full,Underweight,origin_2010,119.0,0.23579518618663753
+full,Underweight,origin_2013,118.0,0.23097834270454376
+full,Underweight,origin_2016,108.0,0.32267592108581533
+full,Underweight,origin_2019,66.0,0.22431914621365423
+full,Wasting,origin_2010,119.0,0.18238592779722118
+full,Wasting,origin_2013,120.0,0.2868201377445836
+full,Wasting,origin_2016,110.0,0.30321819679508066
+full,Wasting,origin_2019,69.0,0.12049918432061191
+gaussian,Severe Wasting,origin_2010,115.0,0.2467465738271747
+gaussian,Severe Wasting,origin_2013,116.0,0.37952068670395334
+gaussian,Severe Wasting,origin_2016,107.0,0.3935839591630744
+gaussian,Severe Wasting,origin_2019,66.0,0.2680231051936439
+gaussian,Stunting,origin_2010,119.0,0.3830830967687754
+gaussian,Stunting,origin_2013,120.0,0.32403835298290373
+gaussian,Stunting,origin_2016,110.0,0.3082663376938617
+gaussian,Stunting,origin_2019,69.0,0.10287617817256867
+gaussian,Underweight,origin_2010,119.0,0.24125389155781607
+gaussian,Underweight,origin_2013,118.0,0.2320832384010697
+gaussian,Underweight,origin_2016,108.0,0.32468247747954415
+gaussian,Underweight,origin_2019,66.0,0.18119957843170276
+gaussian,Wasting,origin_2010,119.0,0.1768063191075746
+gaussian,Wasting,origin_2013,120.0,0.2942940490202802
+gaussian,Wasting,origin_2016,110.0,0.3284186377928009
+gaussian,Wasting,origin_2019,69.0,0.11979794425625934
+global_pool,Severe Wasting,origin_2010,115.0,0.22734816540787428
+global_pool,Severe Wasting,origin_2013,116.0,0.33875492526709716
+global_pool,Severe Wasting,origin_2016,107.0,0.36133288631214977
+global_pool,Severe Wasting,origin_2019,66.0,0.24337031326130043
+global_pool,Stunting,origin_2010,119.0,0.3728977251973642
+global_pool,Stunting,origin_2013,120.0,0.3351332004334341
+global_pool,Stunting,origin_2016,110.0,0.3427584750361228
+global_pool,Stunting,origin_2019,69.0,0.17604872945039662
+global_pool,Underweight,origin_2010,119.0,0.21466741898131747
+global_pool,Underweight,origin_2013,118.0,0.2184939296553985
+global_pool,Underweight,origin_2016,108.0,0.3116509387415699
+global_pool,Underweight,origin_2019,66.0,0.21105497935902462
+global_pool,Wasting,origin_2010,119.0,0.16422241895929257
+global_pool,Wasting,origin_2013,120.0,0.27897756141980334
+global_pool,Wasting,origin_2016,110.0,0.30138132665669715
+global_pool,Wasting,origin_2019,69.0,0.10627456451357153
+intercept_only,Severe Wasting,origin_2010,115.0,0.13311930932944616
+intercept_only,Severe Wasting,origin_2013,116.0,0.0944125125579085
+intercept_only,Severe Wasting,origin_2016,107.0,0.10298611407801406
+intercept_only,Severe Wasting,origin_2019,66.0,-0.060758245551330914
+intercept_only,Stunting,origin_2010,119.0,-0.1270728106805119
+intercept_only,Stunting,origin_2013,120.0,-0.37324293520802043
+intercept_only,Stunting,origin_2016,110.0,-0.5017355019133389
+intercept_only,Stunting,origin_2019,69.0,-0.621767120967742
+intercept_only,Underweight,origin_2010,119.0,-0.012749477761732964
+intercept_only,Underweight,origin_2013,118.0,-0.20435060692763685
+intercept_only,Underweight,origin_2016,108.0,-0.24285928037395665
+intercept_only,Underweight,origin_2019,66.0,-0.6768158839774863
+intercept_only,Wasting,origin_2010,119.0,0.09855393912015142
+intercept_only,Wasting,origin_2013,120.0,0.023138017914234976
+intercept_only,Wasting,origin_2016,110.0,0.043573713458559205
+intercept_only,Wasting,origin_2019,69.0,-0.10819008051352585
+no_pool,Severe Wasting,origin_2010,115.0,0.07685577594752924
+no_pool,Severe Wasting,origin_2013,116.0,0.08688671269228199
+no_pool,Severe Wasting,origin_2016,107.0,-0.01220710488317045
+no_pool,Severe Wasting,origin_2019,66.0,-0.08652312567033182
+no_pool,Stunting,origin_2010,119.0,0.05406802858325721
+no_pool,Stunting,origin_2013,120.0,0.1326271922295701
+no_pool,Stunting,origin_2016,110.0,0.09868128615958427
+no_pool,Stunting,origin_2019,69.0,-0.10655178081578542
+no_pool,Underweight,origin_2010,119.0,-0.07898857556143701
+no_pool,Underweight,origin_2013,118.0,-0.05334787569139632
+no_pool,Underweight,origin_2016,108.0,0.0038046247638194863
+no_pool,Underweight,origin_2019,66.0,-0.12550318336945532
+no_pool,Wasting,origin_2010,119.0,0.01156076190242361
+no_pool,Wasting,origin_2013,120.0,-0.0003959132994604264
+no_pool,Wasting,origin_2016,110.0,-0.02201487652706735
+no_pool,Wasting,origin_2019,69.0,-0.1806149219085531
+prior_wide,Severe Wasting,origin_2010,115.0,0.2591041009234416
+prior_wide,Severe Wasting,origin_2013,116.0,0.3582195192215515
+prior_wide,Severe Wasting,origin_2016,107.0,0.35885924871152675
+prior_wide,Severe Wasting,origin_2019,66.0,0.2605366629256397
+prior_wide,Stunting,origin_2010,119.0,0.392863535216601
+prior_wide,Stunting,origin_2013,120.0,0.3358478383233604
+prior_wide,Stunting,origin_2016,110.0,0.3483774171383376
+prior_wide,Stunting,origin_2019,69.0,0.18287241008011967
+prior_wide,Underweight,origin_2010,119.0,0.23579405056888925
+prior_wide,Underweight,origin_2013,118.0,0.23043363440393827
+prior_wide,Underweight,origin_2016,108.0,0.32544338300575704
+prior_wide,Underweight,origin_2019,66.0,0.22060250007809734
+prior_wide,Wasting,origin_2010,119.0,0.18407560945674128
+prior_wide,Wasting,origin_2013,120.0,0.28675264894165375
+prior_wide,Wasting,origin_2016,110.0,0.3037848735541707
+prior_wide,Wasting,origin_2019,69.0,0.12214529532057095
